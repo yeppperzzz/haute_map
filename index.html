@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+  <link rel="stylesheet" href="style.css">
+
+  <link href='http://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='http://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='http://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='http://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='http://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+
+</head>
+<body>
+  <!-- STICKY TOP NAVBAR & MAIN CONTENT STRUCTURE -->
+
+  <header class="navbar">
+    <div class="topback"></div>
+    <div class="topbackright"></div>
+    <div class="topbackbottomblack"></div>
+    <div class="nav-inner">
+      <div class="text-container">
+  <a href="#" class="logo">
+    <svg viewBox="0 0 450 100" class="dashed-text-svg">
+      <text x="0" y="75" class="hollow-dashed">hautemap</text>
+    </svg>
+  </a>
+</div>
+      <nav class="nav-links">
+        <div class="dropdown">
+    <button class="dropdown-trigger">
+      Let's explore!
+      <span class="arrow">▾</span>
+    </button>
+    <ul class="dropdown-menu">
+      <li><a href="cities/ny/ny.html">New York</a></li>
+      <li><a href="cities/la/la.html">Los Angeles</a></li>
+      <li><a href="cities/london/london.html">London</a></li>
+      <li><a href="cities/paris/paris.html">Paris</a></li>
+      <li><a href="cities/ny/ny.html">Americas</a></li>
+      <li><a href="cities/ny/ny.html">Europe</a></li>
+      <li><a href="cities/ny/ny.html">Asia</a></li>
+      <li><a href="cities/ny/ny.html">Australia</a></li>
+      <li><a href="cities/ny/ny.html">Coming Soon!</a></li>
+     
+    </ul>
+  </div>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="cities/ny.html">It's New York f*cking city!</a></div>
+    <h1>The West Village - Bleecker</h1>
+<div class="breadcrumb2">THE VIBE: Get your red bottoms and your Sex in the City 
+  attitude on, cause this is your IRL Sarah Jessica Parker takes Manhattan retail fantasy come to life.  
+  Not a lot of luxe here, but expect lot's of indie off your radar and French labels.
+Once you've worn your credit limit and your Louboutins out, head to a local back street
+oyster bar, wine bar, or hell just a bar and breathe it all in.
+You've made it! ...well at least you survived this shopping trip.</div>
+
+    <!-- ADJACENT MAP PILLS & INTERACTIVE MAP LIGHTBOX -->
+    
+    
+
+
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="maps/NY-Bleecker-Full.jpg" alt="Bleecker Street West Village Shopping Map">
+      
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active')">
+      <img src="maps/ny-bleecker-full.jpg" alt="Bleecker Street Fullscreen Map">
+    </div>
+
+    <div class="map-key-bar">
+  <div class="key-item">
+    <img src="images/cloth.png" alt="">
+    <span>clothing</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/cos.png" alt="">
+    <span>cosmetics / beauty</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/plus.png" alt="">
+    <span>accessories / shoes</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/dolla.png" alt="">
+    <span>jewelery / luxe</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/furn.png" alt="">
+    <span>furniture / interiors</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/vint.png" alt="">
+    <span>vintage clothing</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/heart.png" alt="">
+    <span>intimates / underwear</span>
+  </div>
+
+  <div class="key-item">
+    <img src="images/ast.png" alt="">
+    <span>other</span>
+  </div>
+</div>
+  <div class="nearby-bar">
+      <span class="nearby-label">Explore nearby:</span>
+      <a href="meatpacking.html" class="pill">Meatpacking District</a>
+      <a href="soho.html" class="pill">SoHo</a>
+    </div>
+    <!-- Horizontal pull-out drawer -->
+  <details class="more-nyc-drawer">
+    <summary class="drawer-trigger">
+      MORE NYC GOODNESS <span class="drawer-arrow">▸</span>
+    </summary>
+    
+    <div class="drawer-links">
+      <a href="#nyc-main" class="hood-pill">NYC OVERVIEW</a>
+      <a href="#fidi" class="hood-pill">FINANCIAL DIST</a>
+      <a href="#east-village" class="hood-pill">EAST VILLAGE</a>
+      <a href="#flatiron" class="hood-pill">FLATIRON</a>
+      <a href="#les" class="hood-pill">LES</a>
+      <a href="#lower-midtown" class="hood-pill">LOWER MIDTOWN</a>
+      <a href="#midtown" class="hood-pill">MIDTOWN</a>
+      <a href="#nolita" class="hood-pill">NOLITA - NOHO</a>
+      <a href="#nomad" class="hood-pill">NOMAD</a>
+      <a href="#times-square" class="hood-pill">TIMES SQUARE</a>
+      <a href="#tribeca" class="hood-pill">TRIBECA</a>
+      <a href="#ues-01" class="hood-pill">UES 01</a>
+      <a href="#ues-02" class="hood-pill">UES 02</a>
+      <a href="#ues-03" class="hood-pill">UES 03</a>
+      <a href="#uws" class="hood-pill">UWS</a>
+      <a href="#williamsburg" class="hood-pill">WILLIAMSBURG</a>
+      <a href="#cobble-hill" class="hood-pill">COBBLE - CARROLL GARDENS</a>
+      <a href="#hoboken" class="hood-pill">HOBOKEN, NJ</a>
+    </div>
+  </details>
+</div>
+
+    <!-- STREET ADDRESS DIRECTORY (Bleecker, Gansevoort, and Washington Streets) -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+    <h3>Bleecker Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"><img src="images/cloth.png" alt=""></span><span class="num">309</span><span class="store">Reiss</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/plus.png" alt=""></span><span class="num">312</span><span class="store">See Eyewear</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">317</span><span class="store">Nati</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">318</span><span class="store">Mo:vint</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/cloth.png" alt=""></span><span class="num">322</span><span class="store">Corridor</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/cloth.png" alt=""></span><span class="num">329</span><span class="store">Buck Mason Mens</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/cloth.png" alt=""></span><span class="num">330</span><span class="store">Anine Bing</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">333</span><span class="store">Felix</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">337</span><span class="store">Cubitts (eyewear)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/cos.png" alt=""></span><span class="num">341</span><span class="store">Aesop</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">345</span><span class="store">Joyfolie</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="images/dolla.png" alt=""></span><span class="num">346</span><span class="store">PDPaola</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">347</span><span class="store">7 for all Mankind</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">350</span><span class="store">Wyld Blue</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">351</span><span class="store">Faherty</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">361</span><span class="store">Rains</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">363</span><span class="store">Zuri</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">365</span><span class="store">Set (activewear)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">367</span><span class="store">Marine Layer</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">371</span><span class="store">Redvanly (sportswear)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">373</span><span class="store">Marlo Laz</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">375</span><span class="store">Cuts (mens)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">368</span><span class="store">James Perse</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">372</span><span class="store">Astrid + Miyu</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">376</span><span class="store">Stoney Clover</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">377</span><span class="store">Diptyque</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">378</span><span class="store">Buck Mason</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">379</span><span class="store">Frankie’s Bikinis</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">382</span><span class="store">Ganni</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">381</span><span class="store">Il Bisonte</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">383</span><span class="store">Brooklinen</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">384</span><span class="store">Doen</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">386</span><span class="store">Robert Marc</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">387</span><span class="store">Lele Sadoughi</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">390</span><span class="store">Love Shack Fancy</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">392</span><span class="store">Baobab</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">394</span><span class="store">Cynthia</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">395</span><span class="store">Neom (aromatherapy)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">396</span><span class="store">Baobab (candles)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">397</span><span class="store">Pink Chicken</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">399</span><span class="store">Bond No.9</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">400</span><span class="store">Ring Concierge, Alohas</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">403</span><span class="store">Ba&amp;sh</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">405</span><span class="store">Hudson Grace</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">411</span><span class="store">Paige</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">415</span><span class="store">Sandro</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">417</span><span class="store">Maje</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>Charles Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">94</span><span class="store">Billy Reid</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>Christopher Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">09</span><span class="store">Selima Optique</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>Greenwich Avenue</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">37</span><span class="store">Jones Road</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">83</span><span class="store">Eleventy</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">94</span><span class="store">Frederic Malle</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">106</span><span class="store">Odin (mens)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">121</span><span class="store">Otte</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">123</span><span class="store">Techin (mens)</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">125</span><span class="store">Alexis Bittar</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>Horatio Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">59</span><span class="store">Christian Louboutin</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>West 4th Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">267</span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">296</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">298</span><span class="store">Gorjana</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+</div>
+</main>
+  <div class="bottomnav">
+    <div class="bottomp2">shop till that market drops!</div>
+    <div class="bottomp"><a href="">ABOUT</a><br>
+      <a href="">CONTACT</a><br></div>
+    </div>
+</body>
+</html>

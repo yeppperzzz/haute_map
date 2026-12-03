@@ -1,0 +1,668 @@
+/* === HAUTEMAP EDITORIAL THEME === */
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+  --muted: #666666;
+  --accent: #e62e2d; /* HauteMap Red */
+  --border: #e5e5e5;
+  --max-width: 1180px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+   font-family: 'Raleway', sans-serif;background: var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--accent); }
+
+/* === STICKY TOP NAVBAR === */
+.topback{
+  width: 80%;
+  height: 75px;
+   --p: 55px; /* control the shape (can be percentage) */
+  aspect-ratio: 3/3;
+  clip-path: polygon(var(--p) 0,100% 0,calc(100% - var(--p)) 100%,0 100%);
+  background-image: url("images/grey-cover.jpg");
+  background-repeat: repeat;
+  z-index: -50;
+  position: fixed;
+  top:0px;
+  left:-100px;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+  opacity:80%;
+}
+.topbackright{
+  width: 41%;
+  height: 68px;
+ --p: 50px; /* control the shape (can be percentage) */
+  aspect-ratio: 3/3;
+  clip-path: polygon(var(--p) 0,100% 0,calc(100% - var(--p)) 100%,0 100%);
+  background-image: url("images/grey-cover.jpg");
+  background-repeat: repeat;
+  z-index: -51;
+  position: fixed;
+  top:0px;
+  right:-100px;
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(6px);
+  opacity:80%;
+  border-left:#e5e5e5 2px solid;
+}
+
+
+.topbackbottomblack{ 
+ box-shadow: 5px 5px 16px -2px rgba(0, 0, 0, 0.5);
+ outline: #e5e5e5 dashed 1px;
+ outline-offset: 1px;
+ z-index: -11;
+ width:100%;
+ height:50px;
+ position: fixed;
+ top:10px;
+ left: 0px;
+ opacity: 90;
+ background-image: url("images/grey-cover.jpg");
+}
+.navbar {
+  position: sticky;
+  top: 0;
+  color: #e5e5e5;
+  z-index: 400;
+  background: transparent;
+  
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 10px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dashed-text-svg {
+  height: 50px;       /* Matches typical navbar height */
+  width: auto;        /* Prevents it from stretching across the whole screen */
+  display: block;
+  shape-rendering: geometricPrecision; 
+}
+
+.hollow-dashed {
+  font-family: 'Arial Black', Impact, sans-serif;
+  /* Larger internal font size makes thin strokes calculate cleaner */
+  font-size: 50px; 
+  font-weight: bold;
+  letter-spacing: 6px;
+  text-transform: uppercase;
+
+  /* Match fill to your navbar background so it cleanly masks the inner half of the stroke */
+  fill: #1a1a1a; 
+  
+  stroke: #ffffff;
+  stroke-width: 2.5px; /* Looks like ~0.8px when scaled down to 50px height */
+  stroke-dasharray: 6, 5;
+  stroke-linecap: butt;   /* Sharp, flat dash ends */
+  stroke-linejoin: miter; /* Sharp corners on letters like A, M, E */
+  
+  /* Draws the stroke cleanly behind/outside the fill */
+  paint-order: stroke fill; 
+}
+
+
+.nav-links { display: flex; gap: 24px; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+
+/* Container: sets the anchor point for the absolute menu */
+.dropdown {
+  position: relative;
+  display: inline-block;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+/* Trigger Button */
+.dropdown-trigger {
+  background-image: url("images/dark_leather.jpg");
+  color: #ffffff;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-weight: 500;
+  cursor: auto;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.dropdown-trigger:hover {
+  background-color: #374151;
+  opacity: 90%;
+}
+
+/* Smooth arrow rotation */
+.arrow {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.dropdown:hover .arrow,
+.dropdown:focus-within .arrow {
+  transform: rotate(180deg);
+}
+
+/* Dropdown Menu Card (Hidden state) */
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 8px); /* Adds a small gap below the button */
+  left: 0;
+  min-width: 100%;
+  margin: 0;
+  
+  list-style: none;
+  background-color: transparent;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+
+  /* Animation starting point */
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+
+/* Invisible bridge so the menu doesn't close when moving the mouse across the gap */
+.dropdown-menu::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  height: 10px;
+}
+
+/* Reveal state on hover or keyboard tab focus */
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+  opacity: 90%;
+  background-color: #e5e5e5;
+  visibility: visible;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+/* Menu Links */
+.dropdown-menu li a {
+  display: block;
+  padding: 10px 14px;
+  color: #3f4246;
+  text-decoration: none;
+  font-size: 12px;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  transition: background-color 0.15s ease, padding-left 0.15s ease;
+}
+
+/* Subtle slide-right hover effect on links */
+.dropdown-menu li a:hover {
+  background-image: url("images/grey-cover.jpg");
+  color: #fd4b04;
+  padding-left: 14px;
+  text-decoration: underline dashed black;
+}
+
+/* === MAIN CONTAINER === */
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 20px 24px 80px;
+    position: relative;
+  top:0px;
+
+}
+
+/* === NEIGHBORHOOD MAP PAGE === */
+.breadcrumb {
+  font-size: 1.1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  padding-top:20px;
+  position: relative;
+  top:15px;
+  padding-bottom: 20px;
+  text-wrap: balance;
+}
+
+.breadcrumb2 {
+  font-size: 0.9rem;
+  color: var(-muted);
+  padding-top: 20px;
+  padding-bottom: 19px;
+}
+
+h1 {
+  border-bottom: 25px black solid;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  width: fit-content;
+  height: fit-content;
+  margin: 0;
+  line-height: .8;
+  text-wrap: balance;
+  padding-bottom: 20px;
+}
+
+.neighborhood-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 28px 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.map-key-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;          /* 8px vertical gap when wrapped, 18px horizontal gap between items */
+  background-color: #1c1c1c;
+  color: #ffffff;
+  padding: 8px 14px;
+  margin-top: 8px;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+}
+
+.key-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;               /* Clean spacing between the icon image and text */
+  white-space: nowrap;    /* Prevents an icon from separating from its text on wrap */
+}
+
+.key-item img {
+  display: block;
+  width: auto;            /* Keeps your exact 12px natural size without stretching */
+  height: auto;
+  max-width: 18px;
+  max-height: 18px;
+}
+
+.nearby-group {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: #3f4246;
+}
+
+/* Individual dashed neighborhood pills */
+.hood-pill {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 10px;
+  color: #2f3030;
+  text-decoration: none;
+  border: 1px dashed #888888;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.hood-pill:hover {
+  border-style: solid;
+  border-color: #fd4b04;
+  color: #252525;
+  background-color: #fff8f5;
+}
+
+/* Allow the drawer to expand across the full width when open */
+.more-nyc-drawer {
+  display: flex;
+  flex-wrap: wrap;       /* Allows links to drop down to a second line */
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+
+/* Container for the revealed links */
+.drawer-links {
+  display: flex;
+  flex-wrap: wrap;       /* Wraps pills onto new lines instead of overflowing off-screen */
+  align-items: center;
+  gap: 6px;
+  animation: slideOutHorizontal 0.25s ease-out;
+}
+
+/* Clickable Trigger Button */
+.drawer-trigger {
+  list-style: none; /* Removes default browser triangle */
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: black;
+  background-color: transparent;
+  user-select: none;
+  white-space: nowrap;
+  transition: background-color 0.2s ease;
+}
+
+/* Hide default Safari/Chrome marker */
+.drawer-trigger::-webkit-details-marker {
+  display: none;
+}
+
+.drawer-trigger:hover {
+  
+}
+
+/* Rotate arrow horizontally when pulled open */
+.drawer-arrow {
+  display: inline-block;
+  transition: transform 0.25s ease;
+}
+
+.more-nyc-drawer[open] .drawer-arrow {
+  transform: rotate(90deg);
+}
+
+/* Container for the revealed links */
+.drawer-links {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;       /* Keeps everything on one sleek horizontal strip */
+  scrollbar-width: thin;  /* Slim scrollbar on Firefox */
+  animation: slideOutHorizontal 0.25s ease-out;
+}
+
+/* Optional: Make scrollbar subtle on Chrome/Edge/Safari */
+.drawer-links::-webkit-scrollbar {
+  height: 4px;
+}
+.drawer-links::-webkit-scrollbar-thumb {
+  background: #cccccc;
+  border-radius: 4px;
+}
+
+/* Smooth slide-out animation */
+@keyframes slideOutHorizontal {
+  from {
+    opacity: 0;
+    transform: translateX(-12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+/* Nearby Map Pills */
+.nearby-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 0.75rem;
+  position: relative;
+  top:20px;
+  padding-bottom: 15px;
+}
+.nearby-label { font-weight: 700; text-transform: uppercase; margin-right: 6px; }
+.pill {
+  border: 1px dashed var(--text);
+  padding: 3px 10px;
+  font-weight: 600;
+  font-size: 0.6rem;
+  text-transform: uppercase;
+  transition: all 0.15s ease;
+}
+.pill:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+
+.mapkey {font-size: .65em;
+font-weight: 900;
+width: 100%;
+background-color: black;
+padding:5px;
+padding-left:10px;
+color: rgb(253, 252, 252);
+text-transform: lowercase;}
+.mapkey span {color:#fd4b04;
+    font-weight: 2000;
+    font-size: 1.2em;
+    font-style: bold;
+text-transform: uppercase;}
+/* Interactive Click-to-Zoom Map Container */
+.map-wrapper {
+  border: 1px solid var(--border);
+  background: #fafafa;
+  margin-bottom: 15px;
+  position: relative;
+  cursor: zoom-in;
+}
+.map-wrapper img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.zoom-hint {
+  position: absolute;
+  bottom: -12px;
+  right: -12px;
+  background: rgba(17, 17, 17, 0.85);
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 4px 10px;
+  letter-spacing: 0.03em;
+  pointer-events: none;
+}
+
+/* Fullscreen Lightbox Overlay */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background: rgba(255, 255, 255, 0.98);
+  overflow: auto;
+  padding: 24px;
+  cursor: zoom-out;
+}
+.lightbox.active { display: block; }
+.lightbox img { max-width: none; width: 1400px; display: block; margin: 0 auto; }
+
+/* === STREET ADDRESS BOOK === */
+.directory-title {
+  font-size: 1.35rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  border-bottom: 5px solid var(--text);
+  padding-top: 30px;
+  padding-bottom: 8px;
+  margin-bottom: 28px;
+}
+
+/* Balanced 2-Column Masonry-Style Layout */
+.street-grid {
+  column-count: 2;       /* Splits content into 2 balanced columns on desktop */
+  column-gap: 48px;      /* Space between the left and right columns */
+  margin-top: 20px;
+}
+
+/* Keeps each street header and its stores together without splitting mid-list */
+.street-block {
+  break-inside: avoid;
+  page-break-inside: avoid;
+  margin-bottom: 28px;   /* Vertical spacing between stacked streets */
+}
+
+/* Street Headings (Bleecker Street, Charles Street, etc.) */
+.street-block h3 {
+  margin: 0 0 10px 0;
+  padding-bottom: 6px;
+  border-bottom: 1px dashed #3f4246;
+  font-size: 16px;
+  color: #222222;
+}
+
+
+
+.street-block ul { list-style: none; font-size: 0.82rem; }
+.street-block li { padding: 3px 0; display: flex; gap: 10px; }
+.num { font-weight: 700; min-width: 42px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.tag { color: var(--muted); font-size: 0.85rem; }
+
+/* === CITY HUB PAGE (e.g., NY) === */
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 32px;
+  margin-bottom: 48px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid var(--border);
+}
+.editorial-card h2 {
+  font-size: 1.1rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+  color: var(--accent);
+}
+.editorial-card p, .editorial-card li { font-size: 0.75rem; margin-bottom: 8px; }
+.editorial-card ul { padding-left: 18px; }
+
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 24px;
+}
+.map-card {
+  border: 1px solid var(--border);
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+.map-card:hover { transform: translateY(-3px); border-color: var(--accent); }
+.map-card img { width: 100%; height: 200px; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+.map-card-title { padding: 12px 16px; font-weight: 800; font-size: 0.9rem; text-transform: uppercase; }
+
+
+.store-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.store-list li {
+  display: grid;
+  /* Col 1: Left tag | Col 2: Number | Col 3: Store name | Col 4: Right tag */
+  grid-template-columns: 20px 38px 1fr 20px;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 0;
+  border-bottom: 1px solid #f2f2f2;
+}
+
+.store-list .num {
+  font-weight: 600;
+  color: #555555;
+}
+
+.store-list .store {
+  color: #222222;
+}
+
+/* Automatically sizes any map icon you drop into .tag-left or .tag-right */
+.tag-left img,
+.tag-right img {
+  display: block;
+  width: auto;         /* Keeps the image's exact natural width (e.g., 12px) */
+  height: auto;        /* Keeps the image's exact natural height (e.g., 12px) */
+  max-width: 20px;     /* Safety cap so larger icons never overflow the column */
+  max-height: 20px;
+  margin: 0 auto;      /* Centers the 12px icon neatly inside the 20px column */
+}
+
+.bottomnav {
+    background-image: url(images/dark_leather.jpg);
+    width:100%;
+    height: 55px;
+    position: relative;
+    bottom:0px;
+    left:0px;
+    overflow: hidden;
+     box-shadow: 5px 5px 16px -2px rgba(0, 0, 0, 0.5);
+ outline: #e5e5e5 dashed 1px;
+ outline-offset: 1px;
+}
+.bottomimage {
+    position: relative;
+    bottom: -9px;
+right:20px;
+width:50px;
+height: 70px;
+overflow: hidden;
+object-fit: cover; /* Crops the image to fill the box */
+  object-position: center; /* Controls which part stays visible (e.g., top, left, 20% 80%) */
+}
+.bottomslash{
+    position: fixed;
+    bottom: -9px;
+right:-100px;
+background-color: #fd4b04;
+width:300px;
+rotate: -45deg;
+height: 30px;
+border: 1px dashed white;
+overflow: hidden;
+box-shadow: 5px 5px 16px -2px rgba(0, 0, 0, 0.5);
+}
+.bottomp {
+    position: relative;
+    left:80%;
+    width: 100%;
+    bottom:23px;
+    z-index: 100;
+    padding-right: 20px;
+    font-size: 11px;
+    color: white;
+    text-transform: capitalize;
+    text-align: left;
+    font-family: 'Raleway', sans-serif;
+}
+.bottomp2 {
+    position: relative;
+    padding-left: 20px;
+    padding-top: 15px;
+    font-size: 14px;
+    color: rgb(237, 253, 3);
+    bottom:0px;
+    left:0px;
+    text-align: left;
+font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+    text-transform: capitalize;
+}
