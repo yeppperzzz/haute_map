@@ -116,10 +116,20 @@ a:hover { color: var(--accent); }
 }
 
 
-.nav-links { display: flex; gap: 24px; font-size: 0.9rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.nav-links { display: flex; gap: 24px; 
+  
+  font-size: 0.9rem; font-weight: 600; 
+  text-transform: uppercase; letter-spacing: 0.04em; 
+background-color: transparent;}
+.nav-links-sub {  flex; gap: 24px; font-size: 
+  0.9rem; font-weight: 600; text-transform: uppercase; 
+  letter-spacing: 0.04em; 
+position: fixed;  right: 0px;  padding-right:16px;
+z-index: 100;}
 
 /* Container: sets the anchor point for the absolute menu */
 .dropdown {
+  background-color: transparent;
   position: relative;
   display: inline-block;
   font-family: system-ui, -apple-system, sans-serif;
@@ -127,7 +137,6 @@ a:hover { color: var(--accent); }
 
 /* Trigger Button */
 .dropdown-trigger {
-  background-image: url("images/dark_leather.jpg");
   color: #ffffff;
   padding: 7px 12px;
   font-size: 13px;
@@ -140,11 +149,29 @@ a:hover { color: var(--accent); }
   display: flex;
   align-items: center;
   gap: 8px;
+  background-color: transparent;
+  transition: background-color 0.2s ease;
+}
+.dropdown-trigger-sub {
+  color: #ffffff;
+  padding: 7px 12px;
+  font-size: 13px;
+  font-family: "Permanent Marker", cursive;
+  font-weight: 400;
+  font-style: normal;
+  width:131px;
+  font-weight: 500;
+  background-image: url("images/dark_leather.jpg");
+  cursor: auto;
+  border: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: transparent;
   transition: background-color 0.2s ease;
 }
 
 .dropdown-trigger:hover {
-  background-color: #374151;
   opacity: 90%;
 }
 
@@ -437,9 +464,12 @@ h1 {
 
 .thumb-grid {
   display: grid;
-  grid-template-columns: repeat(6, 1fr); /* Forces 6 cards per row on desktop */
+  grid-template-columns: repeat(4, minmax(0, 1fr)); /* Use 4 (or 6) with minmax(0, 1fr) */
   gap: 10px;
   margin-bottom: 24px;
+}
+.thumb-card {
+  min-width: 0;
 }
 
 .thumb-card img {
