@@ -1,0 +1,183 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <div class="topback"></div>
+    <div class="topbackright"></div>
+    <div class="topbackbottomblack"></div>
+
+    <div class="nav-inner">
+      <div class="text-container">
+        <a href="../index.html" class="logo">
+          <svg viewBox="0 0 450 100" class="dashed-text-svg">
+            <text x="0" y="75" class="hollow-dashed">hautemap</text>
+          </svg>
+        </a>
+      </div>
+
+      <nav class="nav-links">
+        <div class="dropdown">
+          <button class="dropdown-trigger">
+            Let's explore!
+            <span class="arrow">▾</span>
+          </button>
+          <ul class="dropdown-menu">
+            <li><a href="../cities/nyc.html">New York</a></li>
+            <li><a href="../cities/la.html">Los Angeles</a></li>
+            <li><a href="../cities/london.html">London</a></li>
+            <li><a href="../cities/paris.html">Paris</a></li>
+            <li class="menu-divider"><a href="../cities/americas.html">Americas</a></li>
+            <li><a href="../cities/europe.html">Europe</a></li>
+            <li><a href="../cities/asia.html">Asia</a></li>
+            <li class="menu-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
+
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/nyc.html">It's New York f*cking city!</a></div>
+    <h1>THE EAST VILLAGE</h1>
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>While the center of "youth" culture
+    has migrated elsewhere, the East Village will always be synonymous with underground
+  homeless / skater chic.  Sometimes St. Mark's (the main retail drag) can feel a little
+touristy / gimmicky but it's worth a visit to some of the more random hold outs.  The key
+to a successful visit is to embrace the spirit in the air.  Think rock & roll
+t's, bespoke customized accessories (not designer!) and a willingness to maybe
+hang out outside of your comfort zone.</div>
+
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-ny/NY-Evil-Full.jpg" alt="Bleecker Street West Village Shopping Map">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-ny/NY-Evil-Full.jpg" alt="Bleecker Street Fullscreen Map" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <span class="nav-label">EXPLORE NEARBY:</span>
+        <a href="../cities/nyc-les.html" class="hood-pill">LOWER EAST SIDE</a>
+        <a href="../cities/nyc-flatiron.html" class="hood-pill">FLATIRON</a>
+        <a href="../cities/nyc-nolita.html" class="hood-pill">NOLITA / NOHO</a>
+      </div>
+
+      <details class="more-nyc-drawer">
+        <summary class="drawer-trigger">
+          CHECK HERE: MORE NYC GOODNESS <span class="drawer-arrow">▸</span>
+        </summary>
+        
+        <div class="drawer-links">
+          <a href="../cities/nyc.html" class="hood-pill">NYC OVERVIEW</a>
+          <a href="../cities/nyc-evil.html" class="hood-pill">E VILLAGE</a>
+          <a href="../cities/nyc-fidi.html" class="hood-pill">FINANCIAL DIST</a>
+          <a href="../cities/nyc-flatiron.html" class="hood-pill">FLATIRON</a>
+          <a href="../../cities/nyc-les.html" class="hood-pill">LES</a>
+          <a href="../cities/nyc-lowermid.html" class="hood-pill">LOWER MIDTOWN</a>
+          <a href="../cities/nyc-meatpacking.html" class="hood-pill">MEATPACKING DIST</a>
+          <a href="../cities/nyc-midtown.html" class="hood-pill">MIDTOWN</a>
+          <a href="../cities/nyc-nolita.html" class="hood-pill">NOLITA - NOHO</a>
+          <a href="../cities/nyc-nomad.html" class="hood-pill">NOMAD</a>
+          <a href="../cities/nyc-soho.html" class="hood-pill">SOHO</a>
+          <a href="../cities/nyc-times.html" class="hood-pill">TIMES SQUARE</a>
+          <a href="../cities/nyc-tribeca.html" class="hood-pill">TRIBECA</a>
+          <a href="../cities/nyc-ues1.html" class="hood-pill">UPPER E SIDE 1</a>
+          <a href="../cities/nyc-ues2.html" class="hood-pill">UES 2</a>
+          <a href="../cities/nyc=ues3.html" class="hood-pill">UES 3</a>
+          <a href="../cities/nyc-uws.html" class="hood-pill">UPPER W SIDE</a>
+          <a href="../cities/nyc-bleecker.html" class="hood-pill">WEST VILLAGE</a>
+          <a href="../cities/nyc-williamsburg.html" class="hood-pill">WILLIAMSBURG</a>
+          <a href="../cities/nyc-brooklyn.html" class="hood-pill">COBBLE - CARROLL GARDENS</a>
+          <a href="../cities/nyc-hoboken.html" class="hood-pill">HOBOKEN, NJ</a>
+        </div>
+      </details>
+    </div>
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+    <h3>Bleecker Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">309</span><span class="store">Reiss</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">312</span><span class="store">See Eyewear</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">317</span><span class="store">Nati</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">318</span><span class="store">Mo:vint</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">322</span><span class="store">Corridor</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">415</span><span class="store">Sandro</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">417</span><span class="store">Maje</span><span class="tag-right"></span></li>
+    </ul>
+  </div>
+
+  <div class="street-block">
+    <h3>West 4th Street</h3>
+    <ul class="store-list">
+      <li><span class="tag-left"></span><span class="num">267</span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">296</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
+      <li><span class="tag-left"></span><span class="num">298</span><span class="store">Gorjana</span><span class="tag-right"></span></li>
+    </ul>
+  </div></div>
+  <div class="breadcrumb3"><b>A brief community note:</b> One thing in life that is certain
+    is that retail is always in motion; and like a bad ex lover they are always
+    ghosting you, moving randomly in the middle of the night and
+    then appearing out of nowhere when you least expect them...  With
+    that said we do our best to keep the maps and listings up to date.
+    But alas, we are (despite our own delusions) not perfect.  So please
+    feel free to reach out so we can keep you awesome
+    fashionistas in motion and on that chase after that next
+    retail fix.  Enjoy!
+  </div>
+
+</main>
+  <footer class="site-footer">
+  <div class="footer-left">
+    <span class="footer-tagline">shop till that market drops!</span>
+  </div>
+
+  <div class="footer-center">
+    <a href="#top">↑ BACK TO TOP</a>
+    <a href="nyc.html">NYC OVERVIEW</a>
+  </div>
+
+  <div class="footer-right">
+    <a href="../about.html">ABOUT | CONTACT</a>
+  </div>
+</footer>
+</body>
+</html>
