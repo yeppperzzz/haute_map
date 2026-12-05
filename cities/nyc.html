@@ -35,25 +35,73 @@
         </a>
       </div>
 
-      <nav class="nav-links">
-        <div class="dropdown">
-          <button class="dropdown-trigger">
-            Let's explore!
-            <span class="arrow">▾</span>
-          </button>
-          <ul class="dropdown-menu">
-            <li><a href="../cities/nyc.html">New York</a></li>
-            <li><a href="../cities/la.html">Los Angeles</a></li>
-            <li><a href="../cities/london.html">London</a></li>
+      <nav class="hm-nav">
+  <!-- New York -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="../cities/nyc.html">New York</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/nyc.html">NYC Overview</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-evil.html">East Village</a></li>
+      <li><a href="../cities/nyc-fidi.html">Financial District</a></li>
+      <li><a href="../cities/nyc-flatiron.html">Flatiron</a></li>
+      <li><a href="../cities/nyc-les.html">Lower East Side</a></li>
+      <li><a href="../cities/nyc-lowermid.html">Lower Midtown</a></li>
+      <li><a href="../cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
+      <li><a href="../cities/nyc-midtown.html">Midtown</a></li>
+      <li><a href="../cities/nyc-nolita.html">Nolita / Noho</a></li>
+      <li><a href="../cities/nyc-nomad.html">Nomad</a></li>
+      <li><a href="../cities/nyc-soho.html">SoHo</a></li>
+      <li><a href="../cities/nyc-times.html">Times Square</a></li>
+      <li><a href="../cities/nyc-tribeca.html">Tribeca</a></li>
+      <li><a href="../cities/nyc-ues1.html">Upper East Side 1</a></li>
+      <li><a href="../cities/nyc-ues2.html">Upper East Side 2</a></li>
+      <li><a href="../cities/nyc-ues3.html">Upper East Side 3</a></li>
+      <li><a href="../cities/nyc-uws.html">Upper West Side</a></li>
+      <li><a href="../cities/nyc-bleecker.html">West Village</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-brooklyn.html">Cobble Hill</a></li>
+      <li><a href="../cities/nyc-hoboken.html">Hoboken</a></li>
+      <li><a href="../cities/nyc-williamsburg.html">Williamsburg</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-easthampton.html">East Hampton</a></li>
+      <li><a href="../cities/nyc-princeton.html">Princeton, NJ</a></li>
+      <li><a href="../cities/nyc-southampton.html">Southampton</a></li>
+      <li><a href="../cities/nyc-westport.html">Westport, CT</a></li>
+    </ul>
+  </div>
+
+  <!-- Los Angeles -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="../cities/la.html">Los Angeles</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/la.html">LA Overview</a></li>
+      <li class="hm-divider"><a href="../cities/la-beverly.html">Beverly Hills</a></li>
+      <li><a href="../cities/la-downtown.html">Downtown</a></li>
+      <li><a href="../cities/la-labrea.html">La Brea</a></li>
+      <li><a href="../cities/la-larchmont.html">Larchmont</a></li>
+      <li><a href="../cities/la-montana.html">Montana Avenue</a></li>
+      <li><a href="../cities/la-santamonica.html">Santa Monica</a></li>
+      <li><a href="../cities/la-silverlake.html">Silverlake</a></li>
+      <li><a href="../cities/la-venice.html">Venice / Abbot Kinney</a></li>
+      <li><a href="../cities/la-melrose.html">WeHo - Melrose</a></li>
+      <li><a href="../cities/la-robertson.html">WeHo - Robertson</a></li>
+    </ul>
+  </div>
+
+  <!-- Keep Exploring -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/london.html">London</a></li>
+            <li><a href="../cities/miami.html">Miami</a></li>
             <li><a href="../cities/paris.html">Paris</a></li>
-            <li class="menu-divider"><a href="../cities/americas.html">Americas</a></li>
+            <li><a href="../cities/sf.html">San Francisco</a></li>
+            <li><a href="../cities/toronto.html">Toronto</a></li>
+            <li class="hm-divider"><a href="../cities/americas.html">Americas</a></li>
             <li><a href="../cities/europe.html">Europe</a></li>
             <li><a href="../cities/asia.html">Asia</a></li>
-            <li class="menu-divider"><a href="../cities/ny/ny.html">Coming Soon!</a></li>
-
-          </ul>
-        </div>
-      </nav>
+            <li class="hm-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
+      </ul>
+  </div>
+</nav>
     </div>
   </header>
 
@@ -201,7 +249,7 @@
     <h2 class="directory-title">The Neighborhood Maps:</h2>
 
 <div class="thumb-grid">
-  <a href="../index.html" class="thumb-card">
+  <a href="nyc-bleecker.html" class="thumb-card">
     <img src="../map-ny/NY-Bleecker-Full.jpg" alt="Bleecker / West Village">
     <div class="thumb-label">Bleecker / West Village</div>
   </a>
@@ -393,17 +441,18 @@ But if you must go have your hail a taxi movie moment, just know it's gonna be e
 </section>
 
 </main>
-  <footer class="site-footer">
-  <div class="footer-left">
-    <span class="footer-tagline">shop till that market drops!</span>
-  </div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
 
-  <div class="footer-center">
-    <a href="#top">↑ BACK TO TOP</a>
-  </div>
-
-  <div class="footer-right">
-    <a href="../about.html">ABOUT | CONTACT</a>
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
   </div>
 </footer>
 </body>

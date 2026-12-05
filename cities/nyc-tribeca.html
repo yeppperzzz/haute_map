@@ -32,41 +32,86 @@
         </a>
       </div>
 
-      <nav class="nav-links">
-        <div class="dropdown">
-          <button class="dropdown-trigger">
-            Let's explore!
-            <span class="arrow">▾</span>
-          </button>
-          <ul class="dropdown-menu">
-            <li><a href="../cities/nyc.html">New York</a></li>
-            <li><a href="../cities/la.html">Los Angeles</a></li>
-            <li><a href="../cities/london.html">London</a></li>
+      <nav class="hm-nav">
+  <!-- New York -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="../cities/nyc.html">New York</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/nyc.html">NYC Overview</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-evil.html">East Village</a></li>
+      <li><a href="../cities/nyc-fidi.html">Financial District</a></li>
+      <li><a href="../cities/nyc-flatiron.html">Flatiron</a></li>
+      <li><a href="../cities/nyc-les.html">Lower East Side</a></li>
+      <li><a href="../cities/nyc-lowermid.html">Lower Midtown</a></li>
+      <li><a href="../cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
+      <li><a href="../cities/nyc-midtown.html">Midtown</a></li>
+      <li><a href="../cities/nyc-nolita.html">Nolita / Noho</a></li>
+      <li><a href="../cities/nyc-nomad.html">Nomad</a></li>
+      <li><a href="../cities/nyc-soho.html">SoHo</a></li>
+      <li><a href="../cities/nyc-times.html">Times Square</a></li>
+      <li><a href="../cities/nyc-tribeca.html">Tribeca</a></li>
+      <li><a href="../cities/nyc-ues1.html">Upper East Side 1</a></li>
+      <li><a href="../cities/nyc-ues2.html">Upper East Side 2</a></li>
+      <li><a href="../cities/nyc-ues3.html">Upper East Side 3</a></li>
+      <li><a href="../cities/nyc-uws.html">Upper West Side</a></li>
+      <li><a href="../cities/nyc-bleecker.html">West Village</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-brooklyn.html">Cobble Hill</a></li>
+      <li><a href="../cities/nyc-hoboken.html">Hoboken</a></li>
+      <li><a href="../cities/nyc-williamsburg.html">Williamsburg</a></li>
+      <li class="hm-divider"><a href="../cities/nyc-easthampton.html">East Hampton</a></li>
+      <li><a href="../cities/nyc-princeton.html">Princeton, NJ</a></li>
+      <li><a href="../cities/nyc-southampton.html">Southampton</a></li>
+      <li><a href="../cities/nyc-westport.html">Westport, CT</a></li>
+    </ul>
+  </div>
+
+  <!-- Los Angeles -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="../cities/la.html">Los Angeles</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/la.html">LA Overview</a></li>
+      <li class="hm-divider"><a href="../cities/la-beverly.html">Beverly Hills</a></li>
+      <li><a href="../cities/la-downtown.html">Downtown</a></li>
+      <li><a href="../cities/la-labrea.html">La Brea</a></li>
+      <li><a href="../cities/la-larchmont.html">Larchmont</a></li>
+      <li><a href="../cities/la-montana.html">Montana Avenue</a></li>
+      <li><a href="../cities/la-santamonica.html">Santa Monica</a></li>
+      <li><a href="../cities/la-silverlake.html">Silverlake</a></li>
+      <li><a href="../cities/la-venice.html">Venice / Abbot Kinney</a></li>
+      <li><a href="../cities/la-melrose.html">WeHo - Melrose</a></li>
+      <li><a href="../cities/la-robertson.html">WeHo - Robertson</a></li>
+    </ul>
+  </div>
+
+  <!-- Keep Exploring -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="../cities/london.html">London</a></li>
+            <li><a href="../cities/miami.html">Miami</a></li>
             <li><a href="../cities/paris.html">Paris</a></li>
-            <li class="menu-divider"><a href="../cities/americas.html">Americas</a></li>
+            <li><a href="../cities/sf.html">San Francisco</a></li>
+            <li><a href="../cities/toronto.html">Toronto</a></li>
+            <li class="hm-divider"><a href="../cities/americas.html">Americas</a></li>
             <li><a href="../cities/europe.html">Europe</a></li>
             <li><a href="../cities/asia.html">Asia</a></li>
-            <li class="menu-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
-
-          </ul>
-        </div>
-      </nav>
+            <li class="hm-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
+      </ul>
+  </div>
+</nav>
     </div>
   </header>
 
   <main class="container">
     <div class="breadcrumb"><a href="../cities/nyc.html">It's New York f*cking city!</a></div>
     <h1>TRIBECA - Triangle Below Canal</h1>
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    When one thinks of Tribeca they may think of Taylor Swift.  Yes, she and many many other 
-    ubiquitous celebutantes do own
-  very expensive real estate in the hood.  What is more exciting are the scattered high end
-design forward boutiques in the area.  Think Thom Browne and less Balenciaga trash bags.
-It's an amazing time to just wander and enjoy the peaceful serenity of shopping here.  No crowds,
-no tourists, no high pressure shopsistants.  If you ever wonder why anyone would want to live in the city,
-come take a day and you'll be cashing out your trust fund for a unit in Taylor's
-building too.</div>
-
+<!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <span class="nav-label">EXPLORE NEARBY:</span>
+        <a href="../cities/nyc-soho.html" class="hood-pill">SOHO</a>
+      </div>
+    </div>
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
       <img src="../map-ny/NY-Tribeca-Full.jpg" alt="Bleecker Street West Village Shopping Map">
@@ -90,45 +135,15 @@ building too.</div>
       <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
     </div>
 
-    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
-    <div class="neighborhood-nav">
-      <div class="nearby-group">
-        <span class="nav-label">EXPLORE NEARBY:</span>
-        <a href="../cities/nyc-soho.html" class="hood-pill">SOHO</a>
-        
-      </div>
-
-      <details class="more-nyc-drawer">
-        <summary class="drawer-trigger">
-          CHECK HERE: MORE NYC GOODNESS <span class="drawer-arrow">▸</span>
-        </summary>
-        
-        <div class="drawer-links">
-          <a href="../cities/nyc.html" class="hood-pill">NYC OVERVIEW</a>
-          <a href="../cities/nyc-evil.html" class="hood-pill">E VILLAGE</a>
-          <a href="../cities/nyc-fidi.html" class="hood-pill">FINANCIAL DIST</a>
-          <a href="../cities/nyc-flatiron.html" class="hood-pill">FLATIRON</a>
-          <a href="../../cities/nyc-les.html" class="hood-pill">LES</a>
-          <a href="../cities/nyc-lowermid.html" class="hood-pill">LOWER MIDTOWN</a>
-          <a href="../cities/nyc-meatpacking.html" class="hood-pill">MEATPACKING DIST</a>
-          <a href="../cities/nyc-midtown.html" class="hood-pill">MIDTOWN</a>
-          <a href="../cities/nyc-nolita.html" class="hood-pill">NOLITA - NOHO</a>
-          <a href="../cities/nyc-nomad.html" class="hood-pill">NOMAD</a>
-          <a href="../cities/nyc-soho.html" class="hood-pill">SOHO</a>
-          <a href="../cities/nyc-times.html" class="hood-pill">TIMES SQUARE</a>
-          <a href="../cities/nyc-tribeca.html" class="hood-pill">TRIBECA</a>
-          <a href="../cities/nyc-ues1.html" class="hood-pill">UPPER E SIDE 1</a>
-          <a href="../cities/nyc-ues2.html" class="hood-pill">UES 2</a>
-          <a href="../cities/nyc=ues3.html" class="hood-pill">UES 3</a>
-          <a href="../cities/nyc-uws.html" class="hood-pill">UPPER W SIDE</a>
-          <a href="../cities/nyc-bleecker.html" class="hood-pill">WEST VILLAGE</a>
-          <a href="../cities/nyc-williamsburg.html" class="hood-pill">WILLIAMSBURG</a>
-          <a href="../cities/nyc-brooklyn.html" class="hood-pill">COBBLE - CARROLL GARDENS</a>
-          <a href="../cities/nyc-hoboken.html" class="hood-pill">HOBOKEN, NJ</a>
-        </div>
-      </details>
-    </div>
-
+<div class="breadcrumb2"><strong>THE VIBE:</strong>
+    When one thinks of Tribeca they may think of Taylor Swift.  Yes, she and many many other 
+    ubiquitous celebutantes do own
+  very expensive real estate in the hood.  What is more exciting are the scattered high end
+design forward boutiques in the area.  Think Thom Browne and less Balenciaga trash bags.
+It's an amazing time to just wander and enjoy the peaceful serenity of shopping here.  No crowds,
+no tourists, no high pressure shopsistants.  If you ever wonder why anyone would want to live in the city,
+come take a day and you'll be cashing out your trust fund for a unit in Taylor's
+building too.</div>
     <!-- STREET ADDRESS DIRECTORY -->
     <h2 class="directory-title">The Address Book:</h2>
 
@@ -166,18 +181,18 @@ building too.</div>
   </div>
 
 </main>
-  <footer class="site-footer">
-  <div class="footer-left">
-    <span class="footer-tagline">shop till that market drops!</span>
-  </div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
 
-  <div class="footer-center">
-    <a href="#top">↑ BACK TO TOP</a>
-    <a href="nyc.html">NYC OVERVIEW</a>
-  </div>
-
-  <div class="footer-right">
-    <a href="../about.html">ABOUT | CONTACT</a>
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
   </div>
 </footer>
 </body>
