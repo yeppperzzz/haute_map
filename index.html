@@ -1,5 +1,3 @@
- 
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -16,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Codystar:wght@300;400&family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Faster+One&family=Permanent+Marker&family=Rock+Salt&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">  <!-- Main Stylesheet -->
-  <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="style.css">
 </head>
 <body id="top">
 
@@ -34,25 +32,75 @@
         </a>
       </div>
 
-      <nav class="nav-links">
-        <div class="dropdown">
-          <button class="dropdown-trigger">
-            Let's explore!
-            <span class="arrow">▾</span>
-          </button>
-          <ul class="dropdown-menu">
-            <li><a href="cities/nyc.html">New York</a></li>
-            <li><a href="cities/la.html">Los Angeles</a></li>
-            <li><a href="cities/london.html">London</a></li>
+      <nav class="hm-nav">
+  <!-- New York -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="cities/nyc.html">New York</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="cities/nyc.html">NYC Overview</a></li>
+      <li class="hm-divider"><a href="cities/nyc-evil.html">East Village</a></li>
+      <li><a href="cities/nyc-fidi.html">Financial District</a></li>
+      <li><a href="cities/nyc-flatiron.html">Flatiron</a></li>
+      <li><a href="cities/nyc-les.html">Lower East Side</a></li>
+      <li><a href="cities/nyc-lowermid.html">Lower Midtown</a></li>
+      <li><a href="cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
+      <li><a href="cities/nyc-midtown.html">Midtown</a></li>
+      <li><a href="cities/nyc-nolita.html">Nolita / Noho</a></li>
+      <li><a href="cities/nyc-nomad.html">Nomad</a></li>
+      <li><a href="cities/nyc-soho.html">SoHo</a></li>
+      <li><a href="cities/nyc-times.html">Times Square</a></li>
+      <li><a href="cities/nyc-tribeca.html">Tribeca</a></li>
+      <li><a href="cities/nyc-ues1.html">Upper East Side 1</a></li>
+      <li><a href="cities/nyc-ues2.html">Upper East Side 2</a></li>
+      <li><a href="cities/nyc-ues3.html">Upper East Side 3</a></li>
+      <li><a href="cities/nyc-uws.html">Upper West Side</a></li>
+      <li><a href="cities/nyc-bleecker.html">West Village</a></li>
+      <li class="hm-divider"><a href="cities/nyc-brooklyn.html">Cobble Hill</a></li>
+      <li><a href="cities/nyc-hoboken.html">Hoboken</a></li>
+      <li><a href="cities/nyc-williamsburg.html">Williamsburg</a></li>
+      <li class="hm-divider"><a href="cities/nyc-easthampton.html">East Hampton</a></li>
+      <li><a href="cities/nyc-princeton.html">Princeton, NJ</a></li>
+      <li><a href="cities/nyc-southampton.html">Southampton</a></li>
+      <li><a href="cities/nyc-westport.html">Westport, CT</a></li>
+    </ul>
+  </div>
+
+  <!-- Los Angeles -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger"><a href="cities/la.html">Los Angeles</a><span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="cities/la.html">LA Overview</a></li>
+      <li class="hm-divider"><a href="cities/la-beverly.html">Beverly Hills</a></li>
+      <li><a href="cities/la-downtown.html">Downtown</a></li>
+      <li><a href="cities/la-labrea.html">La Brea</a></li>
+      <li><a href="cities/la-larchmont.html">Larchmont</a></li>
+      <li><a href="cities/la-montana.html">Montana Avenue</a></li>
+      <li><a href="cities/la-santamonica.html">Santa Monica</a></li>
+      <li><a href="cities/la-silverlake.html">Silverlake</a></li>
+      <li><a href="cities/la-venice.html">Venice / Abbot Kinney</a></li>
+      <li><a href="cities/la-melrose.html">WeHo - Melrose</a></li>
+      <li><a href="cities/la-robertson.html">WeHo - Robertson</a></li>
+    </ul>
+  </div>
+
+  <!-- Keep Exploring -->
+  <div class="hm-menu">
+    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
+    <ul class="hm-list">
+      <li><a href="cities/london.html">London</a></li>
+            <li><a href="cities/miami.html">Miami</a></li>
             <li><a href="cities/paris.html">Paris</a></li>
-            <li class="menu-divider"><a href="cities/americas.html">Americas</a></li>
+            <li><a href="cities/sf.html">San Francisco</a></li>
+            <li><a href="cities/toronto.html">Toronto</a></li>
+            <li class="hm-divider"><a href="cities/americas.html">Americas</a></li>
             <li><a href="cities/europe.html">Europe</a></li>
             <li><a href="cities/asia.html">Asia</a></li>
-            <li class="menu-divider"><a href="cities/ny/ny.html">Coming Soon!</a></li>
+            <li class="hm-divider"><a href="cities/upnext.html">Coming Soon!</a></li>
+      </ul>
+  </div>
+</nav>
 
-          </ul>
-        </div>
-      </nav>
+      
     </div>
   </header>
 
@@ -70,24 +118,6 @@
       <div class="city-leadfrontsub"><br>It's the intersection of fashion, retail,
       urban exploration and a blind ♥ of cartography.</div>
   </p>
-
-    <div class="breadcrumb2front">
-      <strong>These HauteMaps document some of the best 
-        shopping neighborhoods around the world.</strong>   
-        Think less Dubai Mall... more 
-      SoHo or Mayfair.  
-      We try to take a different approach to a guided urban
-      exploration.  Instead of giving you a highly curated,
-      often sponsored... take on a city shopping guide; we
-      think giving you highly detailed maps of walkable
-      neighborhoods with options is more important than just sharing
-      our opinion.  You can visually take in all the options, we
-      may offer our perspective, but in the in the end it's
-    a choose your own adventure experience. <strong>120+ area maps
-      and growing!
-    </strong>
-</div>
-
 <section class="featured-carousel-section">
   <div class="carousel-header">
     
@@ -186,6 +216,22 @@
     <button type="button" class="carousel-btn next" onclick="scrollGallery(440)" aria-label="Scroll right">›</button>
   </div>
 </section>
+    <div class="breadcrumb2front">
+      <strong>These HauteMaps document some of the best 
+        shopping neighborhoods around the world.</strong>   
+        Think less Dubai Mall... more 
+      SoHo or Mayfair.  
+      We try to take a different approach to a guided urban
+      exploration.  Instead of giving you a highly curated,
+      often sponsored... take on a city shopping guide; we
+      think giving you highly detailed maps of walkable
+      neighborhoods with options is more important than just sharing
+      our opinion.  You can visually take in all the options, we
+      may offer our perspective, but in the in the end it's
+    a choose your own adventure experience. <strong>120+ area maps
+      and growing!
+    </strong><br><br><br>
+</div>
 
 <script>
   function scrollGallery(distance) {
@@ -226,17 +272,18 @@ about maps and shit....
   </div>
 
 </main>
-  <footer class="site-footer">
-  <div class="footer-left">
-    <span class="footer-tagline">shop till that market drops!</span>
-  </div>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
 
-  <div class="footer-center">
-    <a href="#top">↑ BACK TO TOP</a>
-  </div>
-
-  <div class="footer-right">
-    <a href="../about.html">ABOUT | CONTACT</a>
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
   </div>
 </footer>
 </body>

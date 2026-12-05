@@ -1,4 +1,6 @@
 /* === HAUTEMAP EDITORIAL THEME === */
+
+
 :root {
   --bg: #ffffff;
   --text: #111111;
@@ -9,6 +11,11 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  overflow-x: clip;
+  max-width: 100%;
+}
 
 body {
    font-family: 'Raleway', sans-serif;background: var(--bg);
@@ -116,105 +123,77 @@ a:hover { color: var(--accent); }
 }
 
 
-.nav-links { display: flex; gap: 24px; 
-  
-  font-size: 0.9rem; font-weight: 600; 
-  text-transform: uppercase; letter-spacing: 0.04em; 
-background-color: transparent;}
-.nav-links-sub {  flex; gap: 24px; font-size: 
-  0.9rem; font-weight: 600; text-transform: uppercase; 
-  letter-spacing: 0.04em; 
-position: fixed;  right: 0px;  padding-right:16px;
-z-index: 100;}
-
-/* Container: sets the anchor point for the absolute menu */
-.dropdown {
-  background-color: transparent;
-  position: relative;
-  display: inline-block;
-  font-family: system-ui, -apple-system, sans-serif;
-}
-
-/* Trigger Button */
-.dropdown-trigger {
-  color: #ffffff;
-  padding: 7px 12px;
-  font-size: 13px;
-  font-family: "Permanent Marker", cursive;
-  font-weight: 400;
-  font-style: normal;
-  font-weight: 500;
-  cursor: auto;
-  border: none;
+.hm-nav {
   display: flex;
   align-items: center;
-  gap: 8px;
-  background-color: transparent;
-  transition: background-color 0.2s ease;
+  gap: 20px; /* Controls spacing between the 3 triggers */
 }
-.dropdown-trigger-sub {
-  color: #ffffff;
-  padding: 7px 12px;
-  font-size: 13px;
+
+.hm-menu {
+   position: relative;
+  padding-bottom: 8px; /* Creates the visual gap while keeping the mouse inside .hm-menu */
+  margin-bottom: -8px;
+}
+
+/* Trigger Buttons (Permanent Marker) */
+.hm-trigger {
   font-family: "Permanent Marker", cursive;
+  font-size: 0.95rem;
   font-weight: 400;
-  font-style: normal;
-  width:131px;
-  font-weight: 500;
-  background-image: url("images/dark_leather.jpg");
-  cursor: auto;
+  color: #ffffff;
+  background: transparent;
   border: none;
-  display: flex;
+  padding: 6px 0;
+  margin: 0;
+  cursor: pointer;
+  display: inline-flex;
   align-items: center;
-  gap: 8px;
-  background-color: transparent;
-  transition: background-color 0.2s ease;
+  gap: 6px;
 }
 
-.dropdown-trigger:hover {
-  opacity: 90%;
-}
-
-/* Smooth arrow rotation */
-.arrow {
+.hm-trigger span {
   display: inline-block;
-  transition: transform 0.25s ease;
+  transition: transform 0.2s ease;
 }
 
-.dropdown:hover .arrow,
-.dropdown:focus-within .arrow {
+.hm-menu:hover .hm-trigger span,
+.hm-menu:focus-within .hm-trigger span {
   transform: rotate(180deg);
 }
 
-/* Dropdown Menu Card (Hidden state) */
-.dropdown-menu {
-  position: absolute;
-  top: calc(100% + 8px); /* Adds a small gap below the button */
+/* Dropdown List Box (Uniform Width) */
+.hm-list {
+position: absolute;
+  top: 100%; /* Sits flush against .hm-menu with zero dead zone */
   left: 0;
-  min-width: 100%;
-  margin: 0;
-  
+  width: 195px;
+  max-height: 70vh;
+  overflow-y: auto;
+  overflow-x: hidden;
   list-style: none;
-  background-color: transparent;
-  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
-  z-index: 100;
-
-  /* Animation starting point */
+  margin: 0;
+  padding: 4px 0;
+  background-color: rgba(229, 229, 229, 0.96);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  z-index: 500;
   opacity: 0;
+   max-height: 70vh;      /* Caps the menu at 70% of the browser window height */
+  overflow-y: auto;      /* Adds a scrollbar only when the list is taller than 70vh */
+  overflow-x: hidden;
   visibility: hidden;
-  transform: translateY(-10px);
+  transform: translateY(-6px);
   pointer-events: none;
-  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
 }
 
-.dropdown-menu li.menu-divider {
-  border-top: 1px dashed #888888;
-  margin-top: 4px;
-  padding-top: 4px;
+/* Aligns rightmost menu to right edge so it stays on screen */
+.hm-menu:last-child .hm-list {
+  left: auto;
+  right: 0;
 }
 
-/* Invisible bridge so the menu doesn't close when moving the mouse across the gap */
-.dropdown-menu::before {
+/* Invisible hover bridge so menu stays open while moving cursor */
+.hm-list::before {
   content: "";
   position: absolute;
   top: -10px;
@@ -223,35 +202,37 @@ z-index: 100;}
   height: 10px;
 }
 
-/* Reveal state on hover or keyboard tab focus */
-.dropdown:hover .dropdown-menu,
-.dropdown:focus-within .dropdown-menu {
-  opacity: 90%;
-  background-color: #e5e5e5;
+.hm-menu:hover .hm-list,
+.hm-menu:focus-within .hm-list {
+  opacity: 1;
   visibility: visible;
   transform: translateY(0);
   pointer-events: auto;
 }
 
-/* Menu Links */
-.dropdown-menu li a {
+/* Dropdown Links (Raleway) */
+.hm-list li a {
   display: block;
-  padding: 10px 14px;
+  padding: 8px 14px;
+  font-family: 'Raleway', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
   color: #3f4246;
   text-decoration: none;
-  font-size: 12px;
-  font-family: "Permanent Marker", cursive;
-  font-weight: 400;
-  font-style: normal;
-  transition: background-color 0.15s ease, padding-left 0.15s ease;
+  transition: background-color 0.15s ease, color 0.15s ease, padding-left 0.15s ease;
 }
 
-/* Subtle slide-right hover effect on links */
-.dropdown-menu li a:hover {
+.hm-list li a:hover {
   background-image: url("images/grey-cover.jpg");
   color: #fd4b04;
-  padding-left: 14px;
-  text-decoration: underline dashed black;
+  padding-left: 18px;
+  text-decoration: underline dashed #111111;
+}
+
+.hm-list li.hm-divider {
+  border-top: 1px dashed #888888;
+  margin-top: 4px;
+  padding-top: 4px;
 }
 
 /* === MAIN CONTAINER === */
@@ -404,7 +385,7 @@ h1 {
   font-weight: 800;
   letter-spacing: -0.02em;
   text-transform: uppercase;
-  width: fit-content;
+  width: 100%;
   height: fit-content;
   margin: 0;
   line-height: .8;
@@ -434,12 +415,10 @@ h1 {
   transition: background-color 0.15s ease, border-color 0.15s ease;
   
   /* TEMPORARY HELPER: Uncomment the line below while positioning your boxes so you can see them! */
- /* background: rgba(253, 75, 4, 0.25); border: 1px dashed #fd4b04; */
+ background: rgba(253, 75, 4, 0.25); border: 1px dashed #fd4b04; */
 }
 
-.map-hotspot:hover {
-  
-}
+
 
 /* Floating label that pops up on hover */
 .hotspot-tooltip {
@@ -645,9 +624,6 @@ h1 {
   display: none;
 }
 
-.drawer-trigger:hover {
-  
-}
 
 /* Rotate arrow horizontally when pulled open */
 .drawer-arrow {
@@ -713,8 +689,15 @@ h1 {
 .pill:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 
 .recommend-section { margin: 48px 0; padding-top: 32px; border-top: 1px dashed #cccccc; }
-.recommend-heading { text-align: center; font-family: "Faster One",
-  font-style: normal; font-size: 1.5rem; font-weight: 700; letter-spacing: 0.14em; color: #fd4b04; text-transform: uppercase; margin-bottom: 32px; }
+.recommend-heading { text-align: center; 
+  font-family: "Faster One", sans-serif;
+  font-style: normal; 
+  font-size: 1.5rem; 
+  font-weight: 700; 
+  letter-spacing: 0.14em; 
+  color: #fd4b04; 
+  text-transform: uppercase; 
+  margin-bottom: 32px;  }
 .recommend-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; align-items: start; }
 .rec-title { position: relative; text-align: center; font-size: 0.85rem; font-weight: 800; font-style: italic; letter-spacing: 0.1em; text-transform: uppercase; color: #111111; margin-bottom: 16px; }
 .rec-title::before { content: ""; position: absolute; top: 50%; left: 0; right: 0; height: 1.5px; background-color: #111111; z-index: 0; }
@@ -754,7 +737,7 @@ text-transform: uppercase;}
 }
 .zoom-hint {
   position: absolute;
-  top: -12px;
+  top: -35px;
   right: -12px;
   background: rgba(17, 17, 17, 0.85);
   color: #fff;
@@ -980,31 +963,6 @@ text-transform: uppercase;}
   margin: 0 auto;      /* Centers the 12px icon neatly inside the 20px column */
 }
 
-.site-footer {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 16px;
-  padding: 18px 24px;
-  margin-top: 48px;
-background-image: url(images/dark_leather.jpg);
-  color: #ffffff;
-  font-size: 12px;
-}
-
-.footer-tagline {
-  font-family: "Permanent Marker", cursive;
-  color: #ecfd04;
-  font-size: 14px;
-}
-
-.footer-center,
-.footer-right {
-  display: flex;
-  gap: 20px;
-}
-
 .site-footer a {
   color: #ffffff;
   text-decoration: none;
@@ -1015,6 +973,51 @@ background-image: url(images/dark_leather.jpg);
 .site-footer a:hover {
   color: #fd4b04;
 }
+
+
+
+.footer-tagline {
+  font-family: "Permanent Marker", cursive;
+  color: #ecfd04;
+  font-size: 15px;
+}
+
+
+.site-footer {
+  width: 100%;
+  background-image: url(images/dark_leather.jpg);
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.footer-inner {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.footer-brand {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+}
+
 
 .featured-carousel-section {
   margin: 36px 0;
