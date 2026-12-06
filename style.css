@@ -264,8 +264,8 @@ position: absolute;
   position: relative;
   top:0px;
   overflow: hidden;
-  -webkit-mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
-  mask-image: linear-gradient(to bottom, black 55%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
 }
 
 .topimage img {
@@ -331,7 +331,9 @@ font-family: "Silkscreen", sans-serif; }
   margin-bottom: 28px;
 font-family: 'Raleway', sans-serif; }
 
-.city-lead { font-size: 0.95rem; color: #222222; line-height: 1.65; padding: 20px 0 28px; margin-bottom: 28px; }
+.city-lead { font-size: 0.95rem; color: #222222; 
+  line-height: 1.65; padding: 0px 0 28px; 
+  margin-bottom: 12px; }
 .editorial-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-bottom: 40px; }
 .editorial-card h2 { font-size: 1.05rem; font-weight: 800; text-transform: uppercase; color: #fd4b04; border-bottom: 2px solid #111111; padding-bottom: 6px; margin-bottom: 12px; }
 .editorial-card p, .stay-list li { font-size: 0.85rem; color: #333333; line-height: 1.6; margin-bottom: 10px; }
@@ -443,20 +445,19 @@ h1 {
 
 .thumb-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr)); /* Use 4 (or 6) with minmax(0, 1fr) */
-  gap: 10px;
-  margin-bottom: 24px;
+  /* Change 4 to 6 (or 7) for more columns */
+  grid-template-columns: repeat(6, 1fr); 
+  gap: 12px;
 }
 .thumb-card {
   min-width: 0;
 }
 
-.thumb-card img {
+.thumb-grid img {
   width: 100%;
-  height: 60px;             /* Shorter thumbnail height keeps rows compact */
-  object-fit: cover;
+  aspect-ratio: 1 / 1; /* Forces a clean square shape regardless of screen width */
+  object-fit: cover;   /* Crops cleanly without squishing the map */
   display: block;
-  border-bottom: 1px solid #222222;
 }
 
 .thumb-card:hover {
@@ -489,19 +490,27 @@ h1 {
   color: #d8fd04;
 }
 
-/* Tablet: drops to 4 per row */
-@media (max-width: 960px) {
+/* Tablets / Smaller Laptops */
+@media (max-width: 1024px) {
   .thumb-grid {
     grid-template-columns: repeat(4, 1fr);
   }
 }
 
-/* Mobile: drops to 2 per row */
-@media (max-width: 580px) {
+/* Mobile Landscape / Small Tablets */
+@media (max-width: 768px) {
+  .thumb-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Mobile Portrait */
+@media (max-width: 480px) {
   .thumb-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
 
 .suburb-divider {
   font-size: 0.85rem;
@@ -734,6 +743,12 @@ text-transform: uppercase;}
   width: 100%;
   height: auto;
   display: block;
+}
+.area-intro{
+  font-family: "Rock Salt", cursive;
+  font-size: 25px;
+  color: black;
+  padding: 0px;
 }
 .zoom-hint {
   position: absolute;
@@ -1153,4 +1168,76 @@ text-transform: uppercase;}
 
 .square-card:hover .square-hood {
   color: #ffffff;
+}
+
+/* Header styling matching your fit-content heading preference */
+.cs-header {
+  margin-bottom: 2.5rem;
+}
+
+.cs-header h1 {
+  width: fit-content;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.35);
+  padding-bottom: 6px;
+  margin-bottom: 0.75rem;
+  letter-spacing: 0.12em;
+}
+
+.cs-sub {
+  font-size: 0.9rem;
+  opacity: 0.75;
+}
+
+.cs-section {
+  margin-bottom: 3rem;
+}
+
+.section-label {
+  font-size: 0.75rem;
+  letter-spacing: 0.15em;
+  opacity: 0.6;
+  margin-bottom: 1rem;
+}
+
+/* Locked state for your existing .thumb-card */
+.thumb-card.locked {
+  position: relative;
+  cursor: default;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.thumb-card.locked img {
+  filter: grayscale(100%) brightness(0.45);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.status-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  font-size: 0.55rem;
+  letter-spacing: 0.1em;
+  padding: 2px 5px;
+  background: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+/* Status text inside your existing .tag-right span */
+.store-list .status-text {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.55;
+  margin-left: auto;
+}
+
+/* Responsive fallback for smaller screens */
+@media (max-width: 768px) {
+  .thumb-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
