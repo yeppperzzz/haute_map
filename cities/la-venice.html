@@ -114,13 +114,13 @@
     </div>
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
-      <img src="../map-la/LA-Venice-Full.jpg" alt="Bleecker Street West Village Shopping Map">
+      <img src="../map-la/LA-Venice-Full.jpg" alt="LA-Venice-Full">
       <span class="zoom-hint">Click map to zoom</span>
     </div>
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map-la/LA-Venice-Full.jpg" alt="Bleecker Street Fullscreen Map" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map-la/LA-Venice-Full.jpg" alt="LA-Venice-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
     <!-- ICON MAP KEY BAR -->
