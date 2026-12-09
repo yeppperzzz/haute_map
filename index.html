@@ -243,32 +243,29 @@
 </script>
 
     <div class="breadcrumb3front">
-    <div class="breadcrumb3fronttexttop">One last thing :</div> 
-    All maps are to the same scale for 
-      a reason: why?  It's important to be able to compare 
-      a potential new shopping haunt to one you may have 
-      already visited, stalked and or pillaged.  
-      So with that said, they are all walkable in a roughly 
-      15-20 minute casual stroll across each map (hills, 
-      terrain, fleeling attacking Karens and or the 
-      occasional homeless nepo babies and stops for a 
-      shopping fix not included).
-    <br><br>We believe that the reborn 
-    explosion of mall culture across most of the world is 
-    a sign of civilization collapse and the dangers of 
-    global warming (don't believe us look at most retail 
-    in asia... but we get it, who wants to sweat in their 
-    cashmere while filming content for insta).  We strongly 
-    believe in supporting local walkable shopping hoods, 
-    So get out and get your stroll on.
-    <br><br><strong>We are constantly working to improve, update
-      and expand.  120+ maps and growing!</strong>
-<br><br>Ok so finally who is this intended for?  
-Anyone who enjoys a good play on words, a fashion pun, an interesting dive 
-into the ephemera that is retail, and anyone who cares 
-about maps and shit....
-<br><br>
-<div class="breadcrumb3fronttextbottom">Happy hunting, Enjoy !</div>
+    <div class="breadcrumb3fronttexttop">One of our favorite hoods:</div> 
+<div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="map-ny/NY-NolitaNoho-Full.jpg" alt="NYC Nolita Noho Map">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="map-ny/NY-NolitaNoho-Full.jpg" alt="NYC Nolita Noho Map" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="images/ast.png" alt=""><span>other</span></div>
+    </div>    
+<div class="breadcrumb3fronttexttop-maplabel"><a href="cities/miami.html"><strong>NY - NoLita / NoHo map</strong></a></div> 
   </div>
 
 </main>

@@ -257,7 +257,9 @@ position: absolute;
   padding-bottom: 20px;
   text-wrap: balance;
 }
-
+.quote {
+  font-family: Arial, Helvetica, sans-serif;
+}
 .topimage {
   width: 100%;
   height: 450px;
@@ -274,6 +276,24 @@ position: absolute;
   object-fit: cover;
   display: block;
 }
+.topimage-next {
+  width: 100%;
+  height: 450px;
+  position: relative;
+  top:0px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 20%, transparent 100%);
+}
+
+.topimage-next img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+   filter: contrast(118%) brightness(96%) saturate(85%);
+
+ }
 
 /* Pulls the title & intro up over the faded bottom of the image naturally */
 .city-hero-overlay {
@@ -373,6 +393,31 @@ font-family: 'Raleway', sans-serif; }
   padding: 10px;
    font-family: "Rock Salt", cursive;
 }
+.breadcrumb3fronttexttop {
+  font-size: 1.1rem;
+  color: black;
+  text-align: center;
+  padding: 10px;
+   font-family: "Rock Salt", cursive;
+}
+.breadcrumb3fronttexttop-center {
+  font-size: 1.1rem;
+  color: black;
+  text-align: center;
+  padding: 10px;
+  font-family: "Silkscreen", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.breadcrumb3fronttexttop-maplabel {
+  font-size: 13px;
+  color: black;
+  text-transform: uppercase;
+  text-align: left;
+  padding: 5px;
+family: 'Raleway', sans-serif;
+}
+
 .breadcrumb3fronttextbottom {
   font-size: 1.1rem;
   color: var(-muted);
@@ -380,7 +425,39 @@ font-family: 'Raleway', sans-serif; }
   padding: 10px;
    font-family: "Rock Salt", cursive;
 }
+.street-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
 
+.street-nav-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color:#3f4246;
+  margin-right: 4px;
+}
+
+.street-nav a {
+  display: inline-block;
+  padding: 5px 10px;
+  border: 1px dashed #3f4246;
+  font-size: 0.55rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #111;
+  background-color: #fff;
+  transition: all 0.15s ease;
+}
+
+.street-nav a:hover {
+  
+  border-color: #fa3c02;
+}
 h1 {
   border-bottom: 25px black solid;
   font-size: 2.8rem;
@@ -578,8 +655,9 @@ h1 {
 .hood-pill {
   display: inline-block;
   padding: 4px 8px;
-  font-size: 10px;
-  color: #2f3030;
+  font-size: 9px;      /* Slightly more compact */
+  font-weight: 500;      /* Keeps the thin letters from looking washed out */
+  color: #111111;        /* Darker black instead of #2f3030 */
   text-decoration: none;
   border: 1px dashed #888888;
   white-space: nowrap;
@@ -843,8 +921,8 @@ text-transform: uppercase;}
 
 /* Balanced 2-Column Masonry-Style Layout */
 .street-grid {
-  column-count: 2;       /* Splits content into 2 balanced columns on desktop */
-  column-gap: 48px;      /* Space between the left and right columns */
+  column-count: 3;       /* Splits content into 3 balanced columns on full-screen desktop */
+  column-gap: 40px;      /* Slightly tighter gap so 3 columns have plenty of breathing room */
   margin-top: 20px;
 }
 
@@ -852,7 +930,7 @@ text-transform: uppercase;}
 .street-block {
   break-inside: avoid;
   page-break-inside: avoid;
-  margin-bottom: 28px;   /* Vertical spacing between stacked streets */
+  margin-bottom: 10px;   /* Vertical spacing between stacked streets */
 }
 
 /* Street Headings (Bleecker Street, Charles Street, etc.) */
@@ -866,10 +944,36 @@ text-transform: uppercase;}
 
 
 
-.street-block ul { list-style: none; font-size: 0.82rem; }
-.street-block li { padding: 3px 0; display: flex; gap: 10px; }
-.num { font-weight: 700; min-width: 42px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.street-block ul { list-style: none; 
+  font-size: 0.82rem; padding-left: 0; }
+.street-block li { padding: 3px 0; display: flex; 
+  align-items: baseline; /* Keeps icons, numbers, and text aligned cleanly */
+  gap: 8px; }
+.num { font-weight: 700; min-width: 36px; 
+  color: var(--muted); 
+  font-variant-numeric: tabular-nums; }
 .tag { color: var(--muted); font-size: 0.85rem; }
+.store {
+  flex: 1;               /* Lets the store name take available space and push tag-right to the edge */
+}
+.tag-right { 
+  color: var(--muted); 
+  font-size: 0.78rem; 
+  text-align: right;
+}
+
+/* Responsive breakpoints so smaller screens don't look cramped */
+@media (max-width: 1150px) {
+  .street-grid {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 720px) {
+  .street-grid {
+    column-count: 1;
+  }
+}
 
 /* === CITY HUB PAGE (e.g., NY) === */
 .editorial-grid {
@@ -1235,9 +1339,16 @@ text-transform: uppercase;}
   margin-left: auto;
 }
 
-/* Responsive fallback for smaller screens */
+/* Tablets & small laptops (up to 768px wide) */
 @media (max-width: 768px) {
   .thumb-grid {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr); /* Keeps them compact and square */
+  }
+}
+
+/* Phones (up to 480px wide) */
+@media (max-width: 480px) {
+  .thumb-grid {
+    grid-template-columns: repeat(2, 1fr); /* Or repeat(3, 1fr) if you want smaller squares */
   }
 }
