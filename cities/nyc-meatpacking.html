@@ -18,96 +18,15 @@
 </head>
 <body id="top">
 
-  <header class="navbar">
-    <div class="topback"></div>
-    <div class="topbackright"></div>
-    <div class="topbackbottomblack"></div>
-
-    <div class="nav-inner">
-      <div class="text-container">
-        <a href="../index.html" class="logo">
-          <svg viewBox="0 0 450 100" class="dashed-text-svg">
-            <text x="0" y="75" class="hollow-dashed">hautemap</text>
-          </svg>
-        </a>
-      </div>
-
-      <nav class="hm-nav">
-  <!-- New York -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/nyc.html">New York</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/nyc.html">NYC Overview</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-evil.html">East Village</a></li>
-      <li><a href="../cities/nyc-fidi.html">Financial District</a></li>
-      <li><a href="../cities/nyc-flatiron.html">Flatiron</a></li>
-      <li><a href="../cities/nyc-les.html">Lower East Side</a></li>
-      <li><a href="../cities/nyc-lowermid.html">Lower Midtown</a></li>
-      <li><a href="../cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
-      <li><a href="../cities/nyc-midtown.html">Midtown</a></li>
-      <li><a href="../cities/nyc-nolita.html">Nolita / Noho</a></li>
-      <li><a href="../cities/nyc-nomad.html">Nomad</a></li>
-      <li><a href="../cities/nyc-soho.html">SoHo</a></li>
-      <li><a href="../cities/nyc-times.html">Times Square</a></li>
-      <li><a href="../cities/nyc-tribeca.html">Tribeca</a></li>
-      <li><a href="../cities/nyc-ues1.html">Upper East Side 1</a></li>
-      <li><a href="../cities/nyc-ues2.html">Upper East Side 2</a></li>
-      <li><a href="../cities/nyc-ues3.html">Upper East Side 3</a></li>
-      <li><a href="../cities/nyc-uws.html">Upper West Side</a></li>
-      <li><a href="../cities/nyc-bleecker.html">West Village</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-brooklyn.html">Cobble Hill</a></li>
-      <li><a href="../cities/nyc-hoboken.html">Hoboken</a></li>
-      <li><a href="../cities/nyc-williamsburg.html">Williamsburg</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-easthampton.html">East Hampton</a></li>
-      <li><a href="../cities/nyc-princeton.html">Princeton, NJ</a></li>
-      <li><a href="../cities/nyc-southampton.html">Southampton</a></li>
-      <li><a href="../cities/nyc-westport.html">Westport, CT</a></li>
-    </ul>
-  </div>
-
-  <!-- Los Angeles -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/la.html">Los Angeles</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/la.html">LA Overview</a></li>
-      <li class="hm-divider"><a href="../cities/la-beverly.html">Beverly Hills</a></li>
-      <li><a href="../cities/la-downtown.html">Downtown</a></li>
-      <li><a href="../cities/la-labrea.html">La Brea</a></li>
-      <li><a href="../cities/la-larchmont.html">Larchmont</a></li>
-      <li><a href="../cities/la-montana.html">Montana Avenue</a></li>
-      <li><a href="../cities/la-santamonica.html">Santa Monica</a></li>
-      <li><a href="../cities/la-silverlake.html">Silverlake</a></li>
-      <li><a href="../cities/la-venice.html">Venice / Abbot Kinney</a></li>
-      <li><a href="../cities/la-melrose.html">WeHo - Melrose</a></li>
-      <li><a href="../cities/la-robertson.html">WeHo - Robertson</a></li>
-    </ul>
-  </div>
-
-  <!-- Keep Exploring -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/london.html">London</a></li>
-            <li><a href="../cities/miami.html">Miami</a></li>
-            <li><a href="../cities/paris.html">Paris</a></li>
-            <li><a href="../cities/sf.html">San Francisco</a></li>
-            <li><a href="../cities/toronto.html">Toronto</a></li>
-            <li class="hm-divider"><a href="../cities/americas.html">Americas</a></li>
-            <li><a href="../cities/europe.html">Europe</a></li>
-            <li><a href="../cities/asia.html">Asia</a></li>
-            <li class="hm-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
-      </ul>
-  </div>
-</nav>
-    </div>
-  </header>
+  <div id="navbar-placeholder"></div>
 
   <main class="container">
     <div class="breadcrumb"><a href="../cities/nyc.html">It's New York f*cking city!</a></div>
-    <h1>The Meatpacking District</h1>
+    <h1>Meatpacking District - West Chelsea</h1>
    
 <div class="neighborhood-nav">
       <div class="nearby-group">
+        <a href="../cities/nyc.html" class="hood-pill">NY OVERVIEW</a>
         <span class="nav-label">EXPLORE NEARBY:</span>
         <a href="../cities/nyc-bleecker.html" class="hood-pill">WEST VILLAGE</a>
         <a href="../cities/nyc-flatiron.html" class="hood-pill">FLATIRON</a>
@@ -121,7 +40,7 @@
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map-ny/NY-Bleecker-Full.jpg" alt="NY-Bleecker-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map-ny/NY-Meatpacking-Full.jpg" alt="NY-Bleecker-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
     <!-- ICON MAP KEY BAR -->
@@ -137,19 +56,33 @@
     </div>
 
  <div class="breadcrumb2"><strong>THE VIBE:</strong>There is perhaps no part
-    of Manhattan that has changed as much in the 25 years since 9/11...
+    of Manhattan that has changed as drastically in the 25 years since 9/11...
   On that note you should not expect the meatpackers and hookers of yesteryear but
 instead niche luxury houses seeking cred, models with bottles and 
 finance / tech bros chasing said models.  It can be fun if you grab a table on the
 Gansevoort Triangle and enjoy the show.  If that's not your speed go grab a 
-fancy coffee and browse the curious apartment buildings along the HighLine.
-If SoHo is a little too much extreme shopping at least, here you
+fancy coffee and browse the curious apartment buildings along the High Line.
+If SoHo is a little too much extreme shopping, at least here you
 get a show with your purchase...</div>
     <!-- STREET ADDRESS DIRECTORY -->
     <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="nearby-group" style="margin-bottom: 24px;">
+  <span class="nav-label">JUMP TO STREET:</span>
+  <a href="#gansevoort" class="hood-pill">GANSEVOORT</a>
+  <a href="#greenwich" class="hood-pill">GREENWICH AVE</a>
+  <a href="#horatio" class="hood-pill">HORATIO ST</a>
+   <a href="#hudson" class="hood-pill">HUDSON ST</a>
+  <a href="#jane" class="hood-pill">JANE ST</a>
+  <a href="#washington" class="hood-pill">WASHINGTON ST</a>
+  <a href="#seventh" class="hood-pill">SEVENTH</a>
+  <a href="#ninth" class="hood-pill">NINTH AVE</a>
+  <a href="#tenth" class="hood-pill">TENTH AVE</a>
+<a href="#west13" class="hood-pill">WEST 13 ST</a>
+<a href="#west14" class="hood-pill">WEST 14 ST</a>
+<a href="#west20" class="hood-pill">WEST 20 ST</a>
+</div>
     <div class="street-grid">
-<div class="street-block">
+<div class="street-block" id="gansevoort">
   <h3>Gansevoort Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Marni</span><span class="tag-right"></span></li>
@@ -163,14 +96,14 @@ get a show with your purchase...</div>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">60</span><span class="store">Aesop</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">62</span><span class="store">Belstaff</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">64</span><span class="store">Frame</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">67</span><span class="store">Krewe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">66</span><span class="store">Zegna</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">67</span><span class="store">Krewe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">72</span><span class="store">Saint Laurent</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">82</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="greenwich">
   <h3>Greenwich Avenue</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">37</span><span class="store">Jones Road</span><span class="tag-right"></span></li>
@@ -178,19 +111,18 @@ get a show with your purchase...</div>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">94</span><span class="store">Frederic Malle</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">106</span><span class="store">Odin</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">121</span><span class="store">Otte</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">123</span><span class="store">Techin</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">125</span><span class="store">Alexis Bittar</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="horatio">
   <h3>Horatio Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">59</span><span class="store">Christian Louboutin</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="hudson">
   <h3>Hudson Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">649</span><span class="store">Barton Perreira</span><span class="tag-right"></span></li>
@@ -199,14 +131,14 @@ get a show with your purchase...</div>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="jane">
   <h3>Jane Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">95</span><span class="store">Lingua Franca</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="washington">
   <h3>Washington Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">755</span><span class="store">Chrome Hearts</span><span class="tag-right"></span></li>
@@ -220,31 +152,24 @@ get a show with your purchase...</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">821</span><span class="store">Greyson</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">823</span><span class="store">Caudalie</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">827</span><span class="store">Vrai</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">829</span><span class="store">Tiziano Zorsan</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">829</span><span class="store">Tiziano Zorzan</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">831</span><span class="store">Zadig + Voltaire</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">833</span><span class="store">Vince</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">863</span><span class="store">Studs</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">869</span><span class="store">Paige</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">874</span><span class="store">Diane Von Furstenberg</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">874</span><span class="store">Diane von Furstenberg</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">875</span><span class="store">Breitling</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">875</span><span class="store">Cadar</span><span class="tag-right"></span></li>
   </ul>
 </div>
-<div class="street-block">
+<div class="street-block" id="seventh">
   <h3>Seventh Avenue</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">177</span><span class="store">Malin + Goetz</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
-  <h3>Eighth Avenue</h3>
-  <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">54-60</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
-  </ul>
-</div>
-
-<div class="street-block">
+<div class="street-block" id="ninth">
   <h3>Ninth Avenue</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Loro Piana</span><span class="tag-right"></span></li>
@@ -252,31 +177,23 @@ get a show with your purchase...</div>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">21-27</span><span class="store">Sephora</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">29-35</span><span class="store">Rolex</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">33</span><span class="store">Baccarat</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">75</span><span class="store">Chelsea Market</span><span class="tag-right">Moscot</span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">75</span><span class="store">Chelsea Market</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Moscot</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">174</span><span class="store">Aesop</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="tenth">
   <h3>Tenth Avenue</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">112</span><span class="store">Comme des Garcons Pocket</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">112</span><span class="store">Comme des Garçons</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
-  <h3>West 4 Street</h3>
-  <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">267</span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">296</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">298</span><span class="store">Gorjana</span><span class="tag-right"></span></li>
-  </ul>
-</div>
-
-<div class="street-block">
+<div class="street-block" id="west13">
   <h3>West 13 Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">402</span><span class="store">All Saints</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">402</span><span class="store">AllSaints</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">405</span><span class="store">Sandro</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">405</span><span class="store">Maje</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">406</span><span class="store">Leica</span><span class="tag-right"></span></li>
@@ -284,42 +201,30 @@ get a show with your purchase...</div>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="west14">
   <h3>West 14 Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">400</span><span class="store">Gucci</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">408</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">408</span><span class="store">Fjall Raven</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">408</span><span class="store">Fjällräven</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">414</span><span class="store">Intimissimi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">420</span><span class="store">Asics</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">435</span><span class="store">Lladro</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">435</span><span class="store">Lladró</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
+<div class="street-block" id="west20">
   <h3>West 20 Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">511</span><span class="store">Steven Alan</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
-<div class="street-block">
-  <h3>West 22 Street</h3>
-  <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">520</span><span class="store">Comme des Garcons</span><span class="tag-right"></span></li>
-  </ul>
-</div>  
 </div>
-  <div class="breadcrumb3"><b>A brief community note:</b> One thing in life that is certain
-    is that retail is always in motion; and like a bad ex lover they are always
-    ghosting you, moving randomly in the middle of the night and
-    then appearing out of nowhere when you least expect them...  With
-    that said we do our best to keep the maps and listings up to date.
-    But alas, we are (despite our own delusions) not perfect.  So please
-    feel free to reach out so we can keep you awesome
-    fashionistas in motion and on that chase after that next
-    retail fix.  Enjoy!
-  </div>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
 
 </main>
 <footer class="site-footer">
@@ -336,5 +241,6 @@ get a show with your purchase...</div>
     </div>
   </div>
 </footer>
+<script src="../nav.js"></script>
 </body>
 </html>

@@ -18,89 +18,7 @@
 </head>
 <body id="top">
 
-  <header class="navbar">
-    <div class="topback"></div>
-    <div class="topbackright"></div>
-    <div class="topbackbottomblack"></div>
-
-    <div class="nav-inner">
-      <div class="text-container">
-        <a href="../index.html" class="logo">
-          <svg viewBox="0 0 450 100" class="dashed-text-svg">
-            <text x="0" y="75" class="hollow-dashed">hautemap</text>
-          </svg>
-        </a>
-      </div>
-
-      <nav class="hm-nav">
-  <!-- New York -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/nyc.html">New York</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/nyc.html">NYC Overview</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-evil.html">East Village</a></li>
-      <li><a href="../cities/nyc-fidi.html">Financial District</a></li>
-      <li><a href="../cities/nyc-flatiron.html">Flatiron</a></li>
-      <li><a href="../cities/nyc-les.html">Lower East Side</a></li>
-      <li><a href="../cities/nyc-lowermid.html">Lower Midtown</a></li>
-      <li><a href="../cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
-      <li><a href="../cities/nyc-midtown.html">Midtown</a></li>
-      <li><a href="../cities/nyc-nolita.html">Nolita / Noho</a></li>
-      <li><a href="../cities/nyc-nomad.html">Nomad</a></li>
-      <li><a href="../cities/nyc-soho.html">SoHo</a></li>
-      <li><a href="../cities/nyc-times.html">Times Square</a></li>
-      <li><a href="../cities/nyc-tribeca.html">Tribeca</a></li>
-      <li><a href="../cities/nyc-ues1.html">Upper East Side 1</a></li>
-      <li><a href="../cities/nyc-ues2.html">Upper East Side 2</a></li>
-      <li><a href="../cities/nyc-ues3.html">Upper East Side 3</a></li>
-      <li><a href="../cities/nyc-uws.html">Upper West Side</a></li>
-      <li><a href="../cities/nyc-bleecker.html">West Village</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-brooklyn.html">Cobble Hill</a></li>
-      <li><a href="../cities/nyc-hoboken.html">Hoboken</a></li>
-      <li><a href="../cities/nyc-williamsburg.html">Williamsburg</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-easthampton.html">East Hampton</a></li>
-      <li><a href="../cities/nyc-princeton.html">Princeton, NJ</a></li>
-      <li><a href="../cities/nyc-southampton.html">Southampton</a></li>
-      <li><a href="../cities/nyc-westport.html">Westport, CT</a></li>
-    </ul>
-  </div>
-
-  <!-- Los Angeles -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/la.html">Los Angeles</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/la.html">LA Overview</a></li>
-      <li class="hm-divider"><a href="../cities/la-beverly.html">Beverly Hills</a></li>
-      <li><a href="../cities/la-downtown.html">Downtown</a></li>
-      <li><a href="../cities/la-labrea.html">La Brea</a></li>
-      <li><a href="../cities/la-larchmont.html">Larchmont</a></li>
-      <li><a href="../cities/la-montana.html">Montana Avenue</a></li>
-      <li><a href="../cities/la-santamonica.html">Santa Monica</a></li>
-      <li><a href="../cities/la-silverlake.html">Silverlake</a></li>
-      <li><a href="../cities/la-venice.html">Venice / Abbot Kinney</a></li>
-      <li><a href="../cities/la-melrose.html">WeHo - Melrose</a></li>
-      <li><a href="../cities/la-robertson.html">WeHo - Robertson</a></li>
-    </ul>
-  </div>
-
-  <!-- Keep Exploring -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/london.html">London</a></li>
-            <li><a href="../cities/miami.html">Miami</a></li>
-            <li><a href="../cities/paris.html">Paris</a></li>
-            <li><a href="../cities/sf.html">San Francisco</a></li>
-            <li><a href="../cities/toronto.html">Toronto</a></li>
-            <li class="hm-divider"><a href="../cities/americas.html">Americas</a></li>
-            <li><a href="../cities/europe.html">Europe</a></li>
-            <li><a href="../cities/asia.html">Asia</a></li>
-            <li class="hm-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
-      </ul>
-  </div>
-</nav>
-    </div>
-  </header>
+  <div id="navbar-placeholder"></div>
 
   <main class="container">
     <div class="breadcrumb"><a href="../cities/nyc.html">It's New York f*cking city!</a></div>
@@ -109,6 +27,7 @@
     <div class="neighborhood-nav">
       <div class="nearby-group">
         <span class="nav-label">EXPLORE NEARBY:</span>
+        <a href="../cities/nyc.html" class="hood-pill">NY OVERVIEW</a>
         <a href="../cities/nyc-bleecker.html" class="hood-pill">WEST VILLAGE</a>
         <a href="../cities/nyc-tribeca.html" class="hood-pill">TRIBECA</a>
         <a href="../cities/nyc-nolita.html" class="hood-pill">NOLITA / NOHO</a>
@@ -116,13 +35,13 @@
     </div>
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
-      <img src="../map-ny/NY-SoHo-Full.jpg" alt="NY-SoHo-Full">
+      <img src="../map-ny/NY-Soho-Full.jpg" alt="NY-SoHo-Full">
       <span class="zoom-hint">Click map to zoom</span>
     </div>
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map-ny/NY-SoHo-Full.jpg" alt="NY-SoHo-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map-ny/NY-Soho-Full.jpg" alt="NY-SoHo-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
     <!-- ICON MAP KEY BAR -->
@@ -137,16 +56,18 @@
       <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
     </div>
 
-<div class="breadcrumb2"><strong>THE VIBE:</strong> Quite possibly the world's most expensive
-    outdoor shopping mall (sorry Dubai - air conditioned spaces don't count).  With that in mind,
-  SoHo is a fascinating mix of Ultra luxe retail, high street literal mall chains
-on Broadway to quirky indy stores a few blocks east.  Everything may
-be absurdly overpriced but there is possibly not better centrally located
-and walkable neighborhood in Manhattan.  We suggest you steer clear of Broadway or Prince
+<div class="breadcrumb2"><strong>THE VIBE: Alright let's go luxemaxxing!</strong>  Quite possibly the world's most expensive
+    outdoor shopping mall (sorry Dubai your air conditioned wonderlands don't count).  With that in mind,
+  SoHo is a fascinating mix of ultra luxe retail, Broadway's high street suburban mall chains,
+  and quirky indie stores a few blocks east in Nolita.  Everything may
+be absurdly overpriced, but there are few better centrally located
+and walkable neighborhood in Manhattan.  
+<br><br>We suggest you steer clear of Broadway or Prince
 streets and check out the lower stretches of Greene, Wooster, Mercer
-and Howard streets.  If all that bores you: you can go get knock offs of
+and Howard streets.  If all that bores you: you can go get knockoffs of
 the same luxury handbags you just ogled IRL a few blocks south and a world away on
-Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
+Canal Street.  Prelube that Amex though cause it's gonna get real sore from
+all that tapping.</div>
 
     <!-- STREET ADDRESS DIRECTORY -->
     <h2 class="directory-title">The Address Book:</h2>
@@ -178,10 +99,10 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">489</span><span class="store">Dolce Vita</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">490</span><span class="store">Miniso</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">494</span><span class="store">Steve Madden</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">495</span><span class="store">Levi's</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">496</span><span class="store">Save the Duck</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">495</span><span class="store">Levis</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">503</span><span class="store">Zara</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">504</span><span class="store">Bloomingdales</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">504</span><span class="store">Bloomingdale's</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">506</span><span class="store">MAC</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">512</span><span class="store">Cotton On</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">513</span><span class="store">Tumi</span><span class="tag-right"></span></li>
@@ -216,7 +137,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">594</span><span class="store">Athleta</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">597</span><span class="store">The Vintage Twin</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">599</span><span class="store">American Eagle</span><span class="tag-right"></span></li>
-  </ul>
+    </ul>
 </div>
 <div class="street-block" id="west-broadway">
   <h3>West Broadway</h3>
@@ -231,7 +152,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">394</span><span class="store">7 for all Mankind</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">395</span><span class="store">Eileen Fisher</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">398</span><span class="store">Bonpoint</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">399</span><span class="store">Morgethal Fredericks</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">399</span><span class="store">Morgenthal Fredericks</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">402</span><span class="store">Varley</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">410</span><span class="store">The Ordinary</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">417</span><span class="store">Miss Circle</span><span class="tag-right"></span></li>
@@ -254,11 +175,11 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">425</span><span class="store">Paloma Wool</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">450</span><span class="store">Iro</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">451</span><span class="store">Orlebar Brown</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">453</span><span class="store">Suit Supply</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">453</span><span class="store">Suitsupply</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">453</span><span class="store">Zadig + Voltaire</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">454</span><span class="store">Kate Spade</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">460</span><span class="store">Paige</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">462</span><span class="store">Love Shack Fancy</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">462</span><span class="store">LoveShackFancy</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">464</span><span class="store">Parajumpers</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">468</span><span class="store">Golden Goose</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">469</span><span class="store">Isabel Marant</span><span class="tag-right"></span></li>
@@ -281,7 +202,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
   <h3>Crosby Street</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Maison Margiela</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">14</span><span class="store">Damsen Madder</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">14</span><span class="store">Damson Madder</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">16</span><span class="store">Raisonne</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">21</span><span class="store">Dinosaur Designs</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">22</span><span class="store">The Citizenry</span><span class="tag-right"></span></li>
@@ -349,7 +270,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">29</span><span class="store">The Webster</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">32</span><span class="store">LeSportsac</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">33</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">38</span><span class="store">Fjall Raven</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">38</span><span class="store">Fjällräven</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">Zimmermann</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">41</span><span class="store">Stone Island</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">45</span><span class="store">Staud</span><span class="tag-right"></span></li>
@@ -367,7 +288,6 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">69</span><span class="store">Burton</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">71</span><span class="store">Alexander McQueen</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">71-73</span><span class="store">Amiri</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">76</span><span class="store">Amiri</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">77</span><span class="store">Ami</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">78</span><span class="store">Veronica Beard</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">79</span><span class="store">Loewe</span><span class="tag-right"></span></li>
@@ -428,7 +348,6 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">85</span><span class="store">Sunspel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">89</span><span class="store">Vince</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">93</span><span class="store">Aviator Nation</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">93</span><span class="store">Madhappy</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">109</span><span class="store">Hive + Colony</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">111</span><span class="store">Me+Em</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">112</span><span class="store">Frankie’s Bikinis</span><span class="tag-right"></span></li>
@@ -444,7 +363,6 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">153</span><span class="store">Proenza Schouler</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">158</span><span class="store">Simkhai</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">159-161</span><span class="store">Marni</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">160</span><span class="store">Kirna Zabete</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">163</span><span class="store">A Bathing Ape</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">165</span><span class="store">Khaite</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">169</span><span class="store">45R</span><span class="tag-right"></span></li>
@@ -455,19 +373,10 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
 <div class="street-block" id="prince">
   <h3>Prince Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">09</span><span class="store">Credo</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">12</span><span class="store">Studs</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">16</span><span class="store">Vince</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">20</span><span class="store">Marine Layer</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">24</span><span class="store">Rothy’s</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">28</span><span class="store">Everlane</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">29</span><span class="store">Cuyana</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">31</span><span class="store">Diptyque</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">44</span><span class="store">Nati</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">46</span><span class="store">Faherty</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">65</span><span class="store">Alexis Bittar</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">90</span><span class="store">Omega</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">92</span><span class="store">Ferrari Style</span><span class="tag-right">x/Mercer</span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">92</span><span class="store">Ferrari Style</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">98</span><span class="store">Valentino</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">99</span><span class="store">Rimowa</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">99</span><span class="store">Moncler</span><span class="tag-right"></span></li>
@@ -488,7 +397,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">127-129</span><span class="store">Marc Jacobs</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">129</span><span class="store">Bao Bao Issey Miyake</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">133</span><span class="store">Faherty</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">134</span><span class="store">Rand McNally Books</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">134</span><span class="store">McNally Jackson Books</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">135</span><span class="store">Outerknown</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">143</span><span class="store">Coach</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">159</span><span class="store">Rapha</span><span class="tag-right"></span></li>
@@ -498,17 +407,13 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
 <div class="street-block" id="spring">
   <h3>Spring Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">32</span><span class="store">A Day’s March</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">39</span><span class="store">Vuernet</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">41</span><span class="store">Elorea</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">43</span><span class="store">Mejuri</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">57</span><span class="store">State &amp; Liberty</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">68</span><span class="store">Oak + Fort</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">70</span><span class="store">Krewe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">72</span><span class="store">Glossier</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">73</span><span class="store">AllBirds</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">75</span><span class="store">J.Crew</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">81</span><span class="store">MOMA Design</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">81</span><span class="store">MoMA Design</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">83</span><span class="store">Club Monaco</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">96</span><span class="store">Alo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">99</span><span class="store">Retrofete</span><span class="tag-right"></span></li>
@@ -528,7 +433,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">138</span><span class="store">Mackage</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">143</span><span class="store">Jacquemus</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">145</span><span class="store">Gerard Darel</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">146</span><span class="store">Trvdon</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">146</span><span class="store">Trudon</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">147</span><span class="store">Varda</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">148</span><span class="store">Dr. Martens</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">150</span><span class="store">Antler</span><span class="tag-right"></span></li>
@@ -560,7 +465,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">71</span><span class="store">Simone Rocha</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">73</span><span class="store">Moschino</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">74</span><span class="store">Essentiel</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">80</span><span class="store">The Real Real</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">80</span><span class="store">The RealReal</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">83</span><span class="store">Joybird</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">88</span><span class="store">Paul Smith</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">97</span><span class="store">Marimekko</span><span class="tag-right"></span></li>
@@ -572,7 +477,7 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">112</span><span class="store">Guzema</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">113</span><span class="store">What Comes Around Goes Around</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">114</span><span class="store">Pinarello</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">116</span><span class="store">Ray Ban</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">116</span><span class="store">Ray-Ban</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">120</span><span class="store">Chanel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">120</span><span class="store">Tibi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">123</span><span class="store">Nanamica</span><span class="tag-right"></span></li>
@@ -583,16 +488,10 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     </div>
 
 </div>
-  <div class="breadcrumb3"><b>A brief community note:</b> One thing in life that is certain
-    is that retail is always in motion; and like a bad ex lover they are always
-    ghosting you, moving randomly in the middle of the night and
-    then appearing out of nowhere when you least expect them...  With
-    that said we do our best to keep the maps and listings up to date.
-    But alas, we are (despite our own delusions) not perfect.  So please
-    feel free to reach out so we can keep you awesome
-    fashionistas in motion and on that chase after that next
-    retail fix.  Enjoy!
-  </div>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then appearing out of nowhere when you least expect them... With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
 
 </main>
 <footer class="site-footer">
@@ -609,5 +508,6 @@ Canal Street.  Prelube that Amex though cause it's gonna get real sore.</div>
     </div>
   </div>
 </footer>
+<script src="../nav.js"></script>
 </body>
 </html>
