@@ -18,109 +18,29 @@
 </head>
 <body id="top">
 
-  <header class="navbar">
-    <div class="topback"></div>
-    <div class="topbackright"></div>
-    <div class="topbackbottomblack"></div>
-
-    <div class="nav-inner">
-      <div class="text-container">
-        <a href="../index.html" class="logo">
-          <svg viewBox="0 0 450 100" class="dashed-text-svg">
-            <text x="0" y="75" class="hollow-dashed">hautemap</text>
-          </svg>
-        </a>
-      </div>
-
-      <nav class="hm-nav">
-  <!-- New York -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/nyc.html">New York</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/nyc.html">NYC Overview</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-evil.html">East Village</a></li>
-      <li><a href="../cities/nyc-fidi.html">Financial District</a></li>
-      <li><a href="../cities/nyc-flatiron.html">Flatiron</a></li>
-      <li><a href="../cities/nyc-les.html">Lower East Side</a></li>
-      <li><a href="../cities/nyc-lowermid.html">Lower Midtown</a></li>
-      <li><a href="../cities/nyc-meatpacking.html">Meatpacking Dist</a></li>
-      <li><a href="../cities/nyc-midtown.html">Midtown</a></li>
-      <li><a href="../cities/nyc-nolita.html">Nolita / Noho</a></li>
-      <li><a href="../cities/nyc-nomad.html">Nomad</a></li>
-      <li><a href="../cities/nyc-soho.html">SoHo</a></li>
-      <li><a href="../cities/nyc-times.html">Times Square</a></li>
-      <li><a href="../cities/nyc-tribeca.html">Tribeca</a></li>
-      <li><a href="../cities/nyc-ues1.html">Upper East Side 1</a></li>
-      <li><a href="../cities/nyc-ues2.html">Upper East Side 2</a></li>
-      <li><a href="../cities/nyc-ues3.html">Upper East Side 3</a></li>
-      <li><a href="../cities/nyc-uws.html">Upper West Side</a></li>
-      <li><a href="../cities/nyc-bleecker.html">West Village</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-brooklyn.html">Cobble Hill</a></li>
-      <li><a href="../cities/nyc-hoboken.html">Hoboken</a></li>
-      <li><a href="../cities/nyc-williamsburg.html">Williamsburg</a></li>
-      <li class="hm-divider"><a href="../cities/nyc-easthampton.html">East Hampton</a></li>
-      <li><a href="../cities/nyc-princeton.html">Princeton, NJ</a></li>
-      <li><a href="../cities/nyc-southampton.html">Southampton</a></li>
-      <li><a href="../cities/nyc-westport.html">Westport, CT</a></li>
-    </ul>
-  </div>
-
-  <!-- Los Angeles -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger"><a href="../cities/la.html">Los Angeles</a><span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/la.html">LA Overview</a></li>
-      <li class="hm-divider"><a href="../cities/la-beverly.html">Beverly Hills</a></li>
-      <li><a href="../cities/la-downtown.html">Downtown</a></li>
-      <li><a href="../cities/la-labrea.html">La Brea</a></li>
-      <li><a href="../cities/la-larchmont.html">Larchmont</a></li>
-      <li><a href="../cities/la-montana.html">Montana Avenue</a></li>
-      <li><a href="../cities/la-santamonica.html">Santa Monica</a></li>
-      <li><a href="../cities/la-silverlake.html">Silverlake</a></li>
-      <li><a href="../cities/la-venice.html">Venice / Abbot Kinney</a></li>
-      <li><a href="../cities/la-melrose.html">WeHo - Melrose</a></li>
-      <li><a href="../cities/la-robertson.html">WeHo - Robertson</a></li>
-    </ul>
-  </div>
-
-  <!-- Keep Exploring -->
-  <div class="hm-menu">
-    <button type="button" class="hm-trigger">Explore ! <span>▾</span></button>
-    <ul class="hm-list">
-      <li><a href="../cities/london.html">London</a></li>
-            <li><a href="../cities/miami.html">Miami</a></li>
-            <li><a href="../cities/paris.html">Paris</a></li>
-            <li><a href="../cities/sf.html">San Francisco</a></li>
-            <li><a href="../cities/toronto.html">Toronto</a></li>
-            <li class="hm-divider"><a href="../cities/americas.html">Americas</a></li>
-            <li><a href="../cities/europe.html">Europe</a></li>
-            <li><a href="../cities/asia.html">Asia</a></li>
-            <li class="hm-divider"><a href="../cities/upnext.html">Coming Soon!</a></li>
-      </ul>
-  </div>
-</nav>
-    </div>
-  </header>
+  <div id="navbar-placeholder"></div>
 
   <main class="container">
     <div class="breadcrumb"><a href="../cities/la.html">Lost Angeles</a></div>
-    <h1>SILVERLAKE</h1>
-        <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <h1>SILVER LAKE</h1>
+   
     <div class="neighborhood-nav">
       <div class="nearby-group">
-        <span class="nav-label">EXPLORE NEARBY:</span>
-        <a href="" class="hood-pill"></a>
+        <a href="../cities/la.html" class="hood-pill">LA OVERVIEW</a>
+      <span class="nav-label">EXPLORE NEARBY:</span>
+        <a href="../cities/la-downtown.html" class="hood-pill">DOWNTOWN</a>
+      
       </div>
     </div>
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
-      <img src="../map-la/LA-Silverlake-Full.jpg" alt="LA-Silverlake-Full">
+      <img src="../map-la/LA-SilverLake-Full.jpg" alt="LA-Silverlake-Full">
       <span class="zoom-hint">Click map to zoom</span>
     </div>
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map-la/LA-Silverlake-Full.jpg" alt="LA-Silverlake-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map-la/LA-SilverLake-Full.jpg" alt="LA-Silverlake-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
     <!-- ICON MAP KEY BAR -->
@@ -136,7 +56,7 @@
     </div>
 
     <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Centered mostly along Sunset Boulevard, Silver Lake is peak cool kids, cool-fluencers, and genuinely cool independent stores that haven't sold their souls yet. Let’s be honest: walking Sunset isn't exactly a charming European promenade—the traffic is loud, the sidewalks can be a little rough, and parking is a contact sport—but the retail payoff makes it completely worth it. Between cult-favorite eyewear, niche fragrance spots, and indie fashion labels, the curation is top-tier. Reward yourself with natural wine or tacos on a side street once you've survived the walk.
+    Silver Lake is the Williamsburg of LA. Cool kids, nepo babies on a baddie budget, influencers, clout goblins, aspiring musicians, and indie boutiques that haven't yet sold their souls all collide on Sunset Boulevard. Let's be honest: walking the hood is no stroll on the Champs Elysées. There are hills. The traffic is deafening, the sidewalks are rough, and parking is theoretically there, yet the retail payoff makes the struggle worth it. Packed with cult eyewear, niche fragrance counters, and elevated essentials, the edit here is top tier. When your calves throw up the white flag, reward yourself with a funky, natural orange wine and a tinned fish board.  Fancy girl dinner is served.
     <br></div>
 
     <!-- STREET ADDRESS DIRECTORY -->
@@ -150,7 +70,7 @@
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">3212</span><span class="store">Blundstone</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3216</span><span class="store">Free People</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3300</span><span class="store">Malin + Goetz</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3300</span><span class="store">DS&amp;R Urga</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3300</span><span class="store">D.S. &amp; Durga</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">3300</span><span class="store">Baggu</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3312</span><span class="store">Sunspel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">3339</span><span class="store">Clare V.</span><span class="tag-right"></span></li>
@@ -159,7 +79,6 @@
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3511</span><span class="store">Credo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3513</span><span class="store">Aesop</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3517</span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">3531</span><span class="store">RetroSuperFuture</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3531</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3531</span><span class="store">Carhartt</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3532</span><span class="store">Buck Mason</span><span class="tag-right"></span></li>
@@ -167,20 +86,15 @@
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">3827</span><span class="store">Undefeated</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">3828</span><span class="store">Byredo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">3906</span><span class="store">Madewell Mens</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">4011</span><span class="store">Mohawk General Store</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">4011</span><span class="store">Mohawk General Store</span><span class="tag-right">Women's</span></li>
+  <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">4011</span><span class="store">Mohawk General Store</span><span class="tag-right">Men's</span></li>
   </ul>
 </div>
 </div>
-  <div class="breadcrumb3"><b>A brief community note:</b> One thing in life that is certain
-    is that retail is always in motion; and like a bad ex lover they are always
-    ghosting you, moving randomly in the middle of the night and
-    then appearing out of nowhere when you least expect them...  With
-    that said we do our best to keep the maps and listings up to date.
-    But alas, we are (despite our own delusions) not perfect.  So please
-    feel free to reach out so we can keep you awesome
-    fashionistas in motion and on that chase after that next
-    retail fix.  Enjoy!
-  </div>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
 
 </main>
 <footer class="site-footer">
@@ -197,5 +111,6 @@
     </div>
   </div>
 </footer>
+<script src="../nav.js"></script>
 </body>
 </html>
