@@ -18,7 +18,8 @@ html, body {
 }
 
 body {
-   font-family: 'Raleway', sans-serif;background: var(--bg);
+  font-family: 'Raleway', sans-serif;
+  background-color: #f9f7f2;
   color: var(--text);
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
@@ -27,6 +28,134 @@ body {
 a { color: inherit; text-decoration: none; }
 a:hover { color: var(--accent); }
 
+.navbar {
+  position: fixed;
+  top: 10px;
+  width: 100%;
+  height: 74px; /* Was 64px — gives the text breathing room above the stitch & leather */
+  border-top: 8px solid #e84a27;
+  background-color: #efece6 !important;
+  background-image: url("images/egg_shell.jpg") !important;
+  background-repeat: repeat !important;
+  background-size: 250px 250px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+  z-index: 1000;
+}
+
+.nav-inner {
+  max-width: var(--max-width);
+  height: calc(100% - 6px); /* Centers text cleanly between the top border and bottom trim */
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* Red-orange dashed stitch floating 2px above the bottom leather strip */
+.navbar::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 7px; /* 5px leather height + 2px eggshell gap */
+  border-bottom: 1px dashed #e84a27;
+  pointer-events: none;
+}
+
+/* Bottom dark leather trim */
+.navbar::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 5px;
+  background-image: url("images/dark_leather.jpg");
+  background-size: cover;
+  pointer-events: none;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.12);
+}
+
+.brand-pin {
+  height: 60px;
+  top:10px;
+  width: auto;
+  margin: 0;
+  transform: translateY(8px);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.22));
+  position: relative;
+  z-index: 20;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  text-decoration: none;
+}
+.nav-inner
+.brand-text {
+  font-family: 'Raleway', sans-serif !important;
+  font-weight: 800;
+  font-size: 27px;
+  letter-spacing: -0.02em;
+  text-transform: lowercase;
+  color: #181716;
+  line-height: 1;
+}
+
+.hm-trigger,
+.hm-trigger a,
+.hm-trigger span,
+.hm-nav .hm-menu:last-child .hm-trigger,
+.hm-nav .hm-menu:last-child .hm-trigger span {
+  font-family: 'Plus Jakarta Sans', sans-serif !important;
+  font-weight: 100;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #181716 !important;
+}
+
+.hm-trigger {
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.hm-menu:hover .hm-trigger,
+.hm-menu:hover .hm-trigger a,
+.hm-menu:hover .hm-trigger span,
+.hm-nav .hm-menu:last-child:hover .hm-trigger,
+.hm-nav .hm-menu:last-child:hover .hm-trigger span {
+  color: #e84a27 !important;
+  border-bottom-color: #e84a27;
+}
+
+.hm-list {
+  background-color: #faf8f5;
+  border: 1px solid rgba(24, 23, 22, 0.12);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+gap
+.hm-list a {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 13px;
+  color: #181716;
+}
+
+.hm-list a:hover {
+  background-color: #f2ece4;
+  color: #e84a27;
+}
+
+.container h1 {
+  font-family: 'Raleway';
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #181716;
+}
 /* === STICKY TOP NAVBAR === */
 .topback{
   width: 80%;
@@ -76,23 +205,7 @@ a:hover { color: var(--accent); }
  opacity: 90;
  background-image: url("images/grey-cover.jpg");
 }
-.navbar {
-  position: sticky;
-  top: 0;
-  color: #e5e5e5;
-  z-index: 400;
-  background: transparent;
-  
-}
 
-.nav-inner {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 10px 16px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
 
 .dashed-text-svg {
   height: 50px;       /* Matches typical navbar height */
@@ -235,7 +348,6 @@ position: absolute;
   padding-top: 4px;
 }
 
-/* === MAIN CONTAINER === */
 .container {
   max-width: var(--max-width);
   margin: 0 auto;
@@ -251,7 +363,7 @@ position: absolute;
   text-transform: uppercase;
   letter-spacing: 0.07em;
   color: var(--muted);
-  padding-top:20px;
+  padding-top:70px;
   position: relative;
   top:15px;
   padding-bottom: 20px;
@@ -381,25 +493,18 @@ font-family: 'Raleway', sans-serif; }
 
 .breadcrumb3front {
   font-size: 0.8rem;
-  color: var(-muted);
-  padding:40px;
+  color: var(--muted);
+  padding:20px;
   border:1px dashed black;
  background-image: url(images/egg_shell.jpg);
 }
 .breadcrumb3fronttexttop {
   font-size: 1.1rem;
-  color: var(-muted);
-  text-align: left;
-  padding: 10px;
-   font-family: "Rock Salt", cursive;
+  color: var(--muted);
+  padding: 0 0 10px 0;
+  font-family: "Rock Salt", cursive;
 }
-.breadcrumb3fronttexttop {
-  font-size: 1.1rem;
-  color: black;
-  text-align: center;
-  padding: 10px;
-   font-family: "Rock Salt", cursive;
-}
+
 .breadcrumb3fronttexttop-center {
   font-size: 1.1rem;
   color: black;
@@ -775,12 +880,12 @@ h1 {
 }
 .pill:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
 
-.recommend-section { margin: 48px 0; padding-top: 32px; border-top: 1px dashed #cccccc; }
+.recommend-section { margin: 10px 0; padding-top: 4px; 
+  border-top: 1px dashed #cccccc; }
 .recommend-heading { text-align: center; 
-  font-family: "Faster One", sans-serif;
+  font-family: "Silkscreen", sans-serif; 
   font-style: normal; 
   font-size: 1.5rem; 
-  font-weight: 700; 
   letter-spacing: 0.14em; 
   color: #fd4b04; 
   text-transform: uppercase; 
@@ -842,19 +947,89 @@ text-transform: uppercase;}
 }
 /* Fullscreen Lightbox Overlay */
 .map-lightbox {
-  display: none; /* Toggled to flex via JS */
+  display: none;
   position: fixed;
   inset: 0;
-  background: rgba(15, 15, 15, 0.92);
-  z-index: 1000;
-  overflow: auto; /* Lets user scroll/pan around when zoomed in */
-  padding: 40px 20px;
+  background: rgba(15, 15, 15, 0.94);
+  z-index: 2000; /* Above your fixed navbar (z-index: 1000) */
+  overflow: auto;
+  -webkit-overflow-scrolling: touch; /* Smooth iPhone momentum scrolling */
+  touch-action: pan-x pan-y pinch-zoom; /* Unlocks native two-finger pinch zoom */
+  padding: 56px 16px 32px;
+  cursor: zoom-out;
 }
 
 .map-lightbox.active {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+  display: block; /* Starts at top-left so the top of the map is never cut off */
+  text-align: center;
+}
+
+/* Lock the background page so double scrollbars disappear */
+body:has(.lightbox.active),
+body:has(.map-lightbox.active) {
+  overflow: hidden;
+}
+
+/* Full-screen lightbox sitting above the fixed navbar */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 2000; /* Above your navbar (z-index: 1000) */
+  background: rgba(15, 15, 15, 0.94);
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  touch-action: pan-x pan-y pinch-zoom;
+  padding: 56px 16px 32px;
+  cursor: grab;
+}
+
+.lightbox.active {
+  display: block;
+  text-align: center;
+}
+
+.lightbox.dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+
+.lightbox img {
+  width: 1200px;
+  max-width: none;
+  height: auto;
+  display: inline-block;
+  margin: 0 auto;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+  pointer-events: none; /* Prevents browser ghost-image dragging so panning works */
+}
+
+/* On phones, fit screen initially for smooth two-finger pinch-zoom */
+@media (max-width: 768px) {
+  .lightbox {
+    padding: 60px 8px 24px;
+  }
+  .lightbox img {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+/* Crisp floating CLOSE badge in the top-right corner */
+.lightbox::after {
+  content: "CLOSE ✕";
+  position: fixed;
+  top: 14px;
+  right: 18px;
+  z-index: 2005;
+  background: #e84a27;
+  color: #ffffff;
+  border: 1px dashed #ffffff;
+  padding: 6px 14px;
+  font-family: 'Space Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  pointer-events: none; /* Clicking it passes straight through to close .lightbox */
 }
 
 /* Default fit-to-screen map */
@@ -980,9 +1155,8 @@ text-transform: uppercase;}
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 32px;
-  margin-bottom: 48px;
-  padding-bottom: 40px;
-  border-bottom: 1px solid var(--border);
+  margin-bottom: 0x;
+  padding-bottom: 0px;
 }
 .editorial-card h2 {
   font-size: 1.1rem;
@@ -991,7 +1165,8 @@ text-transform: uppercase;}
   margin-bottom: 6px;
   color: var(--accent);
 }
-.editorial-card p, .editorial-card li { font-size: 0.75rem; margin-bottom: 8px; }
+.editorial-card p, .editorial-card li { font-size: 0.75rem; 
+  margin-bottom: 8px; }
 .editorial-card ul { padding-left: 18px; }
 
 .courier {
@@ -1103,10 +1278,25 @@ text-transform: uppercase;}
 
 
 .site-footer {
+  position: relative;
   width: 100%;
   background-image: url(images/dark_leather.jpg);
   color: #ffffff;
   font-size: 12px;
+  box-shadow: 1px -5px 16px -2px rgba(0, 0, 0, 0.5);
+}
+
+.site-footer::after {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 4px;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  border-top: 1px dashed #e84a27;
+  z-index: 10;
+  pointer-events: none;
 }
 
 .footer-inner {
@@ -1121,7 +1311,7 @@ text-transform: uppercase;}
 .footer-left {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 0px;
 }
 
 .footer-brand {
@@ -1134,7 +1324,7 @@ text-transform: uppercase;}
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 6px;
+  gap: 4px;
 }
 
 
@@ -1339,6 +1529,46 @@ text-transform: uppercase;}
   margin-left: auto;
 }
 
+.community-note {
+  max-width: 700px;
+  margin: 40px auto;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #363636;
+  font-family: 'codystar';
+  text-transform: uppercase;
+}
+
+.community-note summary {
+  cursor: pointer;
+  font-weight: 600;
+  list-style: none; /* Hides default arrow if you want it super minimal */
+}
+
+.community-note summary::-webkit-details-marker {
+  display: none; /* Hides default arrow in Safari/Chrome */
+}
+
+.community-note summary::after {
+  content: " +";
+  font-weight: bold;
+}
+
+.community-note[open] summary::after {
+  content: " −";
+}
+
+.community-note p {
+  margin-top: 12px;
+  line-height: 1.6;
+  text-align: left;
+  font-family: 'raleway';
+  text-transform: none;
+  padding-left:20px;
+  padding-right:20px;
+  text-align: justify;
+}
+
 /* Tablets & small laptops (up to 768px wide) */
 @media (max-width: 768px) {
   .thumb-grid {
@@ -1350,5 +1580,66 @@ text-transform: uppercase;}
 @media (max-width: 480px) {
   .thumb-grid {
     grid-template-columns: repeat(2, 1fr); /* Or repeat(3, 1fr) if you want smaller squares */
+  }
+}
+
+@media (max-width: 768px) {
+  .brand-text {
+    font-size: 22px;
+  }
+
+  .hm-nav {
+    gap: 12px;
+  }
+  .hm-trigger,
+  .hm-trigger a,
+  .hm-nav .hm-menu:last-child .hm-trigger {
+    font-size: 11px;
+    letter-spacing: 0.04em;
+  }
+}
+/* === SLEEK DROPDOWN SCROLLBAR OVERRIDE === */
+.hm-list {
+  max-height: 82vh;
+  scrollbar-width: thin;
+  scrollbar-color: #b5b0a8 transparent;
+}
+
+.hm-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.hm-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.hm-list::-webkit-scrollbar-thumb {
+  background-color: #b5b0a8;
+  border-radius: 0px;
+}
+
+.hm-list::-webkit-scrollbar-thumb:hover {
+  background-color: #e84a27;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    top: 6px;
+    height: 54px;
+  }
+  .brand-text {
+    font-size: 21px;
+  }
+  .brand-pin {
+    height: 44px;
+    transform: translateY(12px); /* Proportional drop for mobile */
+  }
+  .hm-nav {
+    gap: 14px;
+  }
+  .hm-trigger,
+  .hm-trigger a {
+    font-size: 11px;
+    padding: 8px 2px; /* Larger invisible tap target for thumbs */
   }
 }

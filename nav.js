@@ -1,0 +1,137 @@
+const basePath = (window.location.pathname.includes('/cities/') || window.location.pathname.includes('/brand/')) ? '../' : '';
+
+document.head.insertAdjacentHTML('beforeend',
+  '<link rel="stylesheet" href="https://googleapis.com">'
+);
+
+const navbarHTML = `
+  <header class="navbar">
+    <div class="nav-inner">
+      <a href="${basePath}index.html" class="brand">
+        <img src="${basePath}images/map-pin.png" alt="" class="brand-pin">
+        <span class="brand-text">hautemap</span>
+      </a>
+
+      <nav class="hm-nav">
+        <!-- New York -->
+        <div class="hm-menu">
+          <button type="button" class="hm-trigger"><a href="${basePath}cities/nyc.html">New York</a></button>
+          <ul class="hm-list">
+            <li><a href="${basePath}cities/nyc.html">NYC Overview</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/nyc-evil.html">East Village</a></li>
+            <li><a href="${basePath}cities/nyc-fidi.html">Financial District</a></li>
+            <li><a href="${basePath}cities/nyc-flatiron.html">Flatiron</a></li>
+            <li><a href="${basePath}cities/nyc-les.html">Lower East Side</a></li>
+            <li><a href="${basePath}cities/nyc-lowermid.html">Lower Midtown</a></li>
+            <li><a href="${basePath}cities/nyc-meatpacking.html">Meatpacking District</a></li>
+            <li><a href="${basePath}cities/nyc-midtown.html">Midtown</a></li>
+            <li><a href="${basePath}cities/nyc-nolita.html">Nolita - Noho</a></li>
+            <li><a href="${basePath}cities/nyc-nomad.html">Nomad</a></li>
+            <li><a href="${basePath}cities/nyc-soho.html">Soho</a></li>
+            <li><a href="${basePath}cities/nyc-times.html">Times Square</a></li>
+            <li><a href="${basePath}cities/nyc-tribeca.html">Tribeca</a></li>
+            <li><a href="${basePath}cities/nyc-ues1.html">Upper East Side 1</a></li>
+            <li><a href="${basePath}cities/nyc-ues2.html">Upper East Side 2</a></li>
+            <li><a href="${basePath}cities/nyc-ues3.html">Upper East Side 3</a></li>
+            <li><a href="${basePath}cities/nyc-uws.html">Upper West Side</a></li>
+            <li><a href="${basePath}cities/nyc-bleecker.html">West Village</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/nyc-brooklyn.html">Cobble Hill</a></li>
+            <li><a href="${basePath}cities/nyc-hoboken.html">Hoboken</a></li>
+            <li><a href="${basePath}cities/nyc-williamsburg.html">Williamsburg</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/nyc-easthampton.html">East Hampton</a></li>
+            <li><a href="${basePath}cities/nyc-princeton.html">Princeton, NJ</a></li>
+            <li><a href="${basePath}cities/nyc-southampton.html">Southampton</a></li>
+            <li><a href="${basePath}cities/nyc-westport.html">Westport, CT</a></li>
+          </ul>
+        </div>
+
+        <!-- Los Angeles -->
+        <div class="hm-menu">
+          <button type="button" class="hm-trigger"><a href="${basePath}cities/la.html">Los Angeles</a></button>
+          <ul class="hm-list">
+            <li><a href="${basePath}cities/la.html">LA Overview</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/la-beverly.html">Beverly Hills</a></li>
+            <li><a href="${basePath}cities/la-downtown.html">Downtown</a></li>
+            <li><a href="${basePath}cities/la-labrea.html">La Brea</a></li>
+            <li><a href="${basePath}cities/la-larchmont.html">Larchmont</a></li>
+            <li><a href="${basePath}cities/la-santamonica.html">Santa Monica - Dwtn</a></li>
+            <li><a href="${basePath}cities/la-montana.html">Santa Monica - Montana</a></li>
+            <li><a href="${basePath}cities/la-silverlake.html">Silver Lake</a></li>
+            <li><a href="${basePath}cities/la-venice.html">Venice - Abbot Kinney</a></li>
+            <li><a href="${basePath}cities/la-melrose.html">WeHo - Melrose</a></li>
+            <li><a href="${basePath}cities/la-robertson.html">WeHo - Robertson</a></li>
+          </ul>
+        </div>
+
+        <!-- Keep Exploring -->
+        <div class="hm-menu">
+          <button type="button" class="hm-trigger">Explore!</button>
+          <ul class="hm-list">
+            <li><a href="${basePath}cities/london.html">London</a></li>
+            <li><a href="${basePath}cities/miami.html">Miami</a></li>
+            <li><a href="${basePath}cities/paris.html">Paris</a></li>
+            <li><a href="${basePath}cities/sf.html">San Francisco</a></li>
+            <li><a href="${basePath}cities/toronto.html">Toronto</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/americas.html">Americas</a></li>
+            <li><a href="${basePath}cities/europe.html">Europe</a></li>
+            <li><a href="${basePath}cities/asia.html">Asia</a></li>
+            <li class="hm-divider"><a href="${basePath}cities/upnext.html">Coming Soon!</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+  </header>
+`;
+
+document.addEventListener("DOMContentLoaded", () => {
+  const navPlaceholder = document.getElementById("navbar-placeholder");
+  if (navPlaceholder) {
+    navPlaceholder.innerHTML = navbarHTML;
+  }
+});
+
+// Click-and-drag panning + Esc key close for zoomed maps
+document.addEventListener("DOMContentLoaded", () => {
+  const boxes = document.querySelectorAll(".lightbox, .map-lightbox");
+  boxes.forEach((box) => {
+    let isDown = false, startX, startY, scrollLeft, scrollTop, moved = false;
+
+    box.addEventListener("mousedown", (e) => {
+      isDown = true;
+      moved = false;
+      box.classList.add("dragging");
+      startX = e.pageX - box.offsetLeft;
+      startY = e.pageY - box.offsetTop;
+      scrollLeft = box.scrollLeft;
+      scrollTop = box.scrollTop;
+    });
+
+    box.addEventListener("mousemove", (e) => {
+      if (!isDown) return;
+      e.preventDefault();
+      const x = e.pageX - box.offsetLeft;
+      const y = e.pageY - box.offsetTop;
+      if (Math.abs(x - startX) > 5 || Math.abs(y - startY) > 5) moved = true;
+      box.scrollLeft = scrollLeft - (x - startX);
+      box.scrollTop = scrollTop - (y - startY);
+    });
+
+    box.addEventListener("mouseup", () => {
+      isDown = false;
+      box.classList.remove("dragging");
+    });
+
+    // Only close if it was a quick click, not a drag
+    box.addEventListener("click", (e) => {
+      if (moved) e.stopImmediatePropagation();
+    }, true);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      document.querySelectorAll(".lightbox.active, .map-lightbox.active")
+        .forEach((el) => el.classList.remove("active"));
+    }
+  });
+});
+
