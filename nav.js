@@ -1,8 +1,10 @@
 const basePath = (window.location.pathname.includes('/cities/') || window.location.pathname.includes('/brand/')) ? '../' : '';
 
-document.head.insertAdjacentHTML('beforeend',
-  '<link rel="stylesheet" href="https://googleapis.com">'
-);
+document.head.insertAdjacentHTML('beforeend', `
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+`);
 
 const navbarHTML = `
   <header class="navbar">
@@ -65,7 +67,7 @@ const navbarHTML = `
 
         <!-- Keep Exploring -->
         <div class="hm-menu">
-          <button type="button" class="hm-trigger">Explore!</button>
+          <button type="button" class="hm-trigger">Explore</button>
           <ul class="hm-list">
             <li><a href="${basePath}cities/london.html">London</a></li>
             <li><a href="${basePath}cities/miami.html">Miami</a></li>

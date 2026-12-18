@@ -1,5 +1,3 @@
-/* === HAUTEMAP EDITORIAL THEME === */
-
 
 :root {
   --bg: #ffffff;
@@ -96,7 +94,6 @@ a:hover { color: var(--accent); }
 .nav-inner
 .brand-text {
   font-family: 'Raleway', sans-serif !important;
-  font-weight: 800;
   font-size: 27px;
   letter-spacing: -0.02em;
   text-transform: lowercase;
@@ -150,12 +147,6 @@ gap
   color: #e84a27;
 }
 
-.container h1 {
-  font-family: 'Raleway';
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  color: #181716;
-}
 /* === STICKY TOP NAVBAR === */
 .topback{
   width: 80%;
@@ -359,16 +350,28 @@ position: absolute;
 
 /* === NEIGHBORHOOD MAP PAGE === */
 .breadcrumb {
-  font-size: 1.1rem;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.95rem;
+  font-weight: 700;
   text-transform: uppercase;
-  letter-spacing: 0.07em;
+  letter-spacing: 0.06em;
   color: var(--muted);
-  padding-top:70px;
-  position: relative;
-  top:15px;
-  padding-bottom: 20px;
-  text-wrap: balance;
+  padding-top: 75px;
+  padding-bottom: 10px;
 }
+
+.container .hood-title,
+.container h1 {
+  font-family: 'Raleway', sans-serif;
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: #181716;
+  margin: 0 0 22px 0;
+}
+
 .quote {
   font-family: Arial, Helvetica, sans-serif;
 }
@@ -563,19 +566,7 @@ family: 'Raleway', sans-serif;
   
   border-color: #fa3c02;
 }
-h1 {
-  border-bottom: 25px black solid;
-  font-size: 2.8rem;
-  font-weight: 800;
-  letter-spacing: -0.02em;
-  text-transform: uppercase;
-  width: 100%;
-  height: fit-content;
-  margin: 0;
-  line-height: .8;
-  text-wrap: balance;
-  padding-bottom: 20px;
-}
+
 
 .interactive-map-container {
   position: relative;
@@ -1003,7 +994,32 @@ body:has(.map-lightbox.active) {
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
   pointer-events: none; /* Prevents browser ghost-image dragging so panning works */
 }
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 380px; /* Adjust taller or shorter depending on how much wall you want */
+  overflow: hidden;
+}
+.production-section {
+  padding: 24px 40px 32px;
+}
 
+.production-section h2 {
+  margin: 0 0 12px 0;
+}
+
+.production-section p {
+  margin: 0;
+}
+
+.hero-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Keeps the rat, paintbrush, and red map pin framed cleanly on the right */
+  object-position: 85% 35%; 
+  display: block;
+}
 /* On phones, fit screen initially for smooth two-finger pinch-zoom */
 @media (max-width: 768px) {
   .lightbox {
@@ -1032,6 +1048,28 @@ body:has(.map-lightbox.active) {
   pointer-events: none; /* Clicking it passes straight through to close .lightbox */
 }
 
+.hero-banner {
+  position: relative;
+  width: 100%;
+  height: 360px; /* Matches your desired full-width banner height */
+  overflow: hidden;
+  margin-bottom: 0;
+}
+
+/* Keep the black architectural bar in normal flow */
+.black-divider {
+  width: 100%;
+  height: 16px;
+  background-color: #000;
+  margin: 0 0 32px 0; /* Pushes IN PRODUCTION cleanly below the bar */
+}
+
+/* Remove any negative top offsets on the section header */
+.production-section h2 {
+  position: static;
+  margin: 0 0 12px 0;
+}
+Use
 /* Default fit-to-screen map */
 .map-lightbox img {
   max-width: 95vw;
@@ -1085,6 +1123,9 @@ body:has(.map-lightbox.active) {
 
 /* === STREET ADDRESS BOOK === */
 .directory-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
   font-size: 1.35rem;
   font-weight: 800;
   text-transform: uppercase;
@@ -1092,6 +1133,12 @@ body:has(.map-lightbox.active) {
   padding-top: 30px;
   padding-bottom: 8px;
   margin-bottom: 28px;
+}
+.edition-stamp {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--muted);
 }
 
 /* Balanced 2-Column Masonry-Style Layout */
@@ -1105,7 +1152,8 @@ body:has(.map-lightbox.active) {
 .street-block {
   break-inside: avoid;
   page-break-inside: avoid;
-  margin-bottom: 10px;   /* Vertical spacing between stacked streets */
+  margin-bottom: 10px;
+  width: 100%;             /* Keeps the block from bleeding into the column gap */
 }
 
 /* Street Headings (Bleecker Street, Charles Street, etc.) */
@@ -1121,20 +1169,36 @@ body:has(.map-lightbox.active) {
 
 .street-block ul { list-style: none; 
   font-size: 0.82rem; padding-left: 0; }
-.street-block li { padding: 3px 0; display: flex; 
-  align-items: baseline; /* Keeps icons, numbers, and text aligned cleanly */
-  gap: 8px; }
+.street-block li { 
+  padding: 4px 0; 
+  display: flex; 
+  align-items: flex-start; /* Keeps the icon and number pinned to the top line (Prada) */
+  gap: 8px; 
+  break-inside: avoid;
+}
 .num { font-weight: 700; min-width: 36px; 
   color: var(--muted); 
   font-variant-numeric: tabular-nums; }
 .tag { color: var(--muted); font-size: 0.85rem; }
 .store {
-  flex: 1;               /* Lets the store name take available space and push tag-right to the edge */
+  flex: 1;
+  min-width: 0;
+  line-height: 1.35;
 }
+.note {
+  display: block;          /* Forces the note onto its own line directly under the store name */
+  font-size: 0.74rem;
+  font-style: italic;      /* Gives it that editorial footnote feel (optional—remove if you prefer upright) */
+  color: var(--muted);
+  margin-top: 1px;
+}
+
 .tag-right { 
   color: var(--muted); 
-  font-size: 0.78rem; 
+  font-size: 0.74rem;      /* Slightly smaller so editorial notes sit subtly on the right */
   text-align: right;
+  white-space: nowrap;     /* Forces the tag onto one clean line */
+  flex-shrink: 0;          /* Prevents the tag from getting squished into 3 stacked words */
 }
 
 /* Responsive breakpoints so smaller screens don't look cramped */
@@ -1155,6 +1219,7 @@ body:has(.map-lightbox.active) {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 32px;
+  padding-top: 20px;
   margin-bottom: 0x;
   padding-bottom: 0px;
 }
@@ -1470,6 +1535,7 @@ body:has(.map-lightbox.active) {
 }
 
 .cs-header h1 {
+  font-family: 'Courier Prime', monospace; /* Keeps coming-soon headers clean instead of comic font */
   width: fit-content;
   border-bottom: 1px solid rgba(255, 255, 255, 0.35);
   padding-bottom: 6px;
@@ -1641,5 +1707,11 @@ body:has(.map-lightbox.active) {
   .hm-trigger a {
     font-size: 11px;
     padding: 8px 2px; /* Larger invisible tap target for thumbs */
+  }
+}
+@media (max-width: 768px) {
+  .directory-title {
+    flex-direction: column;
+    gap: 4px;
   }
 }
