@@ -1,0 +1,156 @@
+.bdir-container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 80px;
+}
+
+.bdir-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 2.3rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin: 0 0 12px;
+}
+
+.bdir-intro {
+  margin: 16px 0 32px;
+  padding: 20px 24px;
+  border-left: 2px solid #000;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.9rem;
+  font-weight: 400;
+  line-height: 1.7;
+  max-width: 820px;
+}
+
+/* CATEGORY JUMP BAR */
+.bdir-jump-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 40px;
+  padding: 16px 0;
+  border-top: 1px solid #000;
+  border-bottom: 1px solid #000;
+}
+
+.bdir-jump-label {
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-right: 6px;
+}
+
+.bdir-pill {
+  display: inline-block;
+  padding: 5px 11px;
+  border: 1px solid #000;
+  background: transparent;
+  color: #000;
+  text-decoration: none;
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.78rem;
+  font-weight: 400;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bdir-pill:hover {
+  background: #000;
+  color: #fff;
+}
+
+/* CATEGORY GRID & ARCHITECTURAL BOXES */
+.bdir-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 28px;
+  align-items: start;
+}
+
+.bdir-card {
+  border: 1px solid #000;
+  padding: 22px 24px;
+  background: transparent;
+}
+
+.bdir-cat-title {
+  font-family: 'Bodoni Moda', serif;
+  font-size: 1.45rem;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  margin: 0 0 6px;
+}
+
+.bdir-cat-desc {
+  font-family: 'Bodoni Moda', serif;
+  font-style: italic;
+  font-size: 0.92rem;
+  font-weight: 400;
+  color: #444;
+  margin: 0 0 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+/* BRAND LIST INSIDE EACH CARD */
+.bdir-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bdir-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  font-family: 'Courier Prime', monospace;
+  font-size: 0.86rem;
+  font-weight: 400;
+}
+
+.bdir-item:last-child {
+  border-bottom: none;
+}
+
+.bdir-brand-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.bdir-brand-left img {
+  width: 13px;
+  height: 13px;
+  object-fit: contain;
+}
+
+.bdir-locs {
+  font-size: 0.74rem;
+  color: #555;
+  text-align: right;
+}
+
+.bdir-locs a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.bdir-locs a:hover {
+  color: #000;
+}
+.bdir-brand-left a {
+  color: #000;
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s ease;
+}
+
+.bdir-brand-left a:hover {
+  border-bottom-color: #000;
+}
