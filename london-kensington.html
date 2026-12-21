@@ -1,0 +1,145 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/london.html">It's LaCroix dahling!</a></div>
+    <h1>KENSINGTON</h1>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <span class="nav-label">LONDON MAPS:</span>
+        <a href="../cities/london-london.html" class="hood-pill">LONDON OVERVIEW</a>
+        <a href="../cities/london-sloanesquare.html" class="hood-pill">CHESLEA - SLOANE SQ</a>
+        <a href="../cities/london-coventgarden.html" class="hood-pill">COVENT GARDEN</a>
+        <a href="../cities/london-hampstead.html" class="hood-pill">HAMPSTEAD</a>
+        <a href="../cities/london-islington.html" class="hood-pill">ISLINGTON</a>
+        <a href="../cities/london-kensington.html" class="hood-pill">KENSINGTON</a>
+        <a href="../cities/london-knightsbridge.html" class="hood-pill">KNIGHTSBRIDGE</a>
+        <a href="../cities/london-marylebone.html" class="hood-pill">MARYLEBONE</a>
+        <a href="../cities/london-mayfair.html" class="hood-pill">MAYFAIR</a>
+        <a href="../cities/london-nottinghill.html" class="hood-pill">NOTTING HILL</a>
+        <a href="../cities/london-shoreditch.html" class="hood-pill">SHOREDITCH</a>
+        <a href="../cities/london-soho.html" class="hood-pill">SOHO</a>
+        <a href="../cities/london-southkensington.html" class="hood-pill">SOUTH KENSINGTON</a>
+        </div>
+    </div>
+
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-lon/London-Kensington-Full.jpg" alt="London-Kensington">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-lon/London-Kensington-Full.jpg" alt="London-Kensington" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    Old money postcodes and embassy row security, Kensington is 
+    a high street that refuses to dress for its own tax bracket. 
+    It's surrounded by Holland Park mansions, billionaire 
+    Russian money launderers, and the exact royal palace 
+    compound where Meghan Markle is no longer welcome.  
+    Kensington High Street is somehow an aggressive parade 
+    of Zara, H&M, and Geox while bentleys blare by on their 
+    way to Sandringham and Royal Ascot.  
+    You would expect couture behind all that wrought iron, 
+    yet the actual shopping strip caters to?  Actually, who 
+    knows.  Embassy wives ain't shopping at Zara unless it's 
+    the Russian embassy.   Burn.  Since variety is the spice of 
+    life take a turn on Kensington Church Street if you need 
+    overpriced antiques or a quick Space NK restock to remind 
+    yourself you are still an Essex girlie at heart.
+  </div>
+
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>Kensington Church Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">01</span><span class="store">Space NK</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">19</span><span class="store">Reiss</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Kensington High Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">36-38</span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">48-52</span><span class="store">Zara</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">54-58</span><span class="store">Uniqlo</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">63</span><span class="store">Hobbs</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">70</span><span class="store">L’Occitane</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">100</span><span class="store">Geox</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">102</span><span class="store">Ecco</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">103</span><span class="store">H&amp;M</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">116</span><span class="store">Massimo Dutti</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">124-126</span><span class="store">COS</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">139</span><span class="store">Rituals</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">157</span><span class="store">Muji</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+<p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://www.youtube.com/watch?v=DwZVZ5qZnoA" target="_blank" rel="noopener">▶ Calvin Harris: The Girls</a> 
+  (for briskly judging every blow-dry and stroller configuration along Kensington High Street)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

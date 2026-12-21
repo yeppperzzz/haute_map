@@ -1,0 +1,154 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/miami.html">Welcome to Miami!</a></div>
+    <h1>PALM BEACH</h1>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <a href="../cities/miami.html" class="hood-pill">MIAMI OVERVIEW</a>
+        <span class="nav-label">MIAMI MAPS:</span>
+        <a href="../cities/miami-design.html" class="hood-pill">DESIGN DISTRICT</a>
+        <a href="../cities/miami-lincoln.html" class="hood-pill">LINCOLN ROAD</a>
+        <a href="../cities/miami-palmbeach.html" class="hood-pill">PALM BEACH</a>
+        <a href="../cities/miami-southbeach.html" class="hood-pill">SOUTH BEACH</a>
+        <a href="../cities/miami-wynwood.html" class="hood-pill">WYNWOOD</a>
+        </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-usa/Miami-PalmBeach-Full.jpg" alt="Miami-PalmBeach-Full">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-usa/Miami-PalmBeach-Full.jpg" alt="Miami-PalmBeach-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    <strong>Note: it's an hour north of the Miami see and be scene.<br><br></strong>
+
+    </b>Billionaire trust funds, golf courses, and federally 
+    mandated minmum wage housekeepers, watch out for three 
+    things: 1. alligators, 2. Karens and teens with "cauliflower" haircuts.  and 
+    3. Page 6.  There are few places outside of Madison Avenue 
+    like Palm Beach.  We don;t do politics, but it's the same ilk 
+    lizard people from up north.  Think gala gowns 
+    paired with a tacky Rolex no questions asked.  
+  </div>
+
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>Worth Avenue</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">150</span><span class="store">Akris</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">150</span><span class="store">Anne Fontaine</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">150</span><span class="store">Lugano</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">172</span><span class="store">Saks Fifth Avenue</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">175</span><span class="store">Bucherer</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">200</span><span class="store">Ferragamo</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">202</span><span class="store">Van Cleef &amp; Arpels</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">204</span><span class="store">Valentino</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">206</span><span class="store">MaxMara</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">210</span><span class="store">Faidra Hanna</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">211</span><span class="store">Giorgios</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">212</span><span class="store">Ermenegildo Zegna</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">214</span><span class="store">Jennifer Tattanelli</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">215</span><span class="store">Hamilton Jewelers</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">216</span><span class="store">Brunello Cucinelli</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">219</span><span class="store">IWC</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">221</span><span class="store">Panerai</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">223</span><span class="store">Jaeger LeCoulture</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">224</span><span class="store">Richters</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">225</span><span class="store">J.McLaughlin</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">225</span><span class="store">Gucci</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">230</span><span class="store">Graff</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">232</span><span class="store">Peserico</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">235</span><span class="store">Jewelmer</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">236</span><span class="store">Greenleaf &amp; Crosby</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">237</span><span class="store">55 Croisette</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">239</span><span class="store">Bottega Veneta</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">246</span><span class="store">Bonpoint</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">250</span><span class="store">Yvel</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">250</span><span class="store">Frank Aubert</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">254</span><span class="store">Peter Millar</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">256</span><span class="store">St. John</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">301</span><span class="store">Chanel</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">311</span><span class="store">Morgenthal Fredericks</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">312</span><span class="store">Maus &amp; Haufman</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">329</span><span class="store">L’Etoile Royale</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">331</span><span class="store">The Real Real</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">334</span><span class="store">Sharis</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">339</span><span class="store">10</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">340</span><span class="store">Stubbs + Wooton</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">344</span><span class="store">Casa Branca</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">347</span><span class="store">Il Papiro</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+  <p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://www.youtube.com/watch?v=baaE_gYyb_0&list=RDbaaE_gYyb_0&start_radio=1" target="_blank" rel="noopener">▶ Tesla Boy: Илон Маск</a> 
+  (for that trip to Mars in your Tesla spaceship)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

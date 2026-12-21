@@ -1,0 +1,121 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/miami.html">Welcome to Miami!</a></div>
+    <h1>LINCOLN ROAD, MIAMI BEACH</h1>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <a href="../cities/miami.html" class="hood-pill">MIAMI OVERVIEW</a>
+        <span class="nav-label">MIAMI MAPS:</span>
+        <a href="../cities/miami-design.html" class="hood-pill">DESIGN DISTRICT</a>
+        <a href="../cities/miami-lincoln.html" class="hood-pill">LINCOLN ROAD</a>
+        <a href="../cities/miami-palmbeach.html" class="hood-pill">PALM BEACH</a>
+        <a href="../cities/miami-southbeach.html" class="hood-pill">SOUTH BEACH</a>
+        <a href="../cities/miami-wynwood.html" class="hood-pill">WYNWOOD</a>
+        </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-usa/Miami-Lincoln-Full.jpg" alt="Miami-Lincoln-Full">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-usa/Miami-Lincoln-Full.jpg" alt="Miami-Lincoln-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    Functioning essentially as an open-air suburban mall dropped a few blocks back from the Atlantic, this pedestrian-only promenade swaps indoor food courts for overpriced sidewalk cafés and relentless people-watching. The retail lineup leans heavily into global fast-fashion anchors, athletic giants, and resort-wear staples designed for tourists who forgot to pack swimwear or sunglasses. Between the mid-century Morris Lapidus canopies and the steady parade of sunburned shoppers lugging branded paper bags, it is less a fashion discovery and more a convenient, breeze-cooled supply run near the sand.
+  </div>
+
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>Collins Avenue</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1900</span><span class="store">Kith</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Lincoln Road</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">420</span><span class="store">Zara</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">446</span><span class="store">Ray Ban</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">546</span><span class="store">Guess</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">608</span><span class="store">MC2 Saint Barth</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">650</span><span class="store">Oakley</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">726</span><span class="store">J. Crew</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">734</span><span class="store">Swarovski</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">800</span><span class="store">Skechers</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">800</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">846</span><span class="store">Adidas</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+  <p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://www.youtube.com/watch?v=LomdS3dvx9Q&list=RDLomdS3dvx9Q&start_radio=1" target="_blank" rel="noopener">▶ Anoraack: Nightdrive with You</a> 
+  (for when you actually want to listen to a Zara soundtrack)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

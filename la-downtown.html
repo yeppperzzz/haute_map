@@ -1,0 +1,120 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/la.html">Lost Angeles</a></div>
+    <h1>DOWNTOWN - SOUTH BROADWAY</h1>
+        <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <a href="../cities/la.html" class="hood-pill">LA OVERVIEW</a>
+      <span class="nav-label">EXPLORE NEARBY:</span>
+        <a href="../cities/la-silverlake.html" class="hood-pill">SILVERLAKE</a>
+      </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-la/LA-Dwtn-Full.jpg" alt="LA-Dwtn-Full">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-la/LA-Dwtn-Full.jpg" alt="LA-Dwtn-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    Like a phoenix rising from the ashes... oh wait, nope, South Broadway is still dead. Rewind back before the pandemic and this was the poster child of gritty urban cool and the great hope to bring some cred to Downtown. Alas, those historic theatres, empty storefronts, and gritty creative energy now stare back at you with vacant reflections. You can't really blame the lockdown alone; Downtown has many serious problems. Here's hoping that, like Downtown Detroit, things will turn around. In the meantime, Gentle Monster always brings highly creative interiors and equally covetable frames for your face, making it worth the trip for anyone staying nearby.
+  <br></div>
+
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>South Broadway</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">810</span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">816</span><span class="store">Gentle Monster</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">862</span><span class="store">Aesop</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Arts District</h3>
+  <ul class="store-list">
+    <p><small>(not mapped, but worth taking an uber to)</small></p>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">608</span><span class="store">Dover Street Market, Imperial St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">609</span><span class="store">Beams Plus, Imperial St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1320</span><span class="store">Bodega, E 7th St (ROW DTLA)</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Little Tokyo</h3>
+  <ul class="store-list">
+    <p><small>(not mapped, but worth taking an uber to)</small></p>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">340</span><span class="store">Bunkado, E 1st St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">349</span><span class="store">Popkiller, E 2nd St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">110</span><span class="store">Kools, Japanese Village Plaza</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+<p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://youtube.com" target="_blank" rel="noopener">▶ Ke$ha: The Harold Song</a> 
+  (for staring into the empty glass of a shuttered Broadway flagship and mourning what could have been)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

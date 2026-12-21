@@ -1,0 +1,116 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/la.html">Lost Angeles</a></div>
+    <h1>SANTA MONICA - MONTANA AVE</h1>
+        <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <a href="../cities/la.html" class="hood-pill">LA OVERVIEW</a>
+      <span class="nav-label">EXPLORE NEARBY:</span>
+      <a href="../cities/santamonica.html" class="hood-pill">SANTA MONICA - DWTN</a>
+        <a href="../cities/la-venice.html" class="hood-pill">VENICE / ABBOT KINNEY</a>
+      </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-la/LA-SantaMonica-Montana-Full.jpg" alt="LA-SantaMonica-Montana-Full">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-la/LA-SantaMonica-Montana-Full.jpg" alt="LA-SantaMonica-Montana-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    You can find all the Brentwood baddies who got kicked out of 
+    the country club haunting the storefronts of Montana Avenue.  
+    Stretching across ten leafy, walkable blocks, the avenue 
+    brings you pricey activewear, linen staples, and a 
+    Sephora's worth of clean beauty boutiques.  While there is 
+    zero tourist riffraff, there is a very visible infestation of 
+    Alo and Lululemon bots dropping serious cash between school 
+    pickups.  Grab yourself an iced oat latte and enjoy the rare 
+    LA luxury of a peaceful afternoon stroll.
+    <br></div>
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>Montana Avenue</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1123</span><span class="store">Naked Cashmere</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1329</span><span class="store">J. McLaughlin</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1402</span><span class="store">Bluemercury</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1406</span><span class="store">Jones Road</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1516</span><span class="store">Kiehl's</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1524</span><span class="store">Pink Chicken</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">1531</span><span class="store">Moscot</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1533</span><span class="store">Unsubscribed</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">1600</span><span class="store">Williams Sonoma</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+<p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://youtube.com" target="_blank" rel="noopener">▶ The Airborne Toxic Event: Sometime Around Midnight</a> 
+  (for wistful, unhurried Westside boutique strolling when nowhere else on your schedule matters)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

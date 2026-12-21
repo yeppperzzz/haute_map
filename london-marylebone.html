@@ -1,0 +1,196 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/london.html">It's LaCroix dahling!</a></div>
+    <h1>MARYLEBONE</h1>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <span class="nav-label">LONDON MAPS:</span>
+        <a href="../cities/london-london.html" class="hood-pill">LONDON OVERVIEW</a>
+        <a href="../cities/london-sloanesquare.html" class="hood-pill">CHESLEA - SLOANE SQ</a>
+        <a href="../cities/london-coventgarden.html" class="hood-pill">COVENT GARDEN</a>
+        <a href="../cities/london-hampstead.html" class="hood-pill">HAMPSTEAD</a>
+        <a href="../cities/london-islington.html" class="hood-pill">ISLINGTON</a>
+        <a href="../cities/london-kensington.html" class="hood-pill">KENSINGTON</a>
+        <a href="../cities/london-knightsbridge.html" class="hood-pill">KNIGHTSBRIDGE</a>
+        <a href="../cities/london-marylebone.html" class="hood-pill">MARYLEBONE</a>
+        <a href="../cities/london-mayfair.html" class="hood-pill">MAYFAIR</a>
+        <a href="../cities/london-nottinghill.html" class="hood-pill">NOTTING HILL</a>
+        <a href="../cities/london-shoreditch.html" class="hood-pill">SHOREDITCH</a>
+        <a href="../cities/london-sloanesquare.html" class="hood-pill">SLOANE SQUARE / CHELSEA</a>
+        <a href="../cities/london-soho.html" class="hood-pill">SOHO</a>
+        <a href="../cities/london-southkensington.html" class="hood-pill">SOUTH KENSINGTON</a>
+        </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-lon/London-Marylebone-Full.jpg" alt="London-Marylebone">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-lon/London-Marylebone-Full.jpg" alt="London-Marylebone" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    Are you tired of the food halls at Selfridges, Yes please!  
+    Marylebone 
+    is the rare London neighborhood that actually lives up to the 
+    hype. Centered around Marylebone High Street and the brick 
+    lined stretch of Chiltern Street, it is the perfect place 
+    to while away a weekday between heritage British menswear, 
+    Parisian essentials and independent boutiques.  You can 
+    browse cashmere, niche fragrance, and sculptural eyewear 
+    without getting elbowed by a tour group, AHMAZING!   
+    Grab a pastry at Fischer's.  Wishing you were in 
+    Budapest is a totally natural reaction.
+  </div>
+
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+  <div class="street-block">
+  <h3>Chiltern Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">13-15</span><span class="store">Sunspel</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">20</span><span class="store">Jacques Marie Mage</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">23-25</span><span class="store">Completed Works</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Devonshire Place</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">28</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <div class="nearby-group">
+  <a href="#albemarle" class="hood-pill">Albemarle St</a>
+  <a href="#bruton" class="hood-pill">Bruton St</a>
+  <a href="#conduit" class="hood-pill">Conduit St</a>
+  <a href="#jermyn" class="hood-pill">Jermyn St</a>
+  <a href="#mount" class="hood-pill">Mount St</a>
+  <a href="#new-bond" class="hood-pill">New Bond St</a>
+  <a href="#old-bond" class="hood-pill">Old Bond St</a>
+  <a href="#oxford" class="hood-pill">Oxford St</a>
+  <a href="#regent" class="hood-pill">Regent St</a>
+</div>
+  <h3>Marylebone High Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Theory</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Sweaty Betty</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">04-05</span><span class="store">Me+Em</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">06</span><span class="store">Sandro</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">09</span><span class="store">Ba&amp;sh</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">12</span><span class="store">Fursac</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">14</span><span class="store">Claudie Pierlot</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">15</span><span class="store">Monica Vinader</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21</span><span class="store">Gerard Darel</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">22</span><span class="store">Wolford</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">26</span><span class="store">Farm Rio</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">29</span><span class="store">Sézane</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">30</span><span class="store">Maje</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">35</span><span class="store">Diptyque</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">35</span><span class="store">American Vintage</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">38</span><span class="store">Paul Smith</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">44</span><span class="store">Toast</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">46</span><span class="store">AllBirds</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">68</span><span class="store">Moscot</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">69</span><span class="store">Ganni</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">81</span><span class="store">Brora</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">90</span><span class="store">Joseph</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">94</span><span class="store">Frame</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">96</span><span class="store">Mejuri</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">104</span><span class="store">Varley</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">107</span><span class="store">Luca Faloni</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">110</span><span class="store">The Kooples</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">110</span><span class="store">Bimba y Lola</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">111</span><span class="store">Zadig + Voltaire</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">116</span><span class="store">Aesop</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+<div class="street-block">
+  <h3>Oxford Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">299</span><span class="store">Moss</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">311</span><span class="store">Uniqlo</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">333</span><span class="store">Zara</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">388-396</span><span class="store">Hugo Boss</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">400</span><span class="store">Selfridges</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">411</span><span class="store">Longines</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">431</span><span class="store">&amp; Other Stories</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">439</span><span class="store">Watches of Switzerland</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">453</span><span class="store">Zara</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">469</span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">469</span><span class="store">Bershka</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">490</span><span class="store">Dune</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+<p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://www.youtube.com/watch?v=sFrNsSnk8GM" target="_blank" rel="noopener">▶ Metronomy: The Look</a> 
+  (for gliding down Marylebone High Street with quiet Georgian-brick poise and an overpriced tote bag)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>

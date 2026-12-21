@@ -1,0 +1,154 @@
+ 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HAUTEMAP</title>
+
+<link href='https://fonts.googleapis.com/css?family=Permanent+Marker' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway+Dots' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Raleway:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Alegreya+Sans+SC:300' rel='stylesheet' type='text/css'/>
+<link href='https://fonts.googleapis.com/css?family=Codystar' rel='stylesheet' type='text/css'/>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body id="top">
+
+  <div id="navbar-placeholder"></div>
+
+  <main class="container">
+    <div class="breadcrumb"><a href="../cities/london.html">It's LaCroix dahling!</a></div>
+    <h1>SOUTH KENSINGTON</h1>
+
+    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
+    <div class="neighborhood-nav">
+      <div class="nearby-group">
+        <a href="../cities/london.html" class="hood-pill">LONDON OVERVIEW</a>
+        <span class="nav-label">LONDON MAPS:</span>
+        <a href="../cities/london-coventgarden.html" class="hood-pill">COVENT GARDEN</a>
+        <a href="../cities/london-hampstead.html" class="hood-pill">HAMPSTEAD</a>
+        <a href="../cities/london-islington.html" class="hood-pill">ISLINGTON</a>
+        <a href="../cities/london-kensington.html" class="hood-pill">KENSINGTON</a>
+        <a href="../cities/london-knightsbridge.html" class="hood-pill">KNIGHTSBRIDGE</a>
+        <a href="../cities/london-marylebone.html" class="hood-pill">MARYLEBONE</a>
+        <a href="../cities/london-mayfair.html" class="hood-pill">MAYFAIR</a>
+        <a href="../cities/london-nottinghill.html" class="hood-pill">NOTTING HILL</a>
+        <a href="../cities/london-shoreditch.html" class="hood-pill">SHOREDITCH</a>
+        <a href="../cities/london-sloanesquare.html" class="hood-pill">SLOANE SQUARE / CHELSEA</a>
+        <a href="../cities/london-soho.html" class="hood-pill">SOHO</a>
+        <a href="../cities/london-southkensington.html" class="hood-pill">SOUTH KENSINGTON</a>
+        </div>
+    </div>
+    <!-- INTERACTIVE MAP & LIGHTBOX -->
+    <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
+      <img src="../map-lon/London-SoKensington-Full.jpg" alt="London-SouthKensington">
+      <span class="zoom-hint">Click map to zoom</span>
+    </div>
+
+    <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
+      <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
+      <img src="../map-lon/London-SoKensington-Full.jpg" alt="London-SouthKensington" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+    </div>
+
+    <!-- ICON MAP KEY BAR -->
+    <div class="map-key-bar">
+      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
+      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
+      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
+      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
+      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
+      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
+      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
+      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    </div>
+
+    <div class="breadcrumb2"><strong>THE VIBE:</strong>
+    Anchored by the grand Victorian facades of the V&A and the Natural History Museum, South Kensington feels like the rare central London pocket where actual upmarket locals outnumber sightseeing buses once you step a block off the museum strip. White stucco garden squares and embassy rows frame a discreet, village-like retail network centered around Walton and Pelham Streets. Instead of loud logo flagships, the shopping skews toward understated Parisian knitwear, contemporary Scandinavian labels, and well-spaced interiors showrooms aimed at people who genuinely live behind those immaculate black front doors.
+  </div>
+
+
+    <!-- STREET ADDRESS DIRECTORY -->
+    <h2 class="directory-title">The Address Book:</h2>
+
+    <div class="street-grid">
+ <div class="street-block">
+  <h3>Brompton Road</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">223</span><span class="store">Kartell</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">256</span><span class="store">Bonpoint</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">297-299</span><span class="store">Zadig + Voltaire</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">309</span><span class="store">Ba&amp;sh</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">311</span><span class="store">Rene Caovilla</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+<div class="street-block">
+  <h3>Draycott Avenue</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">102</span><span class="store">Me+Em</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">114</span><span class="store">Frame</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Elizabeth Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">45</span><span class="store">Me+Em</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Pelham Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">91</span><span class="store">Iro</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">91</span><span class="store">Jonathan Adler</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">93</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Sloane Avenue</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">84</span><span class="store">Orlebar Brown</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Walton Street</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">178</span><span class="store">James Perse</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">186-188</span><span class="store">Isabel Marant</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+</div>
+  <p class="soundtrack-note">
+  <strong>THE SOUNDTRACK:</strong> 
+  <a href="https://www.youtube.com/watch?v=r_Q40kOt9X0" target="_blank" rel="noopener">▶ AJ Tracey: Ladbroke Grove</a> 
+  (for weaving between pastel townhouse influencers and Saturday market stalls without losing your stride)
+</p>
+  <details class="community-note">
+  <summary>A brief community note</summary>
+  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
+</details>
+
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-left">
+      <span class="footer-tagline">shop till that market drops!</span>
+      <span class="footer-brand">hautemap&reg;</span>
+    </div>
+
+    <div class="footer-right">
+      <a href="#top">↑ BACK TO TOP</a>
+      <a href="../about.html">ABOUT | CONTACT</a>
+      <a href="../brand/brands.html">BRAND LIST</a>
+    </div>
+  </div>
+</footer>
+<script src="../nav.js"></script>
+</body>
+</html>
