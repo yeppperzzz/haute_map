@@ -35,27 +35,17 @@
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map-ny/NY-Soho-Full.jpg" alt="NY-SoHo-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map-ny/Ny-Soho-Full.jpg" alt="NY-SoHo-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-<div class="breadcrumb2001"><strong>THE VIBE: Alright let's go luxemaxxing!</strong>  Quite possibly the world's most expensive
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div><strong> Alright let's go luxemaxxing!</strong>  Quite possibly the world's most expensive
     outdoor shopping mall (sorry Dubai your air conditioned wonderlands don't count).  With that in mind,
   SoHo is a fascinating mix of ultra luxe retail, Broadway's high street suburban mall chains,
   and quirky indie stores a few blocks east in Nolita.  <strong>Everything may
 be absurdly overpriced, but there are few better centrally located
-and walkable neighborhood in Manhattan.</strong>  
+and walkable neighborhoods in Manhattan.</strong>  
 <br><br>We suggest you steer clear of Broadway or Prince
 streets and check out the lower stretches of Greene, Wooster, Mercer
 and Howard streets south of Broome.  If all that bores you: you can go get knockoffs of
@@ -63,11 +53,10 @@ the same luxury handbags you just ogled IRL a few blocks south and a world away 
 Canal Street.  Prelube that Amex, cause it's gonna get real sore from
 all that tapping.</div>
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">
+    <div class="directory-title">
   The Address Book:
   <span class="edition-stamp">Updated Q4 2026</span>
-</h2>
+    </div>
 <div class="nearby-group" style="margin-bottom: 24px;">
   <span class="nav-label">JUMP TO STREET:</span>
   <a href="#broadway" class="hood-pill">BROADWAY</a>
@@ -324,7 +313,7 @@ all that tapping.</div>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">32</span><span class="store">Schott</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">34</span><span class="store">R13 Denim</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">47</span><span class="store">Greenrow</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">53</span><span class="store">Roman + Williams Guild<span class="note">Parisian apartment meets apothecary</span></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">53</span><span class="store">Roman + Williams Guild<span class="note">Parisian apartment meets atelier</span></span></li>
     </ul>
 </div>
 
@@ -481,31 +470,24 @@ all that tapping.</div>
     </div>
 
 </div>
-<p class="soundtrack-note"><br><br>
-  <strong>THE SOUNDTRACK:</strong> 
-  <strong><small><a href="https://www.youtube.com/watch?v=SM3fEJyPrrg" target="_blank" rel="noopener">▶ Vanessa Carlton: White Houses</a> 
-  </strong>(for 2004 piano-pop nostalgia repackaged by a European fashion house and sold back to you on Greene Street)
-</small></p>
-  <details class="community-note">
-  <summary>The fine print:</summary>
-  <p>The only constant in retail is musical chairs. Like a bad ex lover, stores are always ghosting you, vanishing in the middle of the night, and popping up two blocks over when you least expect it. Consider this a quarterly field report rather than a live stock ticker. If a boutique evaporated overnight to make room for another pilates studio, drop us a line—otherwise, take it as part of the neighborhood's charm and keep walking.</p>
-</details>
+<div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect>
+    <circle cx="10" cy="12" r="5"></circle>
+    <circle cx="10" cy="12" r="1.2"></circle>
+    <path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p><strong>THE SOUNDTRACK:</strong> 
+    <strong><a href="https://www.youtube.com/watch?v=SM3fEJyPrrg" target="_blank" rel="noopener">▶ Vanessa Carlton: White Houses</a></strong> 
+    (for 2004 piano-pop nostalgia repackaged by a European fashion house and sold back to you on Greene Street)
+  </p>
+</div>
+<div id="note-placeholder"></div>
+<script src="../note.js"></script>
 
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
+<script src="../footer.js"></script>
 <script src="../nav.js"></script>
 </body>
 </html>
