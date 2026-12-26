@@ -355,21 +355,24 @@ position: absolute;
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: var(--muted);
+  color: black;
   padding-top: 75px;
-  padding-bottom: 10px;
 }
 
 .container .hood-title,
 .container h1 {
-  font-family: 'Raleway', sans-serif;
+  font-family: "Bodoni Moda", serif;
+  font-optical-sizing: auto;
+  font-style: normal;
   font-size: clamp(2.2rem, 5vw, 3.4rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 0.98;
   letter-spacing: 0.02em;
   text-transform: uppercase;
   color: #181716;
   margin: 0 0 22px 0;
+  border-bottom: 15px black solid;
+  padding-bottom: 10px;
 }
 
 .quote {
@@ -485,6 +488,7 @@ font-family: 'Raleway', sans-serif; }
 .breadcrumb2front {
   font-size: 0.9rem;
   color: var(-muted);
+  text-align: justify;
   padding-top: 20px;
 }
 
@@ -499,19 +503,28 @@ font-size: 0.8rem;
 text-align: justify;
 font-weight: 400;
 color: var(--muted);
-padding: 40px;
+padding-top: 40px;
+padding-bottom: 20px;
+}
+.breadcrumb2001vibe {
+font-size: 1.2rem;
+text-align: justify;
+font-family: "Bodoni Moda", serif;
+  font-weight: 800;
+  font-style: normal;
+color: black
 }
 
 .breadcrumb3front {
   font-size: 0.8rem;
-  color: var(--muted);
+  color: black;
   padding:20px;
   border:1px dashed black;
  background-image: url(images/egg_shell.jpg);
 }
 .breadcrumb3fronttexttop {
   font-size: 1.1rem;
-  color: var(--muted);
+  color: black;
   padding: 0 0 10px 0;
   font-family: "Rock Salt", cursive;
 }
@@ -717,13 +730,14 @@ family: 'Raleway', sans-serif;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  text-transform: uppercase;
   gap: 8px 18px;          /* 8px vertical gap when wrapped, 18px horizontal gap between items */
   background-color: #1c1c1c;
   color: #ffffff;
+  font-size: .65em;
   padding: 8px 14px;
   margin-top: 8px;
   font-family: system-ui, -apple-system, sans-serif;
-  font-size: 12px;
 }
 
 .key-item {
@@ -774,6 +788,44 @@ family: 'Raleway', sans-serif;
   color: #252525;
   background-color: #fff8f5;
 }
+
+.bdir-jump-label {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 9px;      /* Slightly more compact */
+  font-weight: 500;      /* Keeps the thin letters from looking washed out */
+  color: #111111;        /* Darker black instead of #2f3030 */
+  text-decoration: none;
+  border: 1px dashed #888888;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.bdir-jump-label:hover {
+  border-style: solid;
+  border-color: #fd4b04;
+  color: #252525;
+  background-color: #fff8f5;
+}
+.bdir-pill {
+  display: inline-block;
+  padding: 4px 8px;
+  font-size: 9px;      /* Slightly more compact */
+  font-weight: 500;      /* Keeps the thin letters from looking washed out */
+  color: #111111;        /* Darker black instead of #2f3030 */
+  text-decoration: none;
+  border: 1px dashed #888888;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.bdir-pill:hover {
+  border-style: solid;
+  border-color: #fd4b04;
+  color: #252525;
+  background-color: #fff8f5;
+}
+
 
 /* Allow the drawer to expand across the full width when open */
 .more-nyc-drawer {
@@ -1134,7 +1186,7 @@ Use
   display: flex;
   justify-content: space-between;
   align-items: baseline;
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   font-weight: 800;
   text-transform: uppercase;
   border-bottom: 5px solid var(--text);
@@ -1259,6 +1311,41 @@ Use
 .map-card:hover { transform: translateY(-3px); border-color: var(--accent); }
 .map-card img { width: 100%; height: 200px; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
 .map-card-title { padding: 12px 16px; font-weight: 800; font-size: 0.9rem; text-transform: uppercase; }
+
+.soundtrack-note {
+  display: flex;
+  width: 90%;          /* Or a fixed width like 800px */
+  max-width: 1100px;   /* Keeps it from stretching too wide on big monitors */
+  margin: 0 auto;
+  align-items: flex-start;
+  gap: 10px;
+  margin-top: 36px;
+  margin-bottom: 16px;
+  font-family: 'raleway';
+  font-size: 0.85rem; /* Uniform smaller size across the whole note */
+  line-height: 1.5;
+}
+
+.soundtrack-note p {
+  margin: 0;
+  font-size: inherit;
+}
+
+.turntable-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  margin-top: 2px; /* Aligns neatly with the first line of text */
+}
+
+.soundtrack-note a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.soundtrack-note a:hover {
+  text-decoration: underline;
+}
 
 .unmapped-section {
   margin: 36px 0 24px;
@@ -1754,6 +1841,8 @@ Use
 .hm-list::-webkit-scrollbar-thumb:hover {
   background-color: #e84a27;
 }
+
+
 
 @media (max-width: 768px) {
   .navbar {
