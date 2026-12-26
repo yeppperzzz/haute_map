@@ -30,8 +30,8 @@ a:hover { color: var(--accent); }
   position: fixed;
   top: 10px;
   width: 100%;
-  height: 74px; /* Was 64px — gives the text breathing room above the stitch & leather */
-  border-top: 8px solid #e84a27;
+  height: 74px; 
+  border-top: 5px solid black;
   background-color: #efece6 !important;
   background-image: url("images/egg_shell.jpg") !important;
   background-repeat: repeat !important;
@@ -56,7 +56,7 @@ a:hover { color: var(--accent); }
   left: 0;
   right: 0;
   bottom: 7px; /* 5px leather height + 2px eggshell gap */
-  border-bottom: 1px dashed #e84a27;
+  border-bottom: 1px dashed black;
   pointer-events: none;
 }
 
@@ -94,11 +94,15 @@ a:hover { color: var(--accent); }
 .nav-inner
 .brand-text {
   font-family: 'Raleway', sans-serif !important;
-  font-size: 27px;
+  font-size: 24px;
   letter-spacing: -0.02em;
   text-transform: lowercase;
   color: #181716;
   line-height: 1;
+}
+
+.brand-text:hover {
+  color: #ff5304;
 }
 
 .hm-trigger,
@@ -127,8 +131,8 @@ a:hover { color: var(--accent); }
 .hm-nav .hm-menu:last-child:hover .hm-trigger,
 .hm-nav .hm-menu:last-child:hover .hm-trigger span {
   color: #e84a27 !important;
-  border-bottom-color: #e84a27;
 }
+
 
 .hm-list {
   background-color: #faf8f5;
@@ -199,7 +203,7 @@ gap
 
 
 .dashed-text-svg {
-  height: 50px;       /* Matches typical navbar height */
+  height: 50px;       
   width: auto;        /* Prevents it from stretching across the whole screen */
   display: block;
   shape-rendering: geometricPrecision; 
@@ -213,8 +217,7 @@ gap
   letter-spacing: 6px;
   text-transform: uppercase;
 
-  /* Match fill to your navbar background so it cleanly masks the inner half of the stroke */
-  fill: #1a1a1a; 
+ fill: #1a1a1a; 
   
   stroke: #ffffff;
   stroke-width: 2.5px; /* Looks like ~0.8px when scaled down to 50px height */
@@ -352,7 +355,8 @@ position: absolute;
 .breadcrumb {
   font-family: 'Courier Prime', monospace;
   font-size: 0.95rem;
-  font-weight: 700;
+  font-weight: 400;
+  line-height: .9rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: black;
@@ -364,8 +368,8 @@ position: absolute;
   font-family: "Bodoni Moda", serif;
   font-optical-sizing: auto;
   font-style: normal;
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
-  font-weight: 600;
+  font-size: clamp(2.5rem, 5vw, 3.4rem);
+  font-weight: 400;
   line-height: 0.98;
   letter-spacing: 0.02em;
   text-transform: uppercase;
@@ -380,7 +384,7 @@ position: absolute;
 }
 .topimage {
   width: 100%;
-  height: 450px;
+  height: 400px;
   position: relative;
   top:0px;
   overflow: hidden;
@@ -489,7 +493,8 @@ font-family: 'Raleway', sans-serif; }
   font-size: 0.9rem;
   color: var(-muted);
   text-align: justify;
-  padding-top: 20px;
+  font-family: "Raleway", sans-serif;
+  padding-top: 10px;
 }
 
 .breadcrumb3 {
@@ -828,34 +833,40 @@ family: 'Raleway', sans-serif;
 
 .bdir-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
   gap: 28px;
   align-items: start;
+  margin-bottom: 20px;
 }
 
 .bdir-card {
   border: 1px dashed #000;
   padding: 22px 24px;
-  background: transparent;
+  background-image: url(images/egg_shell.jpg);
+  overflow-wrap: normal;
 }
 
 .bdir-cat-title {
   font-family: 'Bodoni Moda', serif;
-  font-size: 1.45rem;
-  font-weight: 400;
+  font-size: 1.35rem;
+  font-weight: 600;
   letter-spacing: 0.02em;
-  margin: 0 0 6px;
+  line-height: 1rem;
+  border-bottom: 10px solid black;
+  padding-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .bdir-cat-desc {
   font-family: 'Bodoni Moda', serif;
   font-style: italic;
   font-size: 0.92rem;
+  line-height: 1.1rem;
   font-weight: 400;
-  color: #444;
-  margin: 0 0 16px;
-  padding-bottom: 12px;
+  color: rgb(68, 68, 68);
+  padding-bottom: 7px;
   border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  margin-bottom: 10px;
 }
 
 /* BRAND LIST INSIDE EACH CARD */
@@ -870,10 +881,10 @@ family: 'Raleway', sans-serif;
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  padding: 6px 0;
   border-bottom: 1px solid rgba(0, 0, 0, 0.08);
   font-family: 'Courier Prime', monospace;
-  font-size: 0.86rem;
+  font-size: 0.8rem;
+  line-height: 1rem;
   font-weight: 400;
 }
 
@@ -916,7 +927,7 @@ family: 'Raleway', sans-serif;
 }
 
 .bdir-brand-left a:hover {
-  border-bottom-color: #000;
+  color: #ff4a02;
 }
 
 /* Allow the drawer to expand across the full width when open */
@@ -1040,7 +1051,7 @@ family: 'Raleway', sans-serif;
 .rec-col p, .rec-list li { font-size: 0.82rem; line-height: 1.55; color: #222222; margin-bottom: 10px; }
 .rec-list { list-style: none; padding: 0; margin: 0; }
 .rec-map-badge { display: inline-block; margin-left: 4px; padding: 1px 6px; font-size: 0.68rem; font-weight: 800; color: #ffffff; background-color: #1c1c1c; text-decoration: none; }
-.rec-map-badge:hover { color: white; background-color: #fd4b04; }
+.rec-map-badge:hover { color:#fd4b04; }
 @media (max-width: 960px) { .recommend-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 580px) { .recommend-grid { grid-template-columns: 1fr; } }
 
@@ -1094,7 +1105,7 @@ text-transform: uppercase;}
   position: fixed;
   inset: 0;
   background: rgba(15, 15, 15, 0.94);
-  z-index: 2000; /* Above your fixed navbar (z-index: 1000) */
+  z-index: 2000; 
   overflow: auto;
   -webkit-overflow-scrolling: touch; /* Smooth iPhone momentum scrolling */
   touch-action: pan-x pan-y pinch-zoom; /* Unlocks native two-finger pinch zoom */
