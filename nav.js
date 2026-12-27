@@ -37,12 +37,9 @@ const navbarHTML = `
             <li><a href="${basePath}cities/nyc-uws.html">Upper West Side</a></li>
             <li><a href="${basePath}cities/nyc-bleecker.html">West Village</a></li>
             <li class="hm-divider"><a href="${basePath}cities/nyc-brooklyn.html">Cobble Hill</a></li>
-            <li><a href="${basePath}cities/nyc-hoboken.html">Hoboken</a></li>
             <li><a href="${basePath}cities/nyc-williamsburg.html">Williamsburg</a></li>
             <li class="hm-divider"><a href="${basePath}cities/nyc-easthampton.html">East Hampton</a></li>
-            <li><a href="${basePath}cities/nyc-princeton.html">Princeton, NJ</a></li>
             <li><a href="${basePath}cities/nyc-southampton.html">Southampton</a></li>
-            <li><a href="${basePath}cities/nyc-westport.html">Westport, CT</a></li>
           </ul>
         </div>
 
@@ -66,6 +63,7 @@ const navbarHTML = `
         <div class="hm-menu">
           <button type="button" class="hm-trigger"><a href="${basePath}cities/la.html">Explore</a></button>
           <ul class="hm-list">
+            <li><a href="${basePath}cities/chicago.html">Chicago</a></li>
             <li><a href="${basePath}cities/london.html">London</a></li>
             <li><a href="${basePath}cities/miami.html">Miami</a></li>
             <li><a href="${basePath}cities/paris.html">Paris</a></li>

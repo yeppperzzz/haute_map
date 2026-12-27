@@ -28,9 +28,11 @@ a:hover { color: var(--accent); }
 
 .navbar {
   position: fixed;
-  top: 10px;
+  top: 6px;
+  left: 0;
   width: 100%;
-  height: 74px; 
+  height: 54px;
+  box-sizing: border-box;
   border-top: 5px solid black;
   background-color: #efece6 !important;
   background-image: url("images/egg_shell.jpg") !important;
@@ -75,11 +77,11 @@ a:hover { color: var(--accent); }
 }
 
 .brand-pin {
-  height: 60px;
-  top:10px;
+  height: 44px;
   width: auto;
   margin: 0;
-  transform: translateY(8px);
+  top:10px;
+  transform: translateY(10px);
   filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.22));
   position: relative;
   z-index: 20;
@@ -91,10 +93,9 @@ a:hover { color: var(--accent); }
   gap: 3px;
   text-decoration: none;
 }
-.nav-inner
-.brand-text {
+.nav-inner .brand-text {
   font-family: 'Raleway', sans-serif !important;
-  font-size: 24px;
+  font-size: 21px;
   letter-spacing: -0.02em;
   text-transform: lowercase;
   color: #181716;
@@ -1422,9 +1423,10 @@ Use
   margin: 0 auto;
   align-items: flex-start;
   gap: 10px;
+  align-items: center;
   margin-top: 36px;
   margin-bottom: 16px;
-  font-family: 'raleway';
+font-family: "Raleway", sans-serif;
   font-size: 0.85rem; /* Uniform smaller size across the whole note */
   line-height: 1.5;
 }
@@ -1482,6 +1484,10 @@ Use
   color: #3f4246;
   background-color: #ffffff;
   border: 1px solid #dddddd;
+}
+.unmapped-pill:not(:first-child)::before {
+  content: "•";
+  margin: 0 0.5rem;
 }
 
 .store-list {
@@ -1907,9 +1913,6 @@ Use
 }
 
 @media (max-width: 768px) {
-  .brand-text {
-    font-size: 22px;
-  }
 
   .hm-nav {
     gap: 12px;
@@ -1948,17 +1951,7 @@ Use
 
 
 @media (max-width: 768px) {
-  .navbar {
-    top: 6px;
-    height: 54px;
-  }
-  .brand-text {
-    font-size: 21px;
-  }
-  .brand-pin {
-    height: 44px;
-    transform: translateY(12px); /* Proportional drop for mobile */
-  }
+
   .hm-nav {
     gap: 14px;
   }
