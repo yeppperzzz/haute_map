@@ -30,8 +30,12 @@
         <span class="nav-label">MELBOURNE MAPS:</span>
         <a href="../cities/melbourne-central.html" class="hood-pill">CENTRAL</a>
         <a href="../cities/melbourne-southyarra.html" class="hood-pill">SOUTH YARRA</a>
+        <span class="nav-label"> + SYDNEY MAPS:</span>
+        <a href="../cities/sydney-city.html" class="hood-pill">CBD</a>
+        <a href="../cities/sydney-paddington.html" class="hood-pill">PADDINGTON</a>
         </div>
     </div>
+
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
       <img src="../map/Melbourne-SouthYarra-Full.jpg" alt="Melbourne-SouthYarra-Full">
@@ -43,40 +47,43 @@
       <img src="../map/Melbourne-SouthYarra-Full.jpg" alt="Melbourne-SouthYarra-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Chapel Street is Melbourne’s sun-drenched southern catwalk—a long, tram-rattling retail strip where glossy activewear, fresh blowouts, and iced oat lattes are practically municipal mandates. Starting near Toorak Road at the polished, old-money end of South Yarra, the upper blocks lean into sleek Australian fashion staples like Scanlan Theodore, Zimmermann, Dinosaur Designs, and Country Road alongside leafy cross-streets like Malvern Road. Keep walking south toward Prahran past the Jam Factory and the energy loosens up into a lively mix of contemporary streetwear, outlet scores, and indie boutiques, with Greville Street ducking off to the west for a quieter, slightly bohemian hit of record shops, Aesop, and outdoor cafés. Grab a post-shopping bite at the historic Prahran Market when your arms get tired, dodge a few sports cars idling outside the espresso bars, and watch Melbourne’s southside set turn a casual weekday errand into a full wardrobe production.
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    Chapel Street is Melbourne’s sun-drenched southern catwalk—a long, tram-rattling 
+    retail strip where glossy activewear, fresh blowouts, and iced oat lattes are 
+    practically municipal mandates. Starting near Toorak Road at the polished, old-money 
+    end of South Yarra, the upper blocks lean into sleek Australian fashion staples 
+    like Scanlan Theodore, Zimmermann, Dinosaur Designs, and Country Road alongside 
+    leafy cross-streets like Malvern Road. Keep walking south toward Prahran past the 
+    Jam Factory and the energy loosens up into a lively mix of contemporary streetwear, 
+    outlet scores, and indie boutiques, with Greville Street ducking off to the west for 
+    a quieter, slightly bohemian hit of record shops, Aesop, and outdoor cafés. Grab a 
+    post-shopping bite at the historic Prahran Market when your arms get tired, dodge a 
+    few sports cars idling outside the espresso bars, and watch Melbourne’s southside 
+    set turn a casual weekday errand into a full wardrobe production.
   </div>
 
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
+    </div>
     <div class="street-grid">
 <div class="street-block">
   <h3>Chapel Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">256</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">217</span><span class="store">Chapel Street Bazaar</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">256</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">415</span><span class="store">Nudie Jeans</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">417</span><span class="store">Timberland</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">507</span><span class="store">Brandy Melville</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">453</span><span class="store">One Fine Secret</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">507</span><span class="store">Brandy Melville</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">527</span><span class="store">Kookaï</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">543</span><span class="store">Calibre</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">562</span><span class="store">Dinosaur Designs</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">555</span><span class="store">Mister Zimi</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">562</span><span class="store">Dinosaur Designs</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">566</span><span class="store">Zimmermann</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">576</span><span class="store">Marimekko</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">577</span><span class="store">Gant</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">625</span><span class="store">Scanlan Theodore</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -84,8 +91,10 @@
 <div class="street-block">
   <h3>Greville Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">138</span><span class="store">Kookaï</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">118</span><span class="store">FOOL Clothing</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">138</span><span class="store">Kookaï</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">143</span><span class="store">Aesop</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">152</span><span class="store">Greville Records</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -99,31 +108,41 @@
 <div class="street-block">
   <h3>Toorak Road</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">262</span><span class="store">Country Road</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">43</span><span class="store">Trevor West Menswear</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">222</span><span class="store">Aesop</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">252</span><span class="store">Country Road</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Armadale</h3>
+  <ul class="store-list">
+    <p><small>(not mapped, but worth taking an uber to)</small></p>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1023</span><span class="store">Libertine Parfumerie, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1038</span><span class="store">TNT The New Trend, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1040</span><span class="store">Viktoria &amp; Woods, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1042</span><span class="store">Bassike, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1043</span><span class="store">Aje, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1065</span><span class="store">GRACE Melbourne, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1067</span><span class="store">CAMILLA AND MARC, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1106</span><span class="store">Bianca Spender, High St</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1139</span><span class="store">Lisa Barron, High St</span><span class="tag-right"></span></li>
   </ul>
 </div>
 </div>
 
-  <details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
-
+<div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=WZR9BIRQLXw" target="_blank" rel="noopener">▶ Van She: Kelly</a></strong> 
+    <br>- gliding down Chapel Street with that sun drenched Aussie spirit in tow.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>
