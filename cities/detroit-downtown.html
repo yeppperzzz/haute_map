@@ -22,7 +22,7 @@
 
   <main class="container">
     <div class="breadcrumb">Detroit is back baby!</a></div>
-    <h1>DOWNTOWN, DETROIT</h1>
+    <h1>DOWNTOWN</h1>
 
     <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
     <div class="neighborhood-nav">
@@ -42,31 +42,34 @@
       <img src="../map-usa/Detroit-Downtown-Full.jpg" alt="Detroit-Downtown-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Forget the lazy Rust Belt clichés.  You have heard for the past thirty years. Downtown Detroit did not vanish; it pulled a full-blown Houdini act, turning monumental Beaux-Arts and Art Deco skyscrapers into one of the Midwest's sharpest retail corridors. With the lights turned back up along Woodward Avenue and Parker's Alley, homegrown names like Shinola share the block with Gucci, Le Labo, and H&M inside marble lobbies that make coastal flagship stores look like drywall boxes. There is zero compromise or cookie-cutter mall polish here, just massive architectural muscle paired with an unpretentious street-level pulse that refuses to fade out.
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    Forget the lazy Rust Belt cataclysmic clichés that you've heard for the past thirty years. 
+    Downtown Detroit did not vanish.  Yes, it had a few rough decades / half a century but 
+    through the concerted efforts of locals it is polishing up into a destination worth 
+    exploring again. Think stunning monumental Beaux-Arts and Art Deco skyscrapers paired with 
+    highly walkable corridor on Woodward Avenue. With the lights turned back up along Woodward 
+    Avenue and Parker's Alley, homegrown names like Shinola share the block with diverse listings 
+    like Le Labo and H&M who gladly inhabit the lush marble lobbies that make bland coastal 
+    corporate flagships look like drywall boxes. 
+    <br><br>There is zero compromise or cookie-cutter mall polish here, just massive 
+    architectural muscle paired with an unpretentious street-level pulse that refuses to fade 
+    out. <strong>It's refreshing to find a community with such dedicated spirit.  Almost makes buying 
+    that new handbag that much more special knowing it was crafted with the same love and 
+    dedication that brought Downtown back from the ashes.</strong> Go book a room at the Shinola Hotel 
+    and explore.  Yes, we promise this part of downtown is very safe.
 </div>
 
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
+    </div>
     <div class="street-grid">
   <div class="street-block">
   <h3>Library Street</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1220</span><span class="store">Survived</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1232</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -75,14 +78,17 @@
   <h3>Woodward Avenue</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">1201</span><span class="store">GW Home</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1237</span><span class="store">Abercrombie + Fitch</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">1261</span><span class="store">Nike</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1275</span><span class="store">Born in Detroit</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1265</span><span class="store">Madewell</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1400</span><span class="store">Good Neighbor</span><span class="tag-right">Parker's Alley</span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1400</span><span class="store">Posie Atelier</span><span class="tag-right">Parker's Alley</span></li><li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1401</span><span class="store">Alo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1417</span><span class="store">Bonobos</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1419</span><span class="store">Dez Delmar</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">1424</span><span class="store">Shinola</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">1424</span><span class="store">Shinola</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1425</span><span class="store">Free People</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">1430</span><span class="store">Apple</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">1442</span><span class="store">Savage x Fenty</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">1442</span><span class="store">Savage X Fenty</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">1444</span><span class="store">The Lip Bar</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">1449</span><span class="store">Warby Parker</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">1459</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
@@ -91,26 +97,18 @@
   </ul>
 </div>
 </div>
-  <details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
-
+  <div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=DURgj84ubkw" target="_blank" rel="noopener">▶ Hey Champ: Comet</a></strong> 
+    <br>- chilled out as you stroll Woodward Avenue and feel that resurgent urban renewal spirit.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>
