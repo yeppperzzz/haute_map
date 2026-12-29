@@ -43,31 +43,51 @@
       <img src="../map/Amsterdam-Centrum.jpg" alt="Amsterdam-Centrum" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Amsterdam’s central canal belt is a masterclass in weaponized charm, where leaning 17th-century townhouses, cobblestone bridges, and cyclists aggressively ringing their bells at oblivious tourists create the ultimate European shopping obstacle course. Bypass the loud, chain-heavy chaos of Kalverstraat and head straight into De 9 Straatjes—the nine picturesque cross-streets connecting the main canals—where effortlessly cool locals in minimalist rainwear browse Scandi staples, cult eyewear, and niche fragrance labs. Between Hartenstraat, Reestraat, and Wolvenstraat, the retail mix leans heavily into understated, contemporary cool (think Ganni, Samsøe Samsøe, Le Labo, and multiple Ace & Tate outposts) alongside serious cycling kit for people who treat commuting like the Tour de France. When the cobblestone foot fatigue sets in, grab a canal-side terrace table for a tiny espresso, watch a fleet of tour boats float past, and try not to get mowed down by a cargo bike on your way to Utrechtsestraat.
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    What is most surprising about Amsterdam is not that it looks the same in real 
+    life as in the movies, it is that it somehow manages to combine the pure chaos 
+    of a tourist invasion with the quiet chill of 17th century townhouses, 
+    cobblestone bridges, and idyllic canals. Yes, there are locals passive aggressively 
+    judging you as they glide by on a bike, yet there is a good chance you will see that 
+    same local throwing that same bike into the canal five minutes later. Feel free to 
+    return the disdainful gaze. Think of it as a cultural exchange.<br><br>
+The real joy of Amsterdam's city center is the constant thrill of discovery. 
+Bypass the loud, chain chaos of Singel and Kalverstraat and head straight into De 9 
+Straatjes, the nine cross streets spanning those charming, bike filled canals. Take 
+cues from cool locals in minimalist rainwear for your fit, then browse Scandi staples, 
+cult eyewear, and niche fragrance labs. The blocks are short and densely packed, 
+with each street taking on its own distinct character. Once you have pillaged all the 
+understated, contemporary labels you can find (think Ganni, Samsøe, Le Labo, and Ace & Tate), 
+grab a canal side terrace table for a tiny espresso and smile as the passive aggressive 
+locals suddenly become charming now that you are finally seated.
+
   </div>
 
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
+    </div>
     <div class="street-grid">
+<div class="street-block">
+  <h3>Berenstraat</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">18</span><span class="store">Souer</span><span class="tag-right"></span></li>
+  </ul>
+</div>
 <div class="street-block">
   <h3>Elandsgracht</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">120</span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
+  <h3>Haarlemmerdijk</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">106</span><span class="store">Archive 1906</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -82,7 +102,7 @@
   <h3>Hartenstraat</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">Fred Perry</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">34</span><span class="store">Essentiel Antwerp</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">34</span><span class="store">Essentiel</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -91,6 +111,8 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">15</span><span class="store">Diesel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">36</span><span class="store">Rag &amp; Bone</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">37</span><span class="store">Sophia Mae</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">LAAGAM</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">49-51</span><span class="store">AllSaints</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -131,6 +153,7 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">13</span><span class="store">Maje</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">15</span><span class="store">Rains</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">24</span><span class="store">HOFF</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">Ganni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">31</span><span class="store">Nude Project</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">70-72</span><span class="store">Brandy Melville</span><span class="tag-right"></span></li>
@@ -140,7 +163,7 @@
 <div class="street-block">
   <h3>Muiderstraat</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21-25</span><span class="store">SPRMRKT (fashion forward)</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21-25</span><span class="store">SPRMRKT</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -154,7 +177,7 @@
 <div class="street-block">
   <h3>Reestraat</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">09</span><span class="store">MAAP Lab (Australian bikewear)</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">09</span><span class="store">MaaP Lab</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">10</span><span class="store">Le Labo</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -181,7 +204,7 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">30</span><span class="store">agnès b.</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">34</span><span class="store">Samsøe Samsøe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">85</span><span class="store">Filippa K</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">139</span><span class="store">Applied Art Forms (Dutch)</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">139</span><span class="store">Applied Art Forms</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -204,43 +227,23 @@
   <h3>Zeedijk</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">22</span><span class="store">Stüssy</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">59</span><span class="store">The New Originals</span><span class="tag-right"></span></li>
   </ul>
 </div>
 </div>
-<details class="community-note">
-  <summary>Page Soundtrack: Bloc Party — I Still Remember</summary>
-  <div class="video-embed" style="margin-top: 12px;">
-    <iframe 
-      width="100%" 
-      height="315" 
-      src="https://youtube-nocookie.com" 
-      title="Bloc Party - I Still Remember" 
-      frameborder="0" 
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
-      allowfullscreen>
-    </iframe>
-  </div>
-<details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
 
+<div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=yj2vArwRCWA" target="_blank" rel="noopener">▶ Calvin Harris: Disco Heat</a></strong> 
+    <br>- high velocity engergy for dodging British stag parties, ignoring pissed off locals on bikes, and fleeing from spaced out tourists asking pestering you for directions to the magic brownie store.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>

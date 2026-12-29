@@ -42,26 +42,31 @@
       <img src="../map/Antwerpen-Centrum.jpg" alt="Antwerpen-Centrum" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Antwerp Centrum is where fashion goes to get an art-school degree, wear deconstructed black wool, and act effortlessly unbothered by four-figure price tags. Anchored by the pedestrianized retail highway of the Meir—where global high-street giants like Zara, Uniqlo, and H&M occupy grand 19th-century palaces alongside Belgium’s heritage INNO department store—this compact city center packs a staggering range of style into a completely walkable grid. Step south onto Huidevettersstraat and Schuttershofstraat, and the high-street hustle immediately gives way to Antwerp’s understated luxury mile, where heavy hitters like Chanel, Louis Vuitton, Hermès, and Stone Island sit quietly behind clean stone facades. Keep drifting west across Lombardenvest toward Nationalestraat and Kammenstraat—the historic stomping grounds of the legendary Antwerp Six—and the vibe shifts into edgy, intellectual cool, anchored by Dries Van Noten’s iconic Modepaleis alongside Acne Studios, A.P.C., and avant-garde local boutiques. Grab an espresso or a Belgian waffle between storefronts, dodge a few hurried cyclists on the cobblestones, and enjoy one of Europe’s sharpest, least pretentious fashion capitals.
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    Whatever image comes to your head when you hear that influencer at a party 
+    ripping on someone's choice of charcuterie and butter board arrangements, 
+    ditch it. The art school kids of Antwerp are more likely to have been double 
+    majors in fashion and trained by the less flashy but highly influential 
+    Antwerp 6, designers that fashion editors actually wear. It's not all black clad 
+    gallery worker chic. Antwerp may take its style pedigree seriously but it 
+    also isn't afraid to experiment and have fun. 
+    <br><br><strong>The best part of Antwerp is the high variety of retail corridors 
+    compacted into a dense, extremely walkable core.</strong> Go to Meir for high street, 
+    Schuttershofstraat and surrounds for luxe overload then hit the edgier 
+    avant garde locales on Nationalestraat and Kammennstraat. If you want a short list: 
+    Dries Van Noten (the king of Flemish style), INNO (Belgium's answer to Printemps), 
+    and Delvaux (forget that overexposed Birkin, this is the bag royalty covets). 
+    Grab a Belgian waffle between storefronts and enjoy one of Europe’s sharpest, 
+    least pretentious fashion capitals.
   </div>
 
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
+    </div>
     <div class="street-grid">
 <div class="street-block">
   <h3>Blauwtorenplein</h3>
@@ -82,10 +87,11 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">13-15</span><span class="store">Brandy Melville</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">35</span><span class="store">ARKET</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">Selected</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">47</span><span class="store">Rails</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">51</span><span class="store">IRO</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">54</span><span class="store">Fred Perry</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">57</span><span class="store">Essentiel Antwerp</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">57</span><span class="store">Essentiel</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -95,7 +101,8 @@
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">19</span><span class="store">Aesop</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">Samsøe Samsøe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">36</span><span class="store">Weekday</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">56</span><span class="store">Essentiel Antwerp</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">45</span><span class="store">Arte Antwerp</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">56</span><span class="store">Essentiel Outlet</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -117,7 +124,8 @@
 <div class="street-block">
   <h3>Lombardenvest</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">Essentiel Antwerp</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">20</span><span class="store">ENSŌ Vintage</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">Essentiel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">42</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -133,9 +141,10 @@
   <h3>Meir</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">18</span><span class="store">Flying Tiger</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">78</span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">78</span><span class="store">Flying Tiger</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">78</span><span class="store">Weekday</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">78</span><span class="store">Stadsfeestzaal</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Flying Tiger</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Weekday</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">80-82</span><span class="store">INNO</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -143,7 +152,10 @@
 <div class="street-block">
   <h3>Nationalestraat</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">35</span><span class="store">Cotélac</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">16</span><span class="store">Dries Van Noten</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">35</span><span class="store">Cotélac</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">49</span><span class="store">STAY Antwerp</span><span class="tag-right"></span></li>
+  <li><span class="tag-left"><img src="../images/vint.png" alt=""></span><span class="num">95</span><span class="store">Labels Inc.</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -155,11 +167,16 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">09</span><span class="store">Dsquared2</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">12</span><span class="store">Chanel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">16</span><span class="store">Kujten</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">29</span><span class="store">Maje</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">18</span><span class="store">American Vintage</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">19</span><span class="store">Hermes</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">30</span><span class="store">Souer</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">35</span><span class="store">Cotélac</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">35</span><span class="store">Ace &amp; Tate</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">36</span><span class="store">Flabelus</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">36</span><span class="store">Anne Fontaine</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">39</span><span class="store">Façonnable</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">46</span><span class="store">Claudie Pierlot</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">47</span><span class="store">Ba&sh</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">50</span><span class="store">Twinset</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -180,26 +197,18 @@
 </div>
 </div>
 
-  <details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
-
+  <div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=SM3fEJyPrrg" target="_blank" rel="noopener">▶ Miami Horror: I look to you</a></strong> 
+    <br>- Forward looking indie electro with a crisp, architectural pulse built for browsing Antwerp's luxury and avant garde streets.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>

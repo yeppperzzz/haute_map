@@ -24,13 +24,7 @@
     <div class="breadcrumb">Southern charm: bracelet.</a></div>
     <h1>CHARLESTON, SC</h1>
 
-    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
-    <div class="neighborhood-nav">
-      <div class="nearby-group">
-        <span class="nav-label">EXPLORE NEARBY:</span>
-        <a href="" class="hood-pill">.</a>
-        </div>
-    </div>
+    <div><br></div>
     <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
       <img src="../map-usa/Charleston-SC-Full.jpg" alt="Charleston-SC-Full">
@@ -42,26 +36,24 @@
       <img src="../map-usa/Charleston-SC-Full.jpg" alt="Charleston-SC-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
+    <div id="map-key-placeholder"></div>
+
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    If you were expecting a sea of tacky floral sun dresses and grandpas in 
+  their finest Tommy Bahama you wouldn't be far off. It may seem that the 
+entire town is perpetually a golf cart ride away from lunch at the country 
+club. Dig beneath the vacation crowd circuit and you'll be surprised just 
+how diverse the retail offerings are. Almost everything is on the main drag 
+of King Street. Expect southern charm, low pressure, relaxed sales people 
+and an easy day of leisurely emptying out your bank account. Don't forget 
+to take a break, grab yourself a sweet tea and people watch as the country 
+club set waddle on by.</div>
+
+
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
     </div>
-
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Pastel facades and horse-drawn carriages give King Street the illusion of a sleepy Southern postcard, right up until you realize every historic brick storefront has been leased to a national retail conglomerate. Stretching down into the cobblestone lanes of Old Town, the neighborhood pairs old-money Southern staples like Croghan’s Jewel Box and M. Dumas & Sons with an endless parade of Veronica Beard, Loveshackfancy, and Goyard. Between the seersucker-clad locals and bachelorette parties in matching white sundresses, it is essentially a high-end outdoor resort mall disguised as a Revolutionary War landmark.
-  </div>
-
-
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
     <div class="street-grid">
   <div class="street-block">
   <h3>King Street</h3>
@@ -73,13 +65,14 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">234</span><span class="store">La Ligne</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">235</span><span class="store">Abercrombie</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">242</span><span class="store">Gucci</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">243</span><span class="store">SKIMS</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">245</span><span class="store">Alo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">249</span><span class="store">Faherty</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">254</span><span class="store">Golden Goose</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">258</span><span class="store">Club Monaco</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">260</span><span class="store">Anthropologie</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">261</span><span class="store">Gretchen Scott</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">263</span><span class="store">Buck Mason</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">264</span><span class="store">J. Crew</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">264</span><span class="store">J.Crew</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">269</span><span class="store">Aerie</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">270</span><span class="store">Kendra Scott</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">275</span><span class="store">Vineyard Vines</span><span class="tag-right"></span></li>
@@ -88,46 +81,43 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">287</span><span class="store">Reformation</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">288</span><span class="store">Tecovas</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">292</span><span class="store">Marine Layer</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">294</span><span class="store">M. Dumas & Sons</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">307</span><span class="store">Vans</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">308</span><span class="store">Croghan's Jewel Box</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">309</span><span class="store">Uncommon James</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">312</span><span class="store">Krewe</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">314</span><span class="store">Hampden</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">321</span><span class="store">Pottery Barn</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">337</span><span class="store">DÔEN</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">346</span><span class="store">Studs</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">354</span><span class="store">State &amp; Liberty</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">355</span><span class="store">See Eyewear</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">355</span><span class="store">SEE Eyewear</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">359</span><span class="store">Williams Sonoma</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">363</span><span class="store">Rag &amp; Bone</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">364</span><span class="store">Alice + Olivia</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">364</span><span class="store">Jenni Kayne</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">369</span><span class="store">Paige</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">370</span><span class="store">Granado</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">371</span><span class="store">Urban Outfitters</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">408</span><span class="store">Gorjana</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">415</span><span class="store">Warby Parker</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">420</span><span class="store">Free People Movement</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">466</span><span class="store">Free People</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">489</span><span class="store">Draper James</span><span class="tag-right"></span></li>
-  </ul>
+    </ul>
 </div>
 </div>
-  <details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
-
+  <div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=suWbFPaVoEA" target="_blank" rel="noopener">▶ Poolside: Harvest Moon</a></strong> 
+    <br>- sunlit daytime chillwave built for dodging horse drawn carriages and matching bachelorette sundresses down King Street.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>
