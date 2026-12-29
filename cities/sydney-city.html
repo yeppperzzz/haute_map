@@ -24,15 +24,16 @@
     <div class="breadcrumb">Sydney, Australia</a></div>
     <h1>CBD - CITY</h1>
 
-    <!-- EXPLORE NEARBY & COLLAPSIBLE NYC DRAWER -->
     <div class="neighborhood-nav">
       <div class="nearby-group">
         <span class="nav-label">SYDNEY MAPS:</span>
-        <a href="../cities/sydney-city.html" class="hood-pill">CBD - CITY</a>
+        <a href="../cities/sydney-city.html" class="hood-pill">CBD</a>
         <a href="../cities/sydney-paddington.html" class="hood-pill">PADDINGTON</a>
+        <span class="nav-label"> + MELBOURNE MAPS:</span>
+        <a href="../cities/melbourne-central.html" class="hood-pill">CENTRAL</a>
+        <a href="../cities/melbourne-southyarra.html" class="hood-pill">SOUTH YARRA</a>
         </div>
     </div>
-    <!-- INTERACTIVE MAP & LIGHTBOX -->
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
       <img src="../map/Sydney-City-Full.jpg" alt="Sydney-City-Full">
       <span class="zoom-hint">Click map to zoom</span>
@@ -43,26 +44,32 @@
       <img src="../map/Sydney-City-Full.jpg" alt="Sydney-City-Full" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
-    <!-- ICON MAP KEY BAR -->
-    <div class="map-key-bar">
-      <div class="key-item"><img src="../images/cloth.png" alt=""><span>clothing</span></div>
-      <div class="key-item"><img src="../images/cos.png" alt=""><span>cosmetics / beauty</span></div>
-      <div class="key-item"><img src="../images/plus.png" alt=""><span>accessories / shoes</span></div>
-      <div class="key-item"><img src="../images/dolla.png" alt=""><span>jewelry / luxe</span></div>
-      <div class="key-item"><img src="../images/furn.png" alt=""><span>furniture / interiors</span></div>
-      <div class="key-item"><img src="../images/vint.png" alt=""><span>vintage clothing</span></div>
-      <div class="key-item"><img src="../images/heart.png" alt=""><span>intimates / underwear</span></div>
-      <div class="key-item"><img src="../images/ast.png" alt=""><span>other</span></div>
-    </div>
+    <div id="map-key-placeholder"></div>
 
-    <div class="breadcrumb2"><strong>THE VIBE:</strong>
-    Sydney’s CBD has the unfair advantage of sitting just steps from one of the most jaw-droppingly scenic harbors on earth—sparkling blue water, the Sydney Opera House, and the Harbour Bridge all glistening in the background—which naturally fuels the city’s trademark attitude of feeling effortlessly superior to its more relaxed, "bogan" neighbors across the country. Beneath the glass office towers of George, Pitt, and Castlereagh Streets, the retail reality is surprisingly indoor-heavy, with almost everything packed inside sprawling malls, historic arcades, and multi-floor galleries like Westfield Sydney, the Queen Victoria Building, The Galeries, and The Strand. Here, hyper-ambitious corporate types in sharp tailoring power-walk between meetings while making crucial executive decisions—like which pair of four-figure designer heels to pick up at David Jones or which luxury flagship to hit along Castlereagh Street before happy hour. Grab an espresso inside the Victorian stained-glass grandeur of the QVB, dodge the light-rail crowds along George Street, and enjoy watching Australia’s most image-conscious metropolis treat mall shopping like an Olympic sport.
+<div class="breadcrumb2001"><div class="breadcrumb2001vibe">THE VIBE:</div>
+    Sydney’s CBD has the unfair advantage of sitting just steps from one of the most 
+    jaw-droppingly scenic harbors on earth—sparkling blue water, the Sydney Opera House, 
+    and the Harbour Bridge all glistening in the background—which naturally fuels the city’s 
+    trademark attitude of feeling effortlessly superior to its more relaxed, "bogan" 
+    neighbors across the country. 
+    <br><br>Beneath the glass office towers of George, Pitt, and 
+    Castlereagh Streets, the retail reality is surprisingly indoor-heavy, with almost 
+    everything packed inside sprawling malls, historic arcades, and multi-floor 
+    galleries like Westfield Sydney, the Queen Victoria Building, The Galeries, 
+    and The Strand. Here, hyper-ambitious corporate types in sharp tailoring 
+    power-walk between meetings while making crucial executive decisions—like which 
+    pair of four-figure designer heels to pick up at David Jones or which luxury 
+    flagship to hit along Castlereagh Street before happy hour. Grab an espresso 
+    inside the Victorian stained-glass grandeur of the QVB, dodge the light-rail 
+    crowds along George Street, and enjoy watching Australia’s most image-conscious 
+    metropolis treat mall shopping like an Olympic sport.
   </div>
 
 
-    <!-- STREET ADDRESS DIRECTORY -->
-    <h2 class="directory-title">The Address Book:</h2>
-
+    <div class="directory-title">
+  The Address Book:
+  <span class="edition-stamp">Updated Q1 2027</span>
+    </div>
     <div class="street-grid">
 <div class="street-block">
   <h3>Castlereagh Street</h3>
@@ -88,28 +95,46 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">301</span><span class="store">Lululemon</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">343</span><span class="store">Burberry</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">345</span><span class="store">R.M.Williams</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">363</span><span class="store">Max Mara</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">365</span><span class="store">Louis Vuitton</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">367</span><span class="store">Apple</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">388</span><span class="store">Cartier</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">412</span><span class="store">The Strand</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Aesop</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Aje</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Bassike</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">CAMILLA AND MARC</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Creed</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Dinosaur Designs</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Goldfield &amp; Banks</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Jac + Jack</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num"></span><span class="store">Maison Balzac</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Manning Cartell</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">P. Johnson</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Parfums de Marly</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Rebecca Vallance</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Santa Maria Novella</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">SARAH &amp; SEBASTIAN</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Scanlan Theodore</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">SIR.</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Viktoria &amp; Woods</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">436</span><span class="store">Ben Sherman</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">440</span><span class="store">Kookaï</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">455</span><span class="store">Queen Victoria Building</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Adidas Originals</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">APM Monaco</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Arc’teryx</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">ASICS</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Aveda</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">BOSS</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">by charlotte</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Camilla</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Camper</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Clarins</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Coach</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Country Road</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Dermalogica</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Diptyque</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Guess Accessories</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Jimmy Choo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Jurlique</span><span class="tag-right"></span></li>
@@ -121,28 +146,36 @@
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Longchamp</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Lush</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Mulberry</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Musson</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Onitsuka Tiger</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Oroton</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Pandora</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Polo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Steve Madden</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Swarovski</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Sunglass Hut</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Swarovski</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">The Body Shop</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Truefitt &amp; Hill</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Weekend Max Mara</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">500</span><span class="store">The Galeries</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">A.P.C.</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Alo Yoga</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Arc’teryx</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Carhartt</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Ganni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Incu</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">July</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Mejuri</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num"></span><span class="store">MUJI</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">New Balance</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Nudie Jeans</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Salomon</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">644</span><span class="store">World Square</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Dr. Martens</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Helly Hansen</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">L’Occitane</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Pandora</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num"></span><span class="store">Pop Mart</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">The North Face</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -153,6 +186,7 @@
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">84</span><span class="store">Panerai</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">135</span><span class="store">H&amp;M</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">142</span><span class="store">The Hour Glass (watches)</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">155</span><span class="store">Hermès</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">161</span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -178,8 +212,13 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">142</span><span class="store">Country Road</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">175</span><span class="store">Tiffany &amp; Co.</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">181</span><span class="store">Chaumet</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">188</span><span class="store">Westfield</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Acne Studios</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">Aesop</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Aje</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Alo Yoga</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Altea</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Balenciaga</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Berluti</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Burberry</span><span class="tag-right"></span></li>
@@ -188,18 +227,24 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Chanel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Chaumet</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Christian Louboutin</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Dior</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Dr. Martens</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">ECCO</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Fendi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Ferragamo</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">FRED</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Georg Jensen</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Golden Goose</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Grand Seiko</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Gucci</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Harrolds</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Jimmy Choo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Kookaï</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Ksubi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num"></span><span class="store">L’Occitane</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Loewe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Longines</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Loro Piana</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Lululemon</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Maje</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Marimekko</span><span class="tag-right"></span></li>
@@ -212,22 +257,19 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Miu Miu</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Moncler</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Nike</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">OMEGA</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">P.E Nation</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Pal Zileri</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Piaget</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Prada</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">rag &amp; bone</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Rimowa</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Roger Vivier</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Saint Laurent</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Sandro</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">Swarovski</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num"></span><span class="store">The Hour Glass</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Timberland</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num"></span><span class="store">Tod’s</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Tommy Hilfiger</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Tory Burch</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Versace</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num"></span><span class="store">Wolford</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Zara</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Zegna</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Zimmermann</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">192</span><span class="store">The Hour Glass (watches)</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -235,26 +277,18 @@
 </div>
 </div>
 
-  <details class="community-note">
-  <summary>A brief community note</summary>
-  <p>One thing in life that is certain is that retail is always in motion; and like a bad ex lover they are always ghosting you, moving randomly in the middle of the night and then aappearing out of nowhere when you least expect them...  With that said we do our best to keep the maps and listings up to date. But alas, we are (despite our own delusions) not perfect. So please feel free to reach out with any corrections so we can keep you awesome fashionistas in motion and on that chase after that next retail fix. Enjoy!</p>
-</details>
-
+<div class="soundtrack-note">
+  <svg class="turntable-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+    <rect x="2" y="3" width="20" height="18" rx="2"></rect><circle cx="10" cy="12" r="5"></circle><circle cx="10" cy="12" r="1.2"></circle><path d="M18 7v4.5l-2.5 2.5"></path>
+  </svg>
+  <p>THE SOUNDTRACK: 
+    <strong><a href="https://www.youtube.com/watch?v=ZBJsqDaKbrg" target="_blank" rel="noopener">▶ The Presets: Girl and the Sea (Cut Copy Remix)</a></strong> 
+    <br>- sun-drenched Australian indie-electronic pulse to keep you motivated as you slog through all those urban malls.
+  </p>
+</div>
+<div id="note-placeholder"></div>
 </main>
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-left">
-      <span class="footer-tagline">shop till that market drops!</span>
-      <span class="footer-brand">hautemap&reg;</span>
-    </div>
-
-    <div class="footer-right">
-      <a href="#top">↑ BACK TO TOP</a>
-      <a href="../about.html">ABOUT | CONTACT</a>
-      <a href="../brand/brands.html">BRAND LIST</a>
-    </div>
-  </div>
-</footer>
+<div id="footer-placeholder"></div>
 <script src="../nav.js"></script>
 </body>
 </html>
