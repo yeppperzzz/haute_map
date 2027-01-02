@@ -26,9 +26,9 @@ const navbarHTML = `
             <li><a href="${basePath}cities/nyc-lowermid.html">Lower Midtown</a></li>
             <li><a href="${basePath}cities/nyc-meatpacking.html">Meatpacking District</a></li>
             <li><a href="${basePath}cities/nyc-midtown.html">Midtown</a></li>
-            <li><a href="${basePath}cities/nyc-nolita.html">Nolita - Noho</a></li>
-            <li><a href="${basePath}cities/nyc-nomad.html">Nomad</a></li>
-            <li><a href="${basePath}cities/nyc-soho.html">Soho</a></li>
+            <li><a href="${basePath}cities/nyc-nolita.html">NoLita - NoHo</a></li>
+            <li><a href="${basePath}cities/nyc-nomad.html">NoMad</a></li>
+            <li><a href="${basePath}cities/nyc-soho.html">SoHo</a></li>
             <li><a href="${basePath}cities/nyc-times.html">Times Square</a></li>
             <li><a href="${basePath}cities/nyc-tribeca.html">Tribeca</a></li>
             <li><a href="${basePath}cities/nyc-ues1.html">Upper East Side 1</a></li>
@@ -63,15 +63,13 @@ const navbarHTML = `
         <div class="hm-menu">
           <button type="button" class="hm-trigger"><a href="${basePath}cities/la.html">Explore</a></button>
           <ul class="hm-list">
-            <li><a href="${basePath}cities/chicago.html">Chicago</a></li>
             <li><a href="${basePath}cities/london.html">London</a></li>
-            <li><a href="${basePath}cities/miami.html">Miami</a></li>
+            <li><a href="${basePath}cities/milano.html">Milan</a></li>
             <li><a href="${basePath}cities/paris.html">Paris</a></li>
-            <li><a href="${basePath}cities/sf.html">San Francisco</a></li>
-            <li><a href="${basePath}cities/toronto.html">Toronto</a></li>
+            <li><a href="${basePath}cities/tokyo.html">Tokyo</a></li>
             <li class="hm-divider"><a href="${basePath}cities/americas.html">Americas</a></li>
             <li><a href="${basePath}cities/europe.html">Europe</a></li>
-            <li><a href="${basePath}cities/asia.html">Asia</a></li>
+            <li><a href="${basePath}cities/asia.html">Asia + Australia</a></li>
             </ul>
         </div>
       </nav>
