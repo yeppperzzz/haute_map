@@ -37,13 +37,13 @@
     </div>
 
     <div class="map-wrapper" onclick="document.getElementById('zoomBox').classList.add('active')">
-      <img src="../map/Milano-Centro.jpg" alt="Milano-Centro">
+      <img src="../map/Milano-Quadrilatero.jpg" alt="Milano-Centro">
       <span class="zoom-hint">Click map to zoom</span>
     </div>
 
     <div id="zoomBox" class="lightbox" onclick="this.classList.remove('active', 'zoomed')">
       <button class="lightbox-close" onclick="document.getElementById('zoomBox').classList.remove('active', 'zoomed')">✕ CLOSE</button>
-      <img src="../map/Milano-Centro.jpg" alt="Milano-Centro" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
+      <img src="../map/Milano-Quadrilatero.jpg" alt="Milano-Centro" onclick="event.stopPropagation(); this.parentElement.classList.toggle('zoomed');">
     </div>
 
     <div id="map-key-placeholder"></div>
@@ -75,7 +75,8 @@
   <h3>Corso Matteotti</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Luca Faloni</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">11</span><span class="store">Hugo Boss</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">03</span><span class="store">Breitling</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">11</span><span class="store">Boss</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">18</span><span class="store">Stone Island</span><span class="tag-right"></span></li>
   </ul>
 </div>
@@ -85,9 +86,11 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">COS</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">07</span><span class="store">Dolce Gabbana Home</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">07</span><span class="store">Philipp Plein</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">08</span><span class="store">Wolford</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">11</span><span class="store">Antonia</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">12</span><span class="store">Oliver Peoples</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">12</span><span class="store">Stone Island</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">13</span><span class="store">Dolce Gabbana</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">14</span><span class="store">Armani Casa</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">15</span><span class="store">Dolce Gabbana Mens</span><span class="tag-right"></span></li>
@@ -99,12 +102,21 @@
   <h3>Corso Vittorio Emanuele</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">&amp; Other Stories</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">05</span><span class="store">Tissot</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">Weekend Max Mara</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Falconeri</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">24-26</span><span class="store">Adidas</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">24-28</span><span class="store">On</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">22</span><span class="store">Bershka</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">24</span><span class="store">Sephora</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">24</span><span class="store">Adidas</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">24</span><span class="store">On</span><span class="tag-right"></span></li>
   </ul>
 </div>
-
+<div class="street-block">
+  <h3>Largo Toscanini</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">02</span><span class="store">Oakley</span><span class="tag-right"></span></li>
+  </ul>
+</div>
 <div class="street-block">
   <h3>Piazza Cordusio</h3>
   <ul class="store-list">
@@ -116,6 +128,10 @@
 <div class="street-block">
   <h3>Piazza del Duomo</h3>
   <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">20</span><span class="store">Lush</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">H&M</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">31</span><span class="store">Furla</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">31</span><span class="store">Swarovski</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num"></span><span class="store">Galleria Vittorio Emanuele II</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Bottega Veneta</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num"></span><span class="store">Dior</span><span class="tag-right"></span></li>
@@ -138,19 +154,39 @@
 </div>
 
 <div class="street-block">
+  <h3>Piazza Liberty</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">02</span><span class="store">Marina Rinaldi</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">04</span><span class="store">Onitsuka Tiger</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
   <h3>Piazza San Babila</h3>
   <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Diesel</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Boggi</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Boggi</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Ray-Ban</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">Oysho</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
 <div class="street-block">
   <h3>Via Bagutta</h3>
   <ul class="store-list">
-    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">10-12</span><span class="store">Delvaux</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">10-12</span><span class="store">Issey Miyake</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">02</span><span class="store">Audemars Piguet</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">10</span><span class="store">Delvaux</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">12</span><span class="store">Issey Miyake</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">28</span><span class="store">Rene Caovilla</span><span class="tag-right"></span></li>
   </ul>
+</div>
+
+<div class="street-block">
+  <h3>Via Bigli</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">02</span><span class="store">Off White</span><span class="tag-right"></span></li>
+    </ul>
 </div>
 
 <div class="street-block">
@@ -185,6 +221,14 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Stefano Ricci</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">04</span><span class="store">Bvlgari</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">10</span><span class="store">Thom Browne Mens</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">11</span><span class="store">Elie Saab</span><span class="tag-right"></span></li>
+    </ul>
+</div>
+
+<div class="street-block">
+  <h3>Via Giovanni Berchet</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">02</span><span class="store">Ferrari</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -206,6 +250,7 @@
   <h3>Via Manzoni</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">11</span><span class="store">Frette</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">14</span><span class="store">Alessi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">15</span><span class="store">Bonpoint</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">16</span><span class="store">Maje</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">17</span><span class="store">Claudie Pierlot</span><span class="tag-right"></span></li>
@@ -213,10 +258,12 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21</span><span class="store">Plan C</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">25</span><span class="store">Diptyque</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">Sandro</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">30</span><span class="store">Poltrona Frau</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">31</span><span class="store">Emporio Armani</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">34</span><span class="store">Twinset</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">37</span><span class="store">Polène</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">38</span><span class="store">Patrizia Pepe</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">43</span><span class="store">7 for All Mankind</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -244,10 +291,15 @@
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">05</span><span class="store">Hogan</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">05</span><span class="store">Pasquale Bruni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">06</span><span class="store">Prada Uomo</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">06</span><span class="store">Roberto Cavalli</span><span class="tag-right"></span></li><li><span class="tag-left"></span><span class="num">07</span><span class="store">Chanel</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">06</span><span class="store">Roberto Cavalli</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">07</span><span class="store">Gucci</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">07</span><span class="store">Chanel Joaillerie</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">08</span><span class="store">Jaeger LeCoultre</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Prada</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Saint Laurent</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">09</span><span class="store">Omega</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">10</span><span class="store">Bally</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">10</span><span class="store">Celine</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">10</span><span class="store">Van Cleef + Arpels</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">11</span><span class="store">Versace</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">12</span><span class="store">Hermes</span><span class="tag-right"></span></li>
@@ -255,17 +307,24 @@
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">13</span><span class="store">Miu Miu</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">13</span><span class="store">Tod’s</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">14</span><span class="store">Harry Winston</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">16</span><span class="store">Paul + Shark</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">16</span><span class="store">Cartier</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">17</span><span class="store">Pomellato</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">18</span><span class="store">Goyard</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">19</span><span class="store">Breguet</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">19</span><span class="store">Panerai</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">20</span><span class="store">Valentino</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">20</span><span class="store">Ferragamo Mens</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">21</span><span class="store">IWC Schauffhausen</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21</span><span class="store">Loewe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">21</span><span class="store">Vhernier</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">22</span><span class="store">Giuseppe Zanotti</span><span class="tag-right"></span></li><li><span class="tag-left"></span><span class="num">23</span><span class="store">Balenciaga</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">23</span><span class="store">Balenciaga</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">23</span><span class="store">Buccellati</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">24</span><span class="store">Rolex</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">25</span><span class="store">Celine</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">25</span><span class="store">Chopard</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">26</span><span class="store">Pinko</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/heart.png" alt=""></span><span class="num">26</span><span class="store">Intimissimi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">26</span><span class="store">Marni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">27</span><span class="store">Balmain</span><span class="tag-right"></span></li>
@@ -284,11 +343,20 @@
 </div>
 
 <div class="street-block">
+  <h3>Via Ragazzi</h3>
+  <ul class="store-list">
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">99</span><span class="store">Woolrich</span><span class="tag-right"></span></li>
+  </ul>
+</div>
+
+<div class="street-block">
   <h3>Via Sant’Andrea</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">01</span><span class="store">Jimmy Choo</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">02</span><span class="store">Burberry</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">02</span><span class="store">Missoni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">Maison Margiela</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">07</span><span class="store">Aquazurra</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">08</span><span class="store">Rimowa</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">09</span><span class="store">Giorgio Armani</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/ast.png" alt=""></span><span class="num">10</span><span class="store">Antonia</span><span class="tag-right"></span></li>
@@ -311,7 +379,7 @@
   <h3>Via San Pietro all’Orto</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Pronovias</span><span class="tag-right"></span></li>
-    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">10</span><span class="store">Matia’s Fashion Outlet</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">11</span><span class="store">Samsonite</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">17</span><span class="store">Boglioli</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">17</span><span class="store">Pomellato</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">24</span><span class="store">Aspesi</span><span class="tag-right"></span></li>
@@ -336,18 +404,33 @@
   <h3>Via della Spiga</h3>
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Dolce &amp; Gabbana</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">04</span><span class="store">Ermanno Scervino</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">Ralph Lauren</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">06</span><span class="store">Longchamp</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">07</span><span class="store">Eleventy</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Ports 1961</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">14</span><span class="store">Ralph Lauren Childrens</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">15</span><span class="store">Pollini</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">16</span><span class="store">Richard Mille</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">18</span><span class="store">Amiri</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">18</span><span class="store">Canada Goose</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/furn.png" alt=""></span><span class="num">19</span><span class="store">Ralph Lauren Home</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">20</span><span class="store">Sportmax</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">21</span><span class="store">Akris</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">22</span><span class="store">Tod’s</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">23</span><span class="store">Krizia</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">26</span><span class="store">Borsalino</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">26</span><span class="store">Alberta Ferretti</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">26</span><span class="store">Sergio Rossi</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">26</span><span class="store">Moschino</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">27</span><span class="store">APM Monaco</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">30</span><span class="store">Chloe</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">30</span><span class="store">Jacques Marie Mage</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">42</span><span class="store">Serapian</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">42</span><span class="store">Vilebrequin</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">46</span><span class="store">Maison Margiela</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">52</span><span class="store">Creed</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">52</span><span class="store">Seiko</span><span class="tag-right"></span></li>
   </ul>
 </div>
 
@@ -367,14 +450,20 @@
   <ul class="store-list">
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">01</span><span class="store">Canali</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cos.png" alt=""></span><span class="num">02</span><span class="store">Frédéric Malle</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">03</span><span class="store">Tom Ford</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">04</span><span class="store">DSquared2</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">04</span><span class="store">Palm Angels</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">05</span><span class="store">Missoni</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">06</span><span class="store">Jil Sander</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">07</span><span class="store">A. Lange & Sohn</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">07</span><span class="store">Hublot</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">07</span><span class="store">Piaget</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">07</span><span class="store">Pisa 1940</span><span class="tag-right"></span></li>
+    <li><span class="tag-left"><img src="../images/plus.png" alt=""></span><span class="num">08</span><span class="store">Golden Goose</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Isaia</span><span class="tag-right"></span></li>
     <li><span class="tag-left"><img src="../images/cloth.png" alt=""></span><span class="num">08</span><span class="store">Lanvin</span><span class="tag-right"></span></li>
-  </ul>
+    <li><span class="tag-left"><img src="../images/dolla.png" alt=""></span><span class="num">09</span><span class="store">Patek Philippe</span><span class="tag-right"></span></li>
+    </ul>
 </div>
 </div>
 <div class="soundtrack-note">
